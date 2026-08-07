@@ -1,0 +1,7732 @@
+{
+  "updatedAt": "2026-08-07T02:20:30.082Z",
+  "brands": [
+    {
+      "brandCode": 129622,
+      "brandName": "Member's Mark",
+      "available": false,
+      "mainBrand": false
+    },
+    {
+      "brandCode": 958913,
+      "brandName": "MEMBER'S MARK",
+      "available": true,
+      "mainBrand": true
+    },
+    {
+      "brandCode": 1000598847,
+      "brandName": "山姆会员商店官方旗舰店",
+      "available": true,
+      "mainBrand": true
+    },
+    {
+      "brandCode": 1000141955,
+      "brandName": "山姆卖场店",
+      "available": true,
+      "mainBrand": true
+    }
+  ],
+  "adLines": [
+    {
+      "line": "80010020",
+      "lineName": "搜索快车-普通计划",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010030",
+      "lineName": "搜索快车-秒杀计划",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010040",
+      "lineName": "京东快车-其他计划",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010050",
+      "lineName": "搜索快车-京选店铺",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010061",
+      "lineName": "京东展位-图片",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010062",
+      "lineName": "互动广告-活动推广",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010063",
+      "lineName": "互动广告-店铺推广",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010064",
+      "lineName": "互动广告-单品推广",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010070",
+      "lineName": "站外广告-百度资源（原直投）",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010080",
+      "lineName": "站外广告-头条资源（原直投）",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010090",
+      "lineName": "站外广告-京X资源（原直投）",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010100",
+      "lineName": "付佣-京挑客",
+      "behaviorType": "click"
+    },
+    {
+      "line": "80010101",
+      "lineName": "付佣-京挑客-抖音西瓜资源",
+      "behaviorType": "click"
+    },
+    {
+      "line": "80010102",
+      "lineName": "付佣-京挑客-快手资源",
+      "behaviorType": "click"
+    },
+    {
+      "line": "80010103",
+      "lineName": "付佣-京挑客-其他资源",
+      "behaviorType": "click"
+    },
+    {
+      "line": "80010110",
+      "lineName": "站外广告-腾讯资源（原直投）",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010120",
+      "lineName": "品牌广告-合约展位",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010121",
+      "lineName": "品牌广告-线下资源",
+      "behaviorType": "impression"
+    },
+    {
+      "line": "80010122",
+      "lineName": "合约广告-站内CPD(原合约展位)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010123",
+      "lineName": "合约广告-首焦GD保量CPM(原合约展位)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010124",
+      "lineName": "合约广告-京条GD（原合约展位）",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010125",
+      "lineName": "合约广告-京腾合约（原合约展位）",
+      "behaviorType": "impression"
+    },
+    {
+      "line": "80010126",
+      "lineName": "合约广告-大促会场(原合约展位)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010127",
+      "lineName": "合约广告-首焦GD保量CPC(原合约展位)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010128",
+      "lineName": "合约广告-首焦GD优选通投(原合约展位)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010129",
+      "lineName": "合约广告-开屏GD(原合约展位)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010130",
+      "lineName": "合约广告-搜索品专(原合约展位)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010140",
+      "lineName": "推荐广告-商品推广",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010150",
+      "lineName": "推荐广告-店铺推广",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010160",
+      "lineName": "推荐广告-活动推广",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010170",
+      "lineName": "推荐广告-视频推广",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010180",
+      "lineName": "小黑珑-BCM",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010190",
+      "lineName": "智能投放-全店推广场景-经典海投(原京东海投)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010200",
+      "lineName": "智能投放-全店推广场景-首焦海投(原京东海投)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010210",
+      "lineName": "智能投放-活动促销场景-自定义活动推广(原京东海投)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010220",
+      "lineName": "智能投放-全店推广场景-PUSH海投(原京东海投)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010290",
+      "lineName": "互动广告-直播推广",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010300",
+      "lineName": "推荐广告-直播推广",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010310",
+      "lineName": "黑珑监测",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010320",
+      "lineName": "站外广告-京搜客",
+      "behaviorType": "click"
+    },
+    {
+      "line": "80010330",
+      "lineName": "站外广告-头条资源（原京易投）",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010331",
+      "lineName": "全域内容种草",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010332",
+      "lineName": "站外内容营销（小红书、抖音等）",
+      "behaviorType": "impression"
+    },
+    {
+      "line": "80010340",
+      "lineName": "智能投放-商品成长场景-新品推广(原京速推)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010350",
+      "lineName": "智能投放-商品成长场景-打爆推广(原京速推)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010360",
+      "lineName": "智能投放-商品成长场景-爆款推广(原京速推)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010370",
+      "lineName": "智能投放-商品推广(原京速推)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010380",
+      "lineName": "智能投放-直播推广(原京速推)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010390",
+      "lineName": "站外广告-腾讯资源（原京易投）",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010391",
+      "lineName": "合约广告-科技合约(原合约展位)",
+      "behaviorType": "impression"
+    },
+    {
+      "line": "80010392",
+      "lineName": "智能投放-新客推广(原京速推)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010393",
+      "lineName": "RTA",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010394",
+      "lineName": "品牌合约",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010395",
+      "lineName": "站外广告—B站资源",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010396",
+      "lineName": "站外内容—小红书（红京计划）",
+      "behaviorType": "click"
+    },
+    {
+      "line": "80010397",
+      "lineName": "合约广告-全域通",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80210050",
+      "lineName": "霸屏计划",
+      "behaviorType": "impression,click"
+    }
+  ],
+  "categoriesByBrand": {
+    "129622": [
+      {
+        "categoryCode": 2675,
+        "name": "米",
+        "path": "食品饮料>粮油调味>米",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2676,
+        "name": "食用油",
+        "path": "食品饮料>粮油调味>食用油",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2677,
+        "name": "调味品",
+        "path": "食品饮料>粮油调味>调味品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2678,
+        "name": "南北干货",
+        "path": "食品饮料>粮油调味>南北干货",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2679,
+        "name": "方便食品",
+        "path": "食品饮料>粮油调味>方便食品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2680,
+        "name": "有机食品",
+        "path": "食品饮料>粮油调味>有机食品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13789,
+        "name": "面",
+        "path": "食品饮料>粮油调味>面",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13790,
+        "name": "杂粮",
+        "path": "食品饮料>粮油调味>杂粮",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2642,
+        "name": "月饼",
+        "path": "食品饮料>节庆食品/礼券>月饼",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 4935,
+        "name": "粽子",
+        "path": "食品饮料>节庆食品/礼券>粽子",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1601,
+        "name": "冲饮谷物",
+        "path": "食品饮料>饮料冲调>冲饮谷物",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 3986,
+        "name": "咖啡",
+        "path": "食品饮料>饮料冲调>咖啡",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1602,
+        "name": "饮料",
+        "path": "食品饮料>饮料冲调>饮料",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12200,
+        "name": "蜂蜜/柚子茶",
+        "path": "食品饮料>饮料冲调>蜂蜜/柚子茶",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12201,
+        "name": "成人奶粉",
+        "path": "食品饮料>饮料冲调>成人奶粉",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9434,
+        "name": "牛奶乳品",
+        "path": "食品饮料>饮料冲调>牛奶乳品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 10975,
+        "name": "饮用水",
+        "path": "食品饮料>饮料冲调>饮用水",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12209,
+        "name": "花草茶",
+        "path": "食品饮料>茗茶>花草茶",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12214,
+        "name": "其它茶",
+        "path": "食品饮料>茗茶>其它茶",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12206,
+        "name": "绿茶",
+        "path": "食品饮料>茗茶>绿茶",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 5024,
+        "name": "米面调味",
+        "path": "食品饮料>进口食品>米面调味",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12215,
+        "name": "牛奶乳品",
+        "path": "食品饮料>进口食品>牛奶乳品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15051,
+        "name": "水",
+        "path": "食品饮料>进口食品>水",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 5020,
+        "name": "饼干蛋糕",
+        "path": "食品饮料>进口食品>饼干蛋糕",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15052,
+        "name": "饮料",
+        "path": "食品饮料>进口食品>饮料",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 5021,
+        "name": "巧克力",
+        "path": "食品饮料>进口食品>巧克力",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15053,
+        "name": "咖啡",
+        "path": "食品饮料>进口食品>咖啡",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 5022,
+        "name": "休闲零食",
+        "path": "食品饮料>进口食品>休闲零食",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15054,
+        "name": "油",
+        "path": "食品饮料>进口食品>油",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 5023,
+        "name": "冲调品",
+        "path": "食品饮料>进口食品>冲调品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15055,
+        "name": "方便食品",
+        "path": "食品饮料>进口食品>方便食品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1590,
+        "name": "豆干/素食零食",
+        "path": "食品饮料>休闲食品>豆干/素食零食",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1591,
+        "name": "坚果炒货",
+        "path": "食品饮料>休闲食品>坚果炒货",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1592,
+        "name": "肉干肉脯",
+        "path": "食品饮料>休闲食品>肉干肉脯",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1593,
+        "name": "蜜饯果干",
+        "path": "食品饮料>休闲食品>蜜饯果干",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1594,
+        "name": "糖果",
+        "path": "食品饮料>休闲食品>糖果",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1595,
+        "name": "糕点/点心",
+        "path": "食品饮料>休闲食品>糕点/点心",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13757,
+        "name": "熟食腊味",
+        "path": "食品饮料>休闲食品>熟食腊味",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13573,
+        "name": "叶菜类",
+        "path": "生鲜>蔬菜>叶菜类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13574,
+        "name": "茄果瓜类",
+        "path": "生鲜>蔬菜>茄果瓜类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13575,
+        "name": "根茎类",
+        "path": "生鲜>蔬菜>根茎类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13576,
+        "name": "鲜菌菇",
+        "path": "生鲜>蔬菜>鲜菌菇",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13577,
+        "name": "葱姜蒜椒",
+        "path": "生鲜>蔬菜>葱姜蒜椒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13578,
+        "name": "半加工蔬菜",
+        "path": "生鲜>蔬菜>半加工蔬菜",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13587,
+        "name": "鸡肉",
+        "path": "生鲜>禽肉蛋品>鸡肉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12250,
+        "name": "蛋类",
+        "path": "生鲜>禽肉蛋品>蛋类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13592,
+        "name": "水饺/馄饨",
+        "path": "生鲜>面点烘焙>水饺/馄饨",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13593,
+        "name": "汤圆/元宵",
+        "path": "生鲜>面点烘焙>汤圆/元宵",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 21465,
+        "name": "新鲜蛋糕",
+        "path": "生鲜>面点烘焙>新鲜蛋糕",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13594,
+        "name": "面点",
+        "path": "生鲜>面点烘焙>面点",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12247,
+        "name": "猪肉",
+        "path": "生鲜>猪牛羊肉>猪肉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15245,
+        "name": "马肉/骆驼肉/鸵鸟肉/特色肉类",
+        "path": "生鲜>猪牛羊肉>马肉/骆驼肉/鸵鸟肉/特色肉类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13582,
+        "name": "牛肉",
+        "path": "生鲜>猪牛羊肉>牛肉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13568,
+        "name": "柠檬",
+        "path": "生鲜>水果>柠檬",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13569,
+        "name": "草莓",
+        "path": "生鲜>水果>草莓",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13570,
+        "name": "桃",
+        "path": "生鲜>水果>桃",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13571,
+        "name": "特色小众水果",
+        "path": "生鲜>水果>特色小众水果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14053,
+        "name": "瓜",
+        "path": "生鲜>水果>瓜",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13554,
+        "name": "苹果",
+        "path": "生鲜>水果>苹果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13555,
+        "name": "橙子",
+        "path": "生鲜>水果>橙子",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13557,
+        "name": "车厘子/樱桃",
+        "path": "生鲜>水果>车厘子/樱桃",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13558,
+        "name": "芒果",
+        "path": "生鲜>水果>芒果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13559,
+        "name": "蓝莓",
+        "path": "生鲜>水果>蓝莓",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13560,
+        "name": "火龙果",
+        "path": "生鲜>水果>火龙果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 17305,
+        "name": "枣",
+        "path": "生鲜>水果>枣",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13561,
+        "name": "葡萄/提子",
+        "path": "生鲜>水果>葡萄/提子",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13562,
+        "name": "柚子",
+        "path": "生鲜>水果>柚子",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13564,
+        "name": "牛油果",
+        "path": "生鲜>水果>牛油果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13565,
+        "name": "梨",
+        "path": "生鲜>水果>梨",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13567,
+        "name": "桔/橘",
+        "path": "生鲜>水果>桔/橘",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13601,
+        "name": "冷藏饮料",
+        "path": "生鲜>乳品冷饮>冷藏饮料",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13603,
+        "name": "冰淇淋",
+        "path": "生鲜>乳品冷饮>冰淇淋",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13604,
+        "name": "低温奶",
+        "path": "生鲜>乳品冷饮>低温奶",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15247,
+        "name": "奶酪黄油",
+        "path": "生鲜>乳品冷饮>奶酪黄油",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12240,
+        "name": "海参",
+        "path": "生鲜>海鲜水产>海参",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12241,
+        "name": "鱼类",
+        "path": "生鲜>海鲜水产>鱼类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15618,
+        "name": "软足类",
+        "path": "生鲜>海鲜水产>软足类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12242,
+        "name": "虾类",
+        "path": "生鲜>海鲜水产>虾类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15619,
+        "name": "藻类",
+        "path": "生鲜>海鲜水产>藻类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12243,
+        "name": "蟹类",
+        "path": "生鲜>海鲜水产>蟹类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15620,
+        "name": "海鲜制品",
+        "path": "生鲜>海鲜水产>海鲜制品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12244,
+        "name": "贝类",
+        "path": "生鲜>海鲜水产>贝类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12245,
+        "name": "低温海产干货",
+        "path": "生鲜>海鲜水产>低温海产干货",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13579,
+        "name": "甲鱼/牛蛙/海胆/特色冰鲜冷冻水产",
+        "path": "生鲜>海鲜水产>甲鱼/牛蛙/海胆/特色冰鲜冷冻水产",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 21456,
+        "name": "火锅食材",
+        "path": "生鲜>预制菜>火锅食材",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 21457,
+        "name": "肉禽菜肴",
+        "path": "生鲜>预制菜>肉禽菜肴",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 21458,
+        "name": "肉制品",
+        "path": "生鲜>预制菜>肉制品",
+        "available": true,
+        "hasAuth": true
+      }
+    ],
+    "958913": [
+      {
+        "categoryCode": 9743,
+        "name": "女士内裤",
+        "path": "服饰内衣>内衣>女士内裤",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 31716,
+        "name": "水果酒",
+        "path": "酒类>果酒/米酒>水果酒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9435,
+        "name": "白酒",
+        "path": "酒类>白酒>白酒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15601,
+        "name": "干红葡萄酒",
+        "path": "酒类>葡萄酒>干红葡萄酒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 30791,
+        "name": "干白葡萄酒",
+        "path": "酒类>葡萄酒>干白葡萄酒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14738,
+        "name": "白兰地/干邑",
+        "path": "酒类>洋酒>白兰地/干邑",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14739,
+        "name": "威士忌",
+        "path": "酒类>洋酒>威士忌",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15606,
+        "name": "其它洋酒",
+        "path": "酒类>洋酒>其它洋酒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14742,
+        "name": "伏特加",
+        "path": "酒类>洋酒>伏特加",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14744,
+        "name": "朗姆酒",
+        "path": "酒类>洋酒>朗姆酒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14745,
+        "name": "龙舌兰",
+        "path": "酒类>洋酒>龙舌兰",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14746,
+        "name": "金酒",
+        "path": "酒类>洋酒>金酒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15602,
+        "name": "啤酒",
+        "path": "酒类>啤酒>啤酒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16861,
+        "name": "化妆棉/绵柔巾/一次性洗脸巾",
+        "path": "美妆护肤>美妆工具>化妆棉/绵柔巾/一次性洗脸巾",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1396,
+        "name": "套装/礼盒",
+        "path": "美妆护肤>面部护肤>套装/礼盒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1389,
+        "name": "洁面",
+        "path": "美妆护肤>面部护肤>洁面",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34898,
+        "name": "通用粉",
+        "path": "粮油调味>面粉>通用粉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34902,
+        "name": "专用粉",
+        "path": "粮油调味>面粉>专用粉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34906,
+        "name": "预拌粉",
+        "path": "粮油调味>面粉>预拌粉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 35504,
+        "name": "烘焙半成品",
+        "path": "粮油调味>烘焙原料>烘焙半成品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36252,
+        "name": "烘焙馅料",
+        "path": "粮油调味>烘焙原料>烘焙馅料",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 35503,
+        "name": "烘焙粉",
+        "path": "粮油调味>烘焙原料>烘焙粉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34886,
+        "name": "玉米油",
+        "path": "粮油调味>食用油>玉米油",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34887,
+        "name": "花生油",
+        "path": "粮油调味>食用油>花生油",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34890,
+        "name": "葵花籽油",
+        "path": "粮油调味>食用油>葵花籽油",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34891,
+        "name": "特色食用油",
+        "path": "粮油调味>食用油>特色食用油",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36139,
+        "name": "菜籽油",
+        "path": "粮油调味>食用油>菜籽油",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36143,
+        "name": "橄榄油",
+        "path": "粮油调味>食用油>橄榄油",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36355,
+        "name": "传统挂面",
+        "path": "粮油调味>挂面>传统挂面",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 35015,
+        "name": "风味挂面",
+        "path": "粮油调味>挂面>风味挂面",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 35019,
+        "name": "传统意面",
+        "path": "粮油调味>意大利面>传统意面",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 35022,
+        "name": "速食意大利面",
+        "path": "粮油调味>意大利面>速食意大利面",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36336,
+        "name": "果茎食补干货",
+        "path": "粮油调味>南北干货>果茎食补干货",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34981,
+        "name": "鱼虾贝藻类干货",
+        "path": "粮油调味>南北干货>鱼虾贝藻类干货",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34972,
+        "name": "菌菇干货",
+        "path": "粮油调味>南北干货>菌菇干货",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34974,
+        "name": "组合干货",
+        "path": "粮油调味>南北干货>组合干货",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34975,
+        "name": "干菜类",
+        "path": "粮油调味>南北干货>干菜类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36273,
+        "name": "黄油",
+        "path": "粮油调味>奶酪黄油>黄油",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36261,
+        "name": "奶油/炼乳",
+        "path": "粮油调味>奶酪黄油>奶油/炼乳",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36151,
+        "name": "奶酪/奶酪制品",
+        "path": "粮油调味>奶酪黄油>奶酪/奶酪制品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34993,
+        "name": "有料煮面",
+        "path": "粮油调味>方便食品>有料煮面",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36353,
+        "name": "速食汤",
+        "path": "粮油调味>方便食品>速食汤",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37090,
+        "name": "火腿肠",
+        "path": "粮油调味>方便食品>火腿肠",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34995,
+        "name": "方便火锅",
+        "path": "粮油调味>方便食品>方便火锅",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34996,
+        "name": "方便米饭",
+        "path": "粮油调味>方便食品>方便米饭",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34999,
+        "name": "速食预制主食",
+        "path": "粮油调味>方便食品>速食预制主食",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 35001,
+        "name": "特色米粉/米线",
+        "path": "粮油调味>方便食品>特色米粉/米线",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36347,
+        "name": "螺蛳粉",
+        "path": "粮油调味>方便食品>螺蛳粉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36349,
+        "name": "速食粥",
+        "path": "粮油调味>方便食品>速食粥",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34991,
+        "name": "方便面",
+        "path": "粮油调味>方便食品>方便面",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34945,
+        "name": "调味油",
+        "path": "粮油调味>调味品>调味油",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36225,
+        "name": "酱油",
+        "path": "粮油调味>调味品>酱油",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34949,
+        "name": "榨菜/酱腌菜",
+        "path": "粮油调味>调味品>榨菜/酱腌菜",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36357,
+        "name": "复合调味汁",
+        "path": "粮油调味>调味品>复合调味汁",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36232,
+        "name": "蚝油",
+        "path": "粮油调味>调味品>蚝油",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36169,
+        "name": "烹饪酱",
+        "path": "粮油调味>调味品>烹饪酱",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34954,
+        "name": "中式酱料",
+        "path": "粮油调味>调味品>中式酱料",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36138,
+        "name": "腐乳",
+        "path": "粮油调味>调味品>腐乳",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36235,
+        "name": "醋",
+        "path": "粮油调味>调味品>醋",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36236,
+        "name": "盐",
+        "path": "粮油调味>调味品>盐",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34960,
+        "name": "西式酱料",
+        "path": "粮油调味>调味品>西式酱料",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36145,
+        "name": "复合调味料",
+        "path": "粮油调味>调味品>复合调味料",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34963,
+        "name": "火锅底料/蘸料",
+        "path": "粮油调味>调味品>火锅底料/蘸料",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36150,
+        "name": "复合香辛料",
+        "path": "粮油调味>调味品>复合香辛料",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36120,
+        "name": "辣鲜露/食品添加剂/特色调味料",
+        "path": "粮油调味>调味品>辣鲜露/食品添加剂/特色调味料",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36219,
+        "name": "基础香辛料",
+        "path": "粮油调味>调味品>基础香辛料",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36189,
+        "name": "糖",
+        "path": "粮油调味>调味品>糖",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34912,
+        "name": "杂豆类",
+        "path": "粮油调味>杂粮>杂豆类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36242,
+        "name": "复合粥米",
+        "path": "粮油调味>杂粮>复合粥米",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34919,
+        "name": "谷米类",
+        "path": "粮油调味>杂粮>谷米类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34938,
+        "name": "其他杂粮",
+        "path": "粮油调味>杂粮>其他杂粮",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34896,
+        "name": "其他大米",
+        "path": "粮油调味>米>其他大米",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36226,
+        "name": "胚芽米",
+        "path": "粮油调味>米>胚芽米",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36197,
+        "name": "长粒香米",
+        "path": "粮油调味>米>长粒香米",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36231,
+        "name": "粥米",
+        "path": "粮油调味>米>粥米",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36184,
+        "name": "小町米",
+        "path": "粮油调味>米>小町米",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36221,
+        "name": "泰国香米",
+        "path": "粮油调味>米>泰国香米",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36207,
+        "name": "稻花香米",
+        "path": "粮油调味>米>稻花香米",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11227,
+        "name": "儿童内裤",
+        "path": "母婴>童装>儿童内裤",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1534,
+        "name": "果泥/果汁",
+        "path": "母婴>营养辅食>果泥/果汁",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12191,
+        "name": "宝宝零食/儿童零食",
+        "path": "母婴>营养辅食>宝宝零食/儿童零食",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1555,
+        "name": "洗发沐浴",
+        "path": "母婴>婴童洗护>洗发沐浴",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1559,
+        "name": "日常护理",
+        "path": "母婴>婴童洗护>日常护理",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 22491,
+        "name": "婴童湿巾",
+        "path": "母婴>婴童洗护>婴童湿巾",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 21420,
+        "name": "棉柔巾/绵柔巾",
+        "path": "母婴>婴童洗护>棉柔巾/绵柔巾",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2676,
+        "name": "食用油",
+        "path": "食品饮料>粮油调味>食用油",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2678,
+        "name": "南北干货",
+        "path": "食品饮料>粮油调味>南北干货",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2679,
+        "name": "方便食品",
+        "path": "食品饮料>粮油调味>方便食品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13789,
+        "name": "面",
+        "path": "食品饮料>粮油调味>面",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13790,
+        "name": "杂粮",
+        "path": "食品饮料>粮油调味>杂粮",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2642,
+        "name": "月饼",
+        "path": "食品饮料>节庆食品/礼券>月饼",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1601,
+        "name": "冲饮谷物",
+        "path": "食品饮料>饮料冲调>冲饮谷物",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1602,
+        "name": "饮料",
+        "path": "食品饮料>饮料冲调>饮料",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 3986,
+        "name": "咖啡",
+        "path": "食品饮料>饮料冲调>咖啡",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9434,
+        "name": "牛奶乳品",
+        "path": "食品饮料>饮料冲调>牛奶乳品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 31746,
+        "name": "桂圆/莲子/百合",
+        "path": "食品饮料>南北干货>桂圆/莲子/百合",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 31733,
+        "name": "菌菇干货",
+        "path": "食品饮料>南北干货>菌菇干货",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 31750,
+        "name": "干菜类",
+        "path": "食品饮料>南北干货>干菜类",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 31723,
+        "name": "鱼虾贝藻类干货",
+        "path": "食品饮料>南北干货>鱼虾贝藻类干货",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12204,
+        "name": "普洱",
+        "path": "食品饮料>茗茶>普洱",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 31648,
+        "name": "饼干/膨化",
+        "path": "食品饮料>休闲食品>饼干/膨化",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 31573,
+        "name": "奶制品零食",
+        "path": "食品饮料>休闲食品>奶制品零食",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1591,
+        "name": "坚果炒货",
+        "path": "食品饮料>休闲食品>坚果炒货",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1592,
+        "name": "肉干肉脯",
+        "path": "食品饮料>休闲食品>肉干肉脯",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1593,
+        "name": "蜜饯果干",
+        "path": "食品饮料>休闲食品>蜜饯果干",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1595,
+        "name": "糕点/点心",
+        "path": "食品饮料>休闲食品>糕点/点心",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13757,
+        "name": "熟食腊味",
+        "path": "食品饮料>休闲食品>熟食腊味",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 31647,
+        "name": "零食大礼包",
+        "path": "食品饮料>休闲食品>零食大礼包",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 27505,
+        "name": "身体乳/霜/油/素颜霜",
+        "path": "个人护理>身体护理>身体乳/霜/油/素颜霜",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16779,
+        "name": "沐浴露",
+        "path": "个人护理>身体护理>沐浴露",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16795,
+        "name": "其它身体护理",
+        "path": "个人护理>身体护理>其它身体护理",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16782,
+        "name": "洗手液",
+        "path": "个人护理>身体护理>洗手液",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16783,
+        "name": "护手霜/手膜/手部精华",
+        "path": "个人护理>身体护理>护手霜/手膜/手部精华",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16802,
+        "name": "卫生护垫",
+        "path": "个人护理>女性护理>卫生护垫",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16806,
+        "name": "牙膏",
+        "path": "个人护理>口腔护理>牙膏",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16809,
+        "name": "牙刷",
+        "path": "个人护理>口腔护理>牙刷",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16810,
+        "name": "牙线/牙线棒/牙签",
+        "path": "个人护理>口腔护理>牙线/牙线棒/牙签",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16756,
+        "name": "洗发水",
+        "path": "个人护理>洗发护发>洗发水",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16761,
+        "name": "洗护套装",
+        "path": "个人护理>洗发护发>洗护套装",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 27997,
+        "name": "蛋白粉/蛋白液",
+        "path": "营养保健>增强免疫>蛋白粉/蛋白液",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 38500,
+        "name": "褪黑素",
+        "path": "营养保健>改善睡眠>褪黑素",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 28018,
+        "name": "其他抗氧化",
+        "path": "营养保健>美容抗衰>其他抗氧化",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 28021,
+        "name": "鱼油",
+        "path": "营养保健>心脑血管养护>鱼油",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 28022,
+        "name": "辅酶Q10",
+        "path": "营养保健>心脑血管养护>辅酶Q10",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 28023,
+        "name": "磷脂/卵磷脂",
+        "path": "营养保健>心脑血管养护>磷脂/卵磷脂",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 28028,
+        "name": "复合维矿物质",
+        "path": "营养保健>维生素/矿物质>复合维矿物质",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 28030,
+        "name": "维生素",
+        "path": "营养保健>维生素/矿物质>维生素",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 28031,
+        "name": "矿物质",
+        "path": "营养保健>维生素/矿物质>矿物质",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 28043,
+        "name": "增强骨质",
+        "path": "营养保健>骨骼健康>增强骨质",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 28044,
+        "name": "关节养护",
+        "path": "营养保健>骨骼健康>关节养护",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 28047,
+        "name": "DHA/鱼肝油",
+        "path": "营养保健>脑部健康>DHA/鱼肝油",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 38506,
+        "name": "叶黄素/越橘提取物",
+        "path": "营养保健>眼部健康>叶黄素/越橘提取物",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 28057,
+        "name": "其他营养保健",
+        "path": "营养保健>其他营养保健>其他营养保健",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 28068,
+        "name": "运动后恢复类",
+        "path": "营养保健>运动营养>运动后恢复类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34849,
+        "name": "毛巾",
+        "path": "居家布艺>毛巾/浴巾/浴袍>毛巾",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34850,
+        "name": "浴巾",
+        "path": "居家布艺>毛巾/浴巾/浴袍>浴巾",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34854,
+        "name": "洗脸巾/棉柔巾/压缩毛巾",
+        "path": "居家布艺>毛巾/浴巾/浴袍>洗脸巾/棉柔巾/压缩毛巾",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 39139,
+        "name": "速溶黑咖啡",
+        "path": "水饮冲调>咖啡>速溶黑咖啡",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 39140,
+        "name": "冻干咖啡",
+        "path": "水饮冲调>咖啡>冻干咖啡",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37061,
+        "name": "速溶三合一",
+        "path": "水饮冲调>咖啡>速溶三合一",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 39141,
+        "name": "咖啡液",
+        "path": "水饮冲调>咖啡>咖啡液",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37062,
+        "name": "咖啡伴侣",
+        "path": "水饮冲调>咖啡>咖啡伴侣",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 39144,
+        "name": "咖啡豆/粉",
+        "path": "水饮冲调>咖啡>咖啡豆/粉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37065,
+        "name": "挂耳咖啡",
+        "path": "水饮冲调>咖啡>挂耳咖啡",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37069,
+        "name": "胶囊咖啡",
+        "path": "水饮冲调>咖啡>胶囊咖啡",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37071,
+        "name": "咖啡礼盒",
+        "path": "水饮冲调>咖啡>咖啡礼盒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36995,
+        "name": "全家营养牛奶粉",
+        "path": "水饮冲调>成人奶粉>全家营养牛奶粉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36996,
+        "name": "中老年牛奶粉",
+        "path": "水饮冲调>成人奶粉>中老年牛奶粉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37000,
+        "name": "其他奶粉",
+        "path": "水饮冲调>成人奶粉>其他奶粉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36789,
+        "name": "果蔬汁/饮料",
+        "path": "水饮冲调>饮料>果蔬汁/饮料",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36791,
+        "name": "茶饮料",
+        "path": "水饮冲调>饮料>茶饮料",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36792,
+        "name": "碳酸饮料",
+        "path": "水饮冲调>饮料>碳酸饮料",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36793,
+        "name": "植物蛋白饮料",
+        "path": "水饮冲调>饮料>植物蛋白饮料",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36794,
+        "name": "苏打水",
+        "path": "水饮冲调>饮料>苏打水",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36795,
+        "name": "即饮咖啡",
+        "path": "水饮冲调>饮料>即饮咖啡",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36796,
+        "name": "植物/特色饮料",
+        "path": "水饮冲调>饮料>植物/特色饮料",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36797,
+        "name": "乳酸菌饮料",
+        "path": "水饮冲调>饮料>乳酸菌饮料",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 39086,
+        "name": "功能饮料",
+        "path": "水饮冲调>饮料>功能饮料",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36798,
+        "name": "冷藏饮料",
+        "path": "水饮冲调>饮料>冷藏饮料",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36832,
+        "name": "有机牛奶",
+        "path": "水饮冲调>常温奶>有机牛奶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36835,
+        "name": "基础牛奶",
+        "path": "水饮冲调>常温奶>基础牛奶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36853,
+        "name": "调制风味奶",
+        "path": "水饮冲调>常温奶>调制风味奶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36838,
+        "name": "酸奶",
+        "path": "水饮冲调>常温奶>酸奶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36841,
+        "name": "风味奶",
+        "path": "水饮冲调>常温奶>风味奶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36843,
+        "name": "含乳饮品",
+        "path": "水饮冲调>常温奶>含乳饮品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36845,
+        "name": "儿童牛奶",
+        "path": "水饮冲调>常温奶>儿童牛奶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36965,
+        "name": "养生茶/配方茶/调味茶",
+        "path": "水饮冲调>代用茶/花草茶/养生茶>养生茶/配方茶/调味茶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36864,
+        "name": "五谷粉粉",
+        "path": "水饮冲调>冲饮谷物>五谷粉粉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37216,
+        "name": "可可粉",
+        "path": "水饮冲调>冲饮谷物>可可粉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37217,
+        "name": "巧克力粉",
+        "path": "水饮冲调>冲饮谷物>巧克力粉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36867,
+        "name": "豆浆/豆奶粉",
+        "path": "水饮冲调>冲饮谷物>豆浆/豆奶粉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37223,
+        "name": "冲饮谷物礼包/礼盒",
+        "path": "水饮冲调>冲饮谷物>冲饮谷物礼包/礼盒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36856,
+        "name": "麦片",
+        "path": "水饮冲调>冲饮谷物>麦片",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37225,
+        "name": "其他冲饮",
+        "path": "水饮冲调>冲饮谷物>其他冲饮",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36857,
+        "name": "膨化谷物",
+        "path": "水饮冲调>冲饮谷物>膨化谷物",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36860,
+        "name": "芝麻糊",
+        "path": "水饮冲调>冲饮谷物>芝麻糊",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37197,
+        "name": "果蔬粉",
+        "path": "水饮冲调>冲饮谷物>果蔬粉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 38621,
+        "name": "混合麦片",
+        "path": "水饮冲调>冲饮谷物>混合麦片",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36862,
+        "name": "米糊",
+        "path": "水饮冲调>冲饮谷物>米糊",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36962,
+        "name": "茶粉/茶膏/速溶茶",
+        "path": "水饮冲调>茗茶>茶粉/茶膏/速溶茶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37266,
+        "name": "普洱",
+        "path": "水饮冲调>茗茶>普洱",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 39110,
+        "name": "茉莉花茶",
+        "path": "水饮冲调>茗茶>茉莉花茶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37286,
+        "name": "铁观音",
+        "path": "水饮冲调>茗茶>铁观音",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36956,
+        "name": "乌龙茶",
+        "path": "水饮冲调>茗茶>乌龙茶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37245,
+        "name": "红茶",
+        "path": "水饮冲调>茗茶>红茶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37088,
+        "name": "盒装/桶装冰淇淋",
+        "path": "水饮冲调>冰淇淋/食用冰>盒装/桶装冰淇淋",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37089,
+        "name": "冰淇淋甜品/糕点",
+        "path": "水饮冲调>冰淇淋/食用冰>冰淇淋甜品/糕点",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37085,
+        "name": "棒支冰淇淋",
+        "path": "水饮冲调>冰淇淋/食用冰>棒支冰淇淋",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37086,
+        "name": "脆筒冰淇淋",
+        "path": "水饮冲调>冰淇淋/食用冰>脆筒冰淇淋",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37040,
+        "name": "矿泉水",
+        "path": "水饮冲调>饮用水>矿泉水",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37046,
+        "name": "饮用天然水",
+        "path": "水饮冲调>饮用水>饮用天然水",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37048,
+        "name": "天然苏打水",
+        "path": "水饮冲调>饮用水>天然苏打水",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37038,
+        "name": "纯净水",
+        "path": "水饮冲调>饮用水>纯净水",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 39152,
+        "name": "低温牛奶",
+        "path": "水饮冲调>低温奶>低温牛奶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37109,
+        "name": "低温奶定期购",
+        "path": "水饮冲调>低温奶>低温奶定期购",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37031,
+        "name": "低温其他乳品",
+        "path": "水饮冲调>低温奶>低温其他乳品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37033,
+        "name": "低温酸奶",
+        "path": "水饮冲调>低温奶>低温酸奶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37007,
+        "name": "低温风味奶",
+        "path": "水饮冲调>低温奶>低温风味奶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 35057,
+        "name": "其他收纳架",
+        "path": "收纳用品>收纳架>其他收纳架",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 35091,
+        "name": "其他收纳袋",
+        "path": "收纳用品>收纳袋>其他收纳袋",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36308,
+        "name": "猫砂",
+        "path": "宠物生活>猫/狗清洁用品>猫砂",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36240,
+        "name": "狗干粮",
+        "path": "宠物生活>狗食品>狗干粮",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36267,
+        "name": "狗零食",
+        "path": "宠物生活>狗食品>狗零食",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36294,
+        "name": "猫零食",
+        "path": "宠物生活>猫食品>猫零食",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36282,
+        "name": "猫干粮",
+        "path": "宠物生活>猫食品>猫干粮",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36287,
+        "name": "猫湿粮",
+        "path": "宠物生活>猫食品>猫湿粮",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34745,
+        "name": "绒毯",
+        "path": "床上用品>毛巾被>绒毯",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34714,
+        "name": "蚕丝被",
+        "path": "床上用品>被子>蚕丝被",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34718,
+        "name": "羊毛/驼毛被",
+        "path": "床上用品>被子>羊毛/驼毛被",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34711,
+        "name": "纤维枕",
+        "path": "床上用品>枕头>纤维枕",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6231,
+        "name": "筷子",
+        "path": "厨具>餐具>筷子",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6232,
+        "name": "一次性用品",
+        "path": "厨具>餐具>一次性用品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6202,
+        "name": "蒸锅",
+        "path": "厨具>烹饪锅具>蒸锅",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6204,
+        "name": "奶锅/辅食锅/泡面锅",
+        "path": "厨具>烹饪锅具>奶锅/辅食锅/泡面锅",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 38657,
+        "name": "锡纸",
+        "path": "厨具>一次性用品>锡纸",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 38310,
+        "name": "纸杯",
+        "path": "厨具>一次性用品>纸杯",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37431,
+        "name": "一次性筷子",
+        "path": "厨具>一次性用品>一次性筷子",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 38312,
+        "name": "一次性盘/碟",
+        "path": "厨具>一次性用品>一次性盘/碟",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37432,
+        "name": "保鲜膜",
+        "path": "厨具>一次性用品>保鲜膜",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37433,
+        "name": "保鲜膜套",
+        "path": "厨具>一次性用品>保鲜膜套",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 38315,
+        "name": "保鲜袋",
+        "path": "厨具>一次性用品>保鲜袋",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 38316,
+        "name": "其他一次性餐厨具",
+        "path": "厨具>一次性用品>其他一次性餐厨具",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6215,
+        "name": "保鲜盒",
+        "path": "厨具>厨房储物>保鲜盒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6212,
+        "name": "砧板",
+        "path": "厨具>刀剪菜板>砧板",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 30761,
+        "name": "多功能置物架",
+        "path": "厨具>厨房置物架>多功能置物架",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 30762,
+        "name": "铲勺",
+        "path": "厨具>厨用工具>铲勺",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 33800,
+        "name": "衣架/夹",
+        "path": "生活日用>衣物洗晒/护理用具>衣架/夹",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 33802,
+        "name": "晾晒工具",
+        "path": "生活日用>衣物洗晒/护理用具>晾晒工具",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36933,
+        "name": "动物毛绒玩偶",
+        "path": "玩具乐器>毛绒玩具>动物毛绒玩偶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36859,
+        "name": "仿真/过家家玩具",
+        "path": "玩具乐器>绘画/DIY/户外/娃娃/过家家>仿真/过家家玩具",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36878,
+        "name": "户外玩具/感统玩具/游乐设施",
+        "path": "玩具乐器>绘画/DIY/户外/娃娃/过家家>户外玩具/感统玩具/游乐设施",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 21638,
+        "name": "潮流盲盒/明盒/搪胶潮玩/吊卡",
+        "path": "玩具乐器>潮玩/动漫/IP周边>潮流盲盒/明盒/搪胶潮玩/吊卡",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 38285,
+        "name": "奥特曼专区",
+        "path": "玩具乐器>潮玩/动漫/IP周边>奥特曼专区",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 27597,
+        "name": "枸杞",
+        "path": "传统滋补>养生茶饮>枸杞",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 27555,
+        "name": "西洋参",
+        "path": "传统滋补>滋补参茸>西洋参",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 34658,
+        "name": "滋补贵细衍生品",
+        "path": "传统滋补>滋补贵细>滋补贵细衍生品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 27575,
+        "name": "即食燕窝",
+        "path": "传统滋补>燕窝>即食燕窝",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 27576,
+        "name": "鲜炖燕窝",
+        "path": "传统滋补>燕窝>鲜炖燕窝",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 27578,
+        "name": "干燕窝",
+        "path": "传统滋补>燕窝>干燕窝",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 27580,
+        "name": "阿胶",
+        "path": "传统滋补>滋养气血>阿胶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 27592,
+        "name": "花胶/鱼胶",
+        "path": "传统滋补>滋补营养品>花胶/鱼胶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 31436,
+        "name": "蜂蜜",
+        "path": "传统滋补>滋补营养品>蜂蜜",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 41840,
+        "name": "特色熟食腊味/礼盒",
+        "path": "生鲜>熟食腊味>特色熟食腊味/礼盒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 41825,
+        "name": "腊肠",
+        "path": "生鲜>熟食腊味>腊肠",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13573,
+        "name": "叶菜类",
+        "path": "生鲜>蔬菜>叶菜类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13574,
+        "name": "茄果瓜类",
+        "path": "生鲜>蔬菜>茄果瓜类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13575,
+        "name": "根茎类",
+        "path": "生鲜>蔬菜>根茎类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13576,
+        "name": "鲜菌菇",
+        "path": "生鲜>蔬菜>鲜菌菇",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13577,
+        "name": "葱姜蒜椒",
+        "path": "生鲜>蔬菜>葱姜蒜椒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13578,
+        "name": "半加工蔬菜",
+        "path": "生鲜>蔬菜>半加工蔬菜",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13587,
+        "name": "鸡肉",
+        "path": "生鲜>禽肉蛋品>鸡肉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13588,
+        "name": "鸭肉",
+        "path": "生鲜>禽肉蛋品>鸭肉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12250,
+        "name": "蛋类",
+        "path": "生鲜>禽肉蛋品>蛋类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13592,
+        "name": "水饺/馄饨",
+        "path": "生鲜>面点烘焙>水饺/馄饨",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13593,
+        "name": "汤圆/元宵",
+        "path": "生鲜>面点烘焙>汤圆/元宵",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13594,
+        "name": "面点",
+        "path": "生鲜>面点烘焙>面点",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 21466,
+        "name": "其他西点",
+        "path": "生鲜>面点烘焙>其他西点",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 21468,
+        "name": "披萨",
+        "path": "生鲜>面点烘焙>披萨",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12247,
+        "name": "猪肉",
+        "path": "生鲜>猪牛羊肉>猪肉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15245,
+        "name": "马肉/骆驼肉/鸵鸟肉/特色肉类",
+        "path": "生鲜>猪牛羊肉>马肉/骆驼肉/鸵鸟肉/特色肉类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13582,
+        "name": "牛肉",
+        "path": "生鲜>猪牛羊肉>牛肉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13583,
+        "name": "羊肉",
+        "path": "生鲜>猪牛羊肉>羊肉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13568,
+        "name": "柠檬",
+        "path": "生鲜>水果>柠檬",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13569,
+        "name": "草莓",
+        "path": "生鲜>水果>草莓",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13571,
+        "name": "特色小众水果",
+        "path": "生鲜>水果>特色小众水果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13572,
+        "name": "水果礼盒",
+        "path": "生鲜>水果>水果礼盒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14053,
+        "name": "瓜",
+        "path": "生鲜>水果>瓜",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15565,
+        "name": "冷冻榴莲",
+        "path": "生鲜>水果>冷冻榴莲",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15566,
+        "name": "百香果",
+        "path": "生鲜>水果>百香果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15567,
+        "name": "龙眼",
+        "path": "生鲜>水果>龙眼",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13554,
+        "name": "苹果",
+        "path": "生鲜>水果>苹果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13555,
+        "name": "橙子",
+        "path": "生鲜>水果>橙子",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13557,
+        "name": "车厘子/樱桃",
+        "path": "生鲜>水果>车厘子/樱桃",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13558,
+        "name": "芒果",
+        "path": "生鲜>水果>芒果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13559,
+        "name": "蓝莓",
+        "path": "生鲜>水果>蓝莓",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13560,
+        "name": "火龙果",
+        "path": "生鲜>水果>火龙果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 17305,
+        "name": "枣",
+        "path": "生鲜>水果>枣",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13562,
+        "name": "柚子",
+        "path": "生鲜>水果>柚子",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13565,
+        "name": "梨",
+        "path": "生鲜>水果>梨",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13566,
+        "name": "菠萝/凤梨",
+        "path": "生鲜>水果>菠萝/凤梨",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12240,
+        "name": "海参",
+        "path": "生鲜>海鲜水产>海参",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12241,
+        "name": "鱼类",
+        "path": "生鲜>海鲜水产>鱼类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15618,
+        "name": "软足类",
+        "path": "生鲜>海鲜水产>软足类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12242,
+        "name": "虾类",
+        "path": "生鲜>海鲜水产>虾类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15619,
+        "name": "藻类",
+        "path": "生鲜>海鲜水产>藻类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12243,
+        "name": "蟹类",
+        "path": "生鲜>海鲜水产>蟹类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15620,
+        "name": "海鲜制品",
+        "path": "生鲜>海鲜水产>海鲜制品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12244,
+        "name": "贝类",
+        "path": "生鲜>海鲜水产>贝类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12245,
+        "name": "低温海产干货",
+        "path": "生鲜>海鲜水产>低温海产干货",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13579,
+        "name": "甲鱼/牛蛙/海胆/特色冰鲜冷冻水产",
+        "path": "生鲜>海鲜水产>甲鱼/牛蛙/海胆/特色冰鲜冷冻水产",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 31696,
+        "name": "素食菜肴",
+        "path": "生鲜>预制菜>素食菜肴",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 21456,
+        "name": "火锅食材",
+        "path": "生鲜>预制菜>火锅食材",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 21457,
+        "name": "肉禽菜肴",
+        "path": "生鲜>预制菜>肉禽菜肴",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 31698,
+        "name": "简餐定食",
+        "path": "生鲜>预制菜>简餐定食",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 21458,
+        "name": "肉制品",
+        "path": "生鲜>预制菜>肉制品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 31695,
+        "name": "海鲜菜肴",
+        "path": "生鲜>预制菜>海鲜菜肴",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 21488,
+        "name": "洗衣凝珠",
+        "path": "家庭清洁/纸品>衣物清洁/护理>洗衣凝珠",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 29137,
+        "name": "真丝羊毛洗衣液",
+        "path": "家庭清洁/纸品>衣物清洁/护理>真丝羊毛洗衣液",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15924,
+        "name": "普通洗衣液",
+        "path": "家庭清洁/纸品>衣物清洁/护理>普通洗衣液",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15927,
+        "name": "柔顺护理剂",
+        "path": "家庭清洁/纸品>衣物清洁/护理>柔顺护理剂",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15928,
+        "name": "除菌剂",
+        "path": "家庭清洁/纸品>衣物清洁/护理>除菌剂",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15929,
+        "name": "特色衣物清洁/护理用品",
+        "path": "家庭清洁/纸品>衣物清洁/护理>特色衣物清洁/护理用品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 23741,
+        "name": "留香珠",
+        "path": "家庭清洁/纸品>衣物清洁/护理>留香珠",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15937,
+        "name": "其它清洁用品",
+        "path": "家庭清洁/纸品>家庭环境清洁>其它清洁用品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15930,
+        "name": "洗洁精",
+        "path": "家庭清洁/纸品>家庭环境清洁>洗洁精",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15931,
+        "name": "油污清洁剂",
+        "path": "家庭清洁/纸品>家庭环境清洁>油污清洁剂",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15932,
+        "name": "除湿干燥剂",
+        "path": "家庭清洁/纸品>家庭环境清洁>除湿干燥剂",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15935,
+        "name": "消毒液",
+        "path": "家庭清洁/纸品>家庭环境清洁>消毒液",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15908,
+        "name": "抽纸",
+        "path": "家庭清洁/纸品>清洁纸品>抽纸",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15909,
+        "name": "卷纸",
+        "path": "家庭清洁/纸品>清洁纸品>卷纸",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15910,
+        "name": "手帕纸",
+        "path": "家庭清洁/纸品>清洁纸品>手帕纸",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15911,
+        "name": "湿巾",
+        "path": "家庭清洁/纸品>清洁纸品>湿巾",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15912,
+        "name": "厨房纸巾",
+        "path": "家庭清洁/纸品>清洁纸品>厨房纸巾",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15913,
+        "name": "湿厕纸",
+        "path": "家庭清洁/纸品>清洁纸品>湿厕纸",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15914,
+        "name": "一次性清洁/护理纸品",
+        "path": "家庭清洁/纸品>清洁纸品>一次性清洁/护理纸品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 22378,
+        "name": "洗脸巾/棉柔巾/绵柔巾",
+        "path": "家庭清洁/纸品>清洁纸品>洗脸巾/棉柔巾/绵柔巾",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15920,
+        "name": "手套/鞋套/围裙",
+        "path": "家庭清洁/纸品>清洁用具>手套/鞋套/围裙",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15922,
+        "name": "其它清洁工具",
+        "path": "家庭清洁/纸品>清洁用具>其它清洁工具",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 22291,
+        "name": "垃圾袋",
+        "path": "家庭清洁/纸品>清洁用具>垃圾袋",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15915,
+        "name": "一次性清洁用品",
+        "path": "家庭清洁/纸品>清洁用具>一次性清洁用品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15916,
+        "name": "垃圾桶",
+        "path": "家庭清洁/纸品>清洁用具>垃圾桶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15919,
+        "name": "抹布/百洁布",
+        "path": "家庭清洁/纸品>清洁用具>抹布/百洁布",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36646,
+        "name": "果冻",
+        "path": "休闲食品>果冻/布丁>果冻",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36654,
+        "name": "布丁",
+        "path": "休闲食品>果冻/布丁>布丁",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37120,
+        "name": "豆制品",
+        "path": "休闲食品>豆干/素食零食>豆制品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37137,
+        "name": "卤味蔬菜零食",
+        "path": "休闲食品>豆干/素食零食>卤味蔬菜零食",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37133,
+        "name": "辣条/面筋制品",
+        "path": "休闲食品>豆干/素食零食>辣条/面筋制品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37162,
+        "name": "鸭蛋类",
+        "path": "休闲食品>蛋类制品>鸭蛋类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37164,
+        "name": "鸡蛋类",
+        "path": "休闲食品>蛋类制品>鸡蛋类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37165,
+        "name": "鹌鹑蛋类",
+        "path": "休闲食品>蛋类制品>鹌鹑蛋类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37074,
+        "name": "好多鱼/南瓜酥/黄金豆/特色膨化食品",
+        "path": "休闲食品>膨化食品>好多鱼/南瓜酥/黄金豆/特色膨化食品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37043,
+        "name": "薯条",
+        "path": "休闲食品>膨化食品>薯条",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37059,
+        "name": "爆米花",
+        "path": "休闲食品>膨化食品>爆米花",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37060,
+        "name": "玉米片",
+        "path": "休闲食品>膨化食品>玉米片",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37047,
+        "name": "米果卷",
+        "path": "休闲食品>膨化食品>米果卷",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37063,
+        "name": "膨化食品大礼包/礼盒",
+        "path": "休闲食品>膨化食品>膨化食品大礼包/礼盒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37050,
+        "name": "锅巴",
+        "path": "休闲食品>膨化食品>锅巴",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37066,
+        "name": "豌豆脆",
+        "path": "休闲食品>膨化食品>豌豆脆",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37082,
+        "name": "豆类/全麦/蛋白脆片",
+        "path": "休闲食品>膨化食品>豆类/全麦/蛋白脆片",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37052,
+        "name": "虾片/虾条",
+        "path": "休闲食品>膨化食品>虾片/虾条",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37006,
+        "name": "薯片",
+        "path": "休闲食品>膨化食品>薯片",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37025,
+        "name": "其他蜜饯果干",
+        "path": "休闲食品>蜜饯果干>其他蜜饯果干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37028,
+        "name": "草莓干",
+        "path": "休闲食品>蜜饯果干>草莓干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37002,
+        "name": "葡萄干",
+        "path": "休闲食品>蜜饯果干>葡萄干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37098,
+        "name": "椰子片",
+        "path": "休闲食品>蜜饯果干>椰子片",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37068,
+        "name": "混合蔬果干",
+        "path": "休闲食品>蜜饯果干>混合蔬果干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37005,
+        "name": "苹果干",
+        "path": "休闲食品>蜜饯果干>苹果干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37101,
+        "name": "蜜饯果干大礼包/礼盒",
+        "path": "休闲食品>蜜饯果干>蜜饯果干大礼包/礼盒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36974,
+        "name": "枣",
+        "path": "休闲食品>蜜饯果干>枣",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36975,
+        "name": "梅子干",
+        "path": "休闲食品>蜜饯果干>梅子干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37104,
+        "name": "冻干果蔬干",
+        "path": "休闲食品>蜜饯果干>冻干果蔬干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37010,
+        "name": "芒果干",
+        "path": "休闲食品>蜜饯果干>芒果干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 39129,
+        "name": "山楂制品",
+        "path": "休闲食品>蜜饯果干>山楂制品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37018,
+        "name": "榴莲干",
+        "path": "休闲食品>蜜饯果干>榴莲干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37019,
+        "name": "金桔干",
+        "path": "休闲食品>蜜饯果干>金桔干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36988,
+        "name": "红薯条/干",
+        "path": "休闲食品>蜜饯果干>红薯条/干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36990,
+        "name": "杏干",
+        "path": "休闲食品>蜜饯果干>杏干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37087,
+        "name": "蓝莓干",
+        "path": "休闲食品>蜜饯果干>蓝莓干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36659,
+        "name": "奶糖",
+        "path": "休闲食品>糖果>奶糖",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36660,
+        "name": "牛轧糖/棉花糖",
+        "path": "休闲食品>糖果>牛轧糖/棉花糖",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36949,
+        "name": "薄荷糖",
+        "path": "休闲食品>糖果>薄荷糖",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 38614,
+        "name": "硬糖",
+        "path": "休闲食品>糖果>硬糖",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36662,
+        "name": "酥糖",
+        "path": "休闲食品>糖果>酥糖",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 39127,
+        "name": "软糖",
+        "path": "休闲食品>糖果>软糖",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 38615,
+        "name": "混合糖果",
+        "path": "休闲食品>糖果>混合糖果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36663,
+        "name": "功能糖果/压片糖果",
+        "path": "休闲食品>糖果>功能糖果/压片糖果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 39128,
+        "name": "润喉糖",
+        "path": "休闲食品>糖果>润喉糖",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36641,
+        "name": "粗粮饼干",
+        "path": "休闲食品>饼干>粗粮饼干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36642,
+        "name": "薄脆饼干",
+        "path": "休闲食品>饼干>薄脆饼干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36627,
+        "name": "曲奇饼干",
+        "path": "休闲食品>饼干>曲奇饼干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36628,
+        "name": "夹心饼干",
+        "path": "休闲食品>饼干>夹心饼干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36629,
+        "name": "威化饼干",
+        "path": "休闲食品>饼干>威化饼干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36950,
+        "name": "饼干礼盒/礼包",
+        "path": "休闲食品>饼干>饼干礼盒/礼包",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36633,
+        "name": "蛋卷",
+        "path": "休闲食品>饼干>蛋卷",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36635,
+        "name": "苏打饼干",
+        "path": "休闲食品>饼干>苏打饼干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36638,
+        "name": "酥性饼干",
+        "path": "休闲食品>饼干>酥性饼干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36639,
+        "name": "韧性饼干",
+        "path": "休闲食品>饼干>韧性饼干",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36947,
+        "name": "中式糕点",
+        "path": "休闲食品>糕点点心>中式糕点",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36948,
+        "name": "西式糕点",
+        "path": "休闲食品>糕点点心>西式糕点",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37153,
+        "name": "果仁巧克力",
+        "path": "休闲食品>巧克力>果仁巧克力",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37154,
+        "name": "夹心巧克力",
+        "path": "休闲食品>巧克力>夹心巧克力",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37140,
+        "name": "黑巧克力",
+        "path": "休闲食品>巧克力>黑巧克力",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37156,
+        "name": "巧克力豆",
+        "path": "休闲食品>巧克力>巧克力豆",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37145,
+        "name": "牛奶巧克力",
+        "path": "休闲食品>巧克力>牛奶巧克力",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 38377,
+        "name": "巧克力制品",
+        "path": "休闲食品>巧克力>巧克力制品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37149,
+        "name": "松露巧克力",
+        "path": "休闲食品>巧克力>松露巧克力",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37151,
+        "name": "混合巧克力",
+        "path": "休闲食品>巧克力>混合巧克力",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36833,
+        "name": "松子",
+        "path": "休闲食品>坚果炒货>松子",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36869,
+        "name": "坚果棒/坚果丸子",
+        "path": "休闲食品>坚果炒货>坚果棒/坚果丸子",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36871,
+        "name": "鹰嘴豆",
+        "path": "休闲食品>坚果炒货>鹰嘴豆",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36839,
+        "name": "开心果",
+        "path": "休闲食品>坚果炒货>开心果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36840,
+        "name": "腰果",
+        "path": "休闲食品>坚果炒货>腰果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36873,
+        "name": "香榧子",
+        "path": "休闲食品>坚果炒货>香榧子",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36842,
+        "name": "核桃",
+        "path": "休闲食品>坚果炒货>核桃",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36875,
+        "name": "杏仁",
+        "path": "休闲食品>坚果炒货>杏仁",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36844,
+        "name": "夏威夷果",
+        "path": "休闲食品>坚果炒货>夏威夷果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36846,
+        "name": "巴旦木/桃仁",
+        "path": "休闲食品>坚果炒货>巴旦木/桃仁",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37167,
+        "name": "坚果礼盒",
+        "path": "休闲食品>坚果炒货>坚果礼盒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37169,
+        "name": "每日坚果",
+        "path": "休闲食品>坚果炒货>每日坚果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37170,
+        "name": "混合坚果",
+        "path": "休闲食品>坚果炒货>混合坚果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36850,
+        "name": "长寿果/碧根果",
+        "path": "休闲食品>坚果炒货>长寿果/碧根果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37172,
+        "name": "瓜子/葵花籽",
+        "path": "休闲食品>坚果炒货>瓜子/葵花籽",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36854,
+        "name": "板栗",
+        "path": "休闲食品>坚果炒货>板栗",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36855,
+        "name": "山核桃",
+        "path": "休闲食品>坚果炒货>山核桃",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 38616,
+        "name": "炒/烤黑豆",
+        "path": "休闲食品>坚果炒货>炒/烤黑豆",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36858,
+        "name": "花生",
+        "path": "休闲食品>坚果炒货>花生",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36829,
+        "name": "南瓜子",
+        "path": "休闲食品>坚果炒货>南瓜子",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37110,
+        "name": "低温粽子",
+        "path": "休闲食品>节庆食品>低温粽子",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37114,
+        "name": "粽子",
+        "path": "休闲食品>节庆食品>粽子",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37116,
+        "name": "月饼",
+        "path": "休闲食品>节庆食品>月饼",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36613,
+        "name": "海苔",
+        "path": "休闲食品>海味零食>海苔",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36618,
+        "name": "虾零食",
+        "path": "休闲食品>海味零食>虾零食",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36605,
+        "name": "海味零食礼包/礼盒",
+        "path": "休闲食品>海味零食>海味零食礼包/礼盒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36621,
+        "name": "蟹/贝零食",
+        "path": "休闲食品>海味零食>蟹/贝零食",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36606,
+        "name": "鱼零食",
+        "path": "休闲食品>海味零食>鱼零食",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37138,
+        "name": "水果罐头",
+        "path": "休闲食品>罐头食品>水果罐头",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37132,
+        "name": "水产类罐头",
+        "path": "休闲食品>罐头食品>水产类罐头",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 37118,
+        "name": "畜肉类罐头",
+        "path": "休闲食品>罐头食品>畜肉类罐头",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36576,
+        "name": "牛肉类",
+        "path": "休闲食品>肉类零食>牛肉类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36595,
+        "name": "猪肉类",
+        "path": "休闲食品>肉类零食>猪肉类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36583,
+        "name": "鸡肉类",
+        "path": "休闲食品>肉类零食>鸡肉类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36602,
+        "name": "其他肉类",
+        "path": "休闲食品>肉类零食>其他肉类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36603,
+        "name": "肉类零食礼包/礼盒",
+        "path": "休闲食品>肉类零食>肉类零食礼包/礼盒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36589,
+        "name": "鸭肉类",
+        "path": "休闲食品>肉类零食>鸭肉类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36968,
+        "name": "奶片/奶贝",
+        "path": "休闲食品>奶制品零食>奶片/奶贝",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 36972,
+        "name": "冻干酸奶块",
+        "path": "休闲食品>奶制品零食>冻干酸奶块",
+        "available": true,
+        "hasAuth": true
+      }
+    ],
+    "1000141955": [
+      {
+        "categoryCode": 5021,
+        "name": "巧克力",
+        "path": "食品饮料>进口食品>巧克力",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13756,
+        "name": "连锁超市会员卡",
+        "path": "本地生活/旅游出行>生活服务>连锁超市会员卡",
+        "available": true,
+        "hasAuth": true
+      }
+    ],
+    "1000598847": [
+      {
+        "categoryCode": 655,
+        "name": "手机",
+        "path": "手机通讯>手机>手机",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13658,
+        "name": "移动电源",
+        "path": "手机通讯>手机配件>移动电源",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13659,
+        "name": "苹果周边",
+        "path": "手机通讯>手机配件>苹果周边",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13661,
+        "name": "数据线",
+        "path": "手机通讯>手机配件>数据线",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 863,
+        "name": "蓝牙耳机",
+        "path": "手机通讯>手机配件>蓝牙耳机",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9190,
+        "name": "太阳镜/眼镜框",
+        "path": "奢侈品>奢侈品>太阳镜/眼镜框",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 5266,
+        "name": "创意礼品",
+        "path": "奢侈品>平台专用类目>创意礼品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6964,
+        "name": "行车记录仪",
+        "path": "汽车用品>车载电器>行车记录仪",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6807,
+        "name": "车载净化器",
+        "path": "汽车用品>车载电器>车载净化器",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6749,
+        "name": "电源",
+        "path": "汽车用品>车载电器>电源",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9248,
+        "name": "轮胎",
+        "path": "汽车用品>维修保养>轮胎",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6756,
+        "name": "防冻液",
+        "path": "汽车用品>维修保养>防冻液",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11849,
+        "name": "汽机油",
+        "path": "汽车用品>维修保养>汽机油",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11850,
+        "name": "汽车养护品",
+        "path": "汽车用品>维修保养>汽车养护品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11878,
+        "name": "清洁剂",
+        "path": "汽车用品>美容清洗>清洁剂",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13254,
+        "name": "洗车毛巾",
+        "path": "汽车用品>美容清洗>洗车毛巾",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11889,
+        "name": "其它功能小件",
+        "path": "汽车用品>汽车装饰>其它功能小件",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6785,
+        "name": "车载香水",
+        "path": "汽车用品>汽车装饰>车载香水",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11953,
+        "name": "车身装饰件",
+        "path": "汽车用品>汽车装饰>车身装饰件",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11883,
+        "name": "汽车脚垫",
+        "path": "汽车用品>汽车装饰>汽车脚垫",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11886,
+        "name": "车内除味剂",
+        "path": "汽车用品>汽车装饰>车内除味剂",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11887,
+        "name": "头枕腰靠",
+        "path": "汽车用品>汽车装饰>头枕腰靠",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6796,
+        "name": "应急救援",
+        "path": "汽车用品>安全自驾>应急救援",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12357,
+        "name": "点读机/笔",
+        "path": "数码>电子教育>点读机/笔",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12359,
+        "name": "AI启蒙/早教益智",
+        "path": "数码>电子教育>AI启蒙/早教益智",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 841,
+        "name": "音箱/音响",
+        "path": "数码>影音娱乐>音箱/音响",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 854,
+        "name": "电池/充电器",
+        "path": "数码>数码配件>电池/充电器",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15265,
+        "name": "蚊帐",
+        "path": "家纺>床上用品>蚊帐",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15266,
+        "name": "牛皮席",
+        "path": "家纺>床上用品>牛皮席",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15267,
+        "name": "草席/藤席",
+        "path": "家纺>床上用品>草席/藤席",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15272,
+        "name": "床单/床笠",
+        "path": "家纺>床上用品>床单/床笠",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15273,
+        "name": "毛毯",
+        "path": "家纺>床上用品>毛毯",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15274,
+        "name": "床垫/床褥",
+        "path": "家纺>床上用品>床垫/床褥",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15275,
+        "name": "被套",
+        "path": "家纺>床上用品>被套",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15276,
+        "name": "枕巾枕套",
+        "path": "家纺>床上用品>枕巾枕套",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15277,
+        "name": "电热毯",
+        "path": "家纺>床上用品>电热毯",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15251,
+        "name": "三件套",
+        "path": "家纺>床上用品>三件套",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15252,
+        "name": "四件套",
+        "path": "家纺>床上用品>四件套",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15253,
+        "name": "多件套",
+        "path": "家纺>床上用品>多件套",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15254,
+        "name": "羽绒/羽毛被",
+        "path": "家纺>床上用品>羽绒/羽毛被",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15255,
+        "name": "蚕丝被",
+        "path": "家纺>床上用品>蚕丝被",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15256,
+        "name": "羊毛/驼毛被",
+        "path": "家纺>床上用品>羊毛/驼毛被",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15257,
+        "name": "纤维被",
+        "path": "家纺>床上用品>纤维被",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15258,
+        "name": "棉花被",
+        "path": "家纺>床上用品>棉花被",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15259,
+        "name": "乳胶枕",
+        "path": "家纺>床上用品>乳胶枕",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15260,
+        "name": "记忆枕",
+        "path": "家纺>床上用品>记忆枕",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15261,
+        "name": "花草枕",
+        "path": "家纺>床上用品>花草枕",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15262,
+        "name": "纤维枕",
+        "path": "家纺>床上用品>纤维枕",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15263,
+        "name": "羽绒枕",
+        "path": "家纺>床上用品>羽绒枕",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15280,
+        "name": "毛巾礼盒套装",
+        "path": "家纺>居家布艺>毛巾礼盒套装",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15281,
+        "name": "地毯",
+        "path": "家纺>居家布艺>地毯",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15282,
+        "name": "地垫",
+        "path": "家纺>居家布艺>地垫",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15283,
+        "name": "抱枕靠垫",
+        "path": "家纺>居家布艺>抱枕靠垫",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15285,
+        "name": "沙发垫套",
+        "path": "家纺>居家布艺>沙发垫套",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15278,
+        "name": "毛巾",
+        "path": "家纺>居家布艺>毛巾",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15279,
+        "name": "浴巾",
+        "path": "家纺>居家布艺>浴巾",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6911,
+        "name": "男士外穿拖鞋",
+        "path": "鞋靴>流行男鞋>男士外穿拖鞋",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6920,
+        "name": "女士雪地靴",
+        "path": "鞋靴>时尚女鞋>女士雪地靴",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9775,
+        "name": "女士外穿拖鞋",
+        "path": "鞋靴>时尚女鞋>女士外穿拖鞋",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7002,
+        "name": "狗干粮",
+        "path": "宠物生活>猫狗主粮>狗干粮",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7003,
+        "name": "猫干粮",
+        "path": "宠物生活>猫狗主粮>猫干粮",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7008,
+        "name": "饼干奶酪",
+        "path": "宠物生活>猫狗零食>饼干奶酪",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7009,
+        "name": "猫零食",
+        "path": "宠物生活>猫狗零食>猫零食",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7006,
+        "name": "狗零食",
+        "path": "宠物生活>猫狗零食>狗零食",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11983,
+        "name": "口/耳/眼清洁",
+        "path": "宠物生活>猫狗医疗保健>口/耳/眼清洁",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7018,
+        "name": "食具水具",
+        "path": "宠物生活>猫狗日用>食具水具",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7020,
+        "name": "猫砂",
+        "path": "宠物生活>猫狗日用>猫砂",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7021,
+        "name": "清洁除味",
+        "path": "宠物生活>猫狗日用>清洁除味",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7025,
+        "name": "狗玩具",
+        "path": "宠物生活>猫狗玩具>狗玩具",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7028,
+        "name": "猫狗牵引绳/项圈/胸背带",
+        "path": "宠物生活>猫/狗出行用品>猫狗牵引绳/项圈/胸背带",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7035,
+        "name": "浴液",
+        "path": "宠物生活>猫/狗美容护理工具>浴液",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13781,
+        "name": "收纳袋/包",
+        "path": "生活日用>收纳用品>收纳袋/包",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13782,
+        "name": "收纳柜",
+        "path": "生活日用>收纳用品>收纳柜",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13783,
+        "name": "收纳箱",
+        "path": "生活日用>收纳用品>收纳箱",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1632,
+        "name": "蚊帐",
+        "path": "生活日用>家纺>蚊帐",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2688,
+        "name": "电热毯",
+        "path": "生活日用>家纺>电热毯",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1633,
+        "name": "抱枕靠垫",
+        "path": "生活日用>家纺>抱枕靠垫",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1634,
+        "name": "毛巾浴巾",
+        "path": "生活日用>家纺>毛巾浴巾",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11160,
+        "name": "地毯",
+        "path": "生活日用>家纺>地毯",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11161,
+        "name": "沙发垫套/椅垫",
+        "path": "生活日用>家纺>沙发垫套/椅垫",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1626,
+        "name": "床品套件",
+        "path": "生活日用>家纺>床品套件",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1627,
+        "name": "被子",
+        "path": "生活日用>家纺>被子",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11963,
+        "name": "凉席",
+        "path": "生活日用>家纺>凉席",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1628,
+        "name": "枕芯",
+        "path": "生活日用>家纺>枕芯",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1629,
+        "name": "床单/床笠",
+        "path": "生活日用>家纺>床单/床笠",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1630,
+        "name": "毯子",
+        "path": "生活日用>家纺>毯子",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1631,
+        "name": "床垫/床褥",
+        "path": "生活日用>家纺>床垫/床褥",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1648,
+        "name": "台灯",
+        "path": "生活日用>灯具>台灯",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13188,
+        "name": "特殊商品",
+        "path": "生活日用>日用杂货>特殊商品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1655,
+        "name": "收纳用品",
+        "path": "生活日用>日用杂货>收纳用品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1656,
+        "name": "雨伞雨具",
+        "path": "生活日用>日用杂货>雨伞雨具",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1657,
+        "name": "日杂小件",
+        "path": "生活日用>日用杂货>日杂小件",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1659,
+        "name": "家装软饰",
+        "path": "生活日用>日用杂货>家装软饰",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1660,
+        "name": "洗晒/熨烫",
+        "path": "生活日用>日用杂货>洗晒/熨烫",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11167,
+        "name": "保暖防护",
+        "path": "生活日用>日用杂货>保暖防护",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6292,
+        "name": "减压玩具",
+        "path": "玩具乐器>创意减压>减压玩具",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6293,
+        "name": "创意玩具",
+        "path": "玩具乐器>创意减压>创意玩具",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6280,
+        "name": "积木",
+        "path": "玩具乐器>积木拼插>积木",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6282,
+        "name": "拼图",
+        "path": "玩具乐器>积木拼插>拼图",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6286,
+        "name": "立体拼插",
+        "path": "玩具乐器>积木拼插>立体拼插",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6265,
+        "name": "跳舞毯/游戏毯",
+        "path": "玩具乐器>跳舞毯/游戏毯>跳舞毯/游戏毯",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6266,
+        "name": "爬行垫/毯",
+        "path": "玩具乐器>跳舞毯/游戏毯>爬行垫/毯",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6269,
+        "name": "戏水玩具",
+        "path": "玩具乐器>跳舞毯/游戏毯>戏水玩具",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6281,
+        "name": "手工彩泥",
+        "path": "玩具乐器>绘画/DIY>手工彩泥",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6283,
+        "name": "绘画工具",
+        "path": "玩具乐器>绘画/DIY>绘画工具",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6272,
+        "name": "电影周边",
+        "path": "玩具乐器>潮玩/动漫/IP周边>电影周边",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6273,
+        "name": "卡通/动漫周边",
+        "path": "玩具乐器>潮玩/动漫/IP周边>卡通/动漫周边",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6245,
+        "name": "遥控车",
+        "path": "玩具乐器>遥控/电动玩具>遥控车",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6246,
+        "name": "遥控飞机",
+        "path": "玩具乐器>遥控/电动玩具>遥控飞机",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6248,
+        "name": "机器人",
+        "path": "玩具乐器>遥控/电动玩具>机器人",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6249,
+        "name": "轨道/助力",
+        "path": "玩具乐器>遥控/电动玩具>轨道/助力",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6254,
+        "name": "动物玩偶公仔",
+        "path": "玩具乐器>毛绒布艺>动物玩偶公仔",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6261,
+        "name": "车模",
+        "path": "玩具乐器>静态模型>车模",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6257,
+        "name": "换装娃娃",
+        "path": "玩具乐器>娃娃玩具>换装娃娃",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6276,
+        "name": "摇铃/床铃",
+        "path": "玩具乐器>早教/智能玩具>摇铃/床铃",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6277,
+        "name": "早教启智",
+        "path": "玩具乐器>早教/智能玩具>早教启智",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7063,
+        "name": "健身架",
+        "path": "玩具乐器>早教/智能玩具>健身架",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 21488,
+        "name": "洗衣凝珠",
+        "path": "家庭清洁/纸品>衣物清洁/护理>洗衣凝珠",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15924,
+        "name": "普通洗衣液",
+        "path": "家庭清洁/纸品>衣物清洁/护理>普通洗衣液",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15925,
+        "name": "洗衣粉",
+        "path": "家庭清洁/纸品>衣物清洁/护理>洗衣粉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15926,
+        "name": "普通洗衣皂",
+        "path": "家庭清洁/纸品>衣物清洁/护理>普通洗衣皂",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15927,
+        "name": "柔顺护理剂",
+        "path": "家庭清洁/纸品>衣物清洁/护理>柔顺护理剂",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15928,
+        "name": "除菌剂",
+        "path": "家庭清洁/纸品>衣物清洁/护理>除菌剂",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15929,
+        "name": "特色衣物清洁/护理用品",
+        "path": "家庭清洁/纸品>衣物清洁/护理>特色衣物清洁/护理用品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15936,
+        "name": "地板清洁剂",
+        "path": "家庭清洁/纸品>家庭环境清洁>地板清洁剂",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15937,
+        "name": "其它清洁用品",
+        "path": "家庭清洁/纸品>家庭环境清洁>其它清洁用品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15930,
+        "name": "洗洁精",
+        "path": "家庭清洁/纸品>家庭环境清洁>洗洁精",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15931,
+        "name": "油污清洁剂",
+        "path": "家庭清洁/纸品>家庭环境清洁>油污清洁剂",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15932,
+        "name": "除湿干燥剂",
+        "path": "家庭清洁/纸品>家庭环境清洁>除湿干燥剂",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15933,
+        "name": "洁厕灵",
+        "path": "家庭清洁/纸品>家庭环境清洁>洁厕灵",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15934,
+        "name": "空调清洁剂",
+        "path": "家庭清洁/纸品>家庭环境清洁>空调清洁剂",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15935,
+        "name": "消毒液",
+        "path": "家庭清洁/纸品>家庭环境清洁>消毒液",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15938,
+        "name": "驱蚊用品",
+        "path": "家庭清洁/纸品>驱蚊驱虫>驱蚊用品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15939,
+        "name": "灭鼠用品",
+        "path": "家庭清洁/纸品>驱蚊驱虫>灭鼠用品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15940,
+        "name": "皮具护理品",
+        "path": "家庭清洁/纸品>皮具护理>皮具护理品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15941,
+        "name": "护理工具",
+        "path": "家庭清洁/纸品>皮具护理>护理工具",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15908,
+        "name": "抽纸",
+        "path": "家庭清洁/纸品>清洁纸品>抽纸",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15909,
+        "name": "卷纸",
+        "path": "家庭清洁/纸品>清洁纸品>卷纸",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15910,
+        "name": "手帕纸",
+        "path": "家庭清洁/纸品>清洁纸品>手帕纸",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15911,
+        "name": "湿巾",
+        "path": "家庭清洁/纸品>清洁纸品>湿巾",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15912,
+        "name": "厨房纸巾",
+        "path": "家庭清洁/纸品>清洁纸品>厨房纸巾",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15913,
+        "name": "湿厕纸",
+        "path": "家庭清洁/纸品>清洁纸品>湿厕纸",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15914,
+        "name": "一次性清洁/护理纸品",
+        "path": "家庭清洁/纸品>清洁纸品>一次性清洁/护理纸品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15920,
+        "name": "手套/鞋套/围裙",
+        "path": "家庭清洁/纸品>清洁用具>手套/鞋套/围裙",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15921,
+        "name": "清洁刷具",
+        "path": "家庭清洁/纸品>清洁用具>清洁刷具",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15922,
+        "name": "其它清洁工具",
+        "path": "家庭清洁/纸品>清洁用具>其它清洁工具",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15923,
+        "name": "清洁用具配件",
+        "path": "家庭清洁/纸品>清洁用具>清洁用具配件",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 22291,
+        "name": "垃圾袋",
+        "path": "家庭清洁/纸品>清洁用具>垃圾袋",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15916,
+        "name": "垃圾桶",
+        "path": "家庭清洁/纸品>清洁用具>垃圾桶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15917,
+        "name": "拖把",
+        "path": "家庭清洁/纸品>清洁用具>拖把",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15919,
+        "name": "抹布/百洁布",
+        "path": "家庭清洁/纸品>清洁用具>抹布/百洁布",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 736,
+        "name": "纸类",
+        "path": "电脑、办公>文具>纸类",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 4837,
+        "name": "办公文具",
+        "path": "电脑、办公>文具>办公文具",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12376,
+        "name": "画具画材",
+        "path": "电脑、办公>文具>画具画材",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 4840,
+        "name": "文件管理",
+        "path": "电脑、办公>文具>文件管理",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1449,
+        "name": "学生文具",
+        "path": "电脑、办公>文具>学生文具",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7371,
+        "name": "本册/便签",
+        "path": "电脑、办公>文具>本册/便签",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2603,
+        "name": "笔类",
+        "path": "电脑、办公>文具>笔类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 717,
+        "name": "打印机",
+        "path": "电脑、办公>办公设备>打印机",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 689,
+        "name": "键盘",
+        "path": "电脑、办公>外设产品>键盘",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1047,
+        "name": "插座/转换器",
+        "path": "电脑、办公>外设产品>插座/转换器",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2694,
+        "name": "平板电脑",
+        "path": "电脑、办公>电脑整机>平板电脑",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 5146,
+        "name": "平板电脑配件",
+        "path": "电脑、办公>电脑整机>平板电脑配件",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9249,
+        "name": "电炖锅",
+        "path": "家用电器>厨房小电>电炖锅",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 803,
+        "name": "潮流厨电",
+        "path": "家用电器>厨房小电>潮流厨电",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 899,
+        "name": "面包机",
+        "path": "家用电器>厨房小电>面包机",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 753,
+        "name": "电饭煲",
+        "path": "家用电器>厨房小电>电饭煲",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 881,
+        "name": "电压力锅",
+        "path": "家用电器>厨房小电>电压力锅",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 754,
+        "name": "多功能锅",
+        "path": "家用电器>厨房小电>多功能锅",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 755,
+        "name": "料理机",
+        "path": "家用电器>厨房小电>料理机",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 756,
+        "name": "豆浆机",
+        "path": "家用电器>厨房小电>豆浆机",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 757,
+        "name": "电磁炉/电陶炉",
+        "path": "家用电器>厨房小电>电磁炉/电陶炉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 758,
+        "name": "微波炉",
+        "path": "家用电器>厨房小电>微波炉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 759,
+        "name": "电烤箱",
+        "path": "家用电器>厨房小电>电烤箱",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 760,
+        "name": "电热水壶",
+        "path": "家用电器>厨房小电>电热水壶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 761,
+        "name": "咖啡机及周边配件",
+        "path": "家用电器>厨房小电>咖啡机及周边配件",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13116,
+        "name": "榨汁机/料理机",
+        "path": "家用电器>厨房小电>榨汁机/料理机",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13118,
+        "name": "电烧烤炉",
+        "path": "家用电器>厨房小电>电烧烤炉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 897,
+        "name": "蒸汽/电动拖把",
+        "path": "家用电器>生活电器>蒸汽/电动拖把",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 898,
+        "name": "净水器",
+        "path": "家用电器>生活电器>净水器",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1283,
+        "name": "除湿机",
+        "path": "家用电器>生活电器>除湿机",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 806,
+        "name": "电话机",
+        "path": "家用电器>生活电器>电话机",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 745,
+        "name": "吸尘器",
+        "path": "家用电器>生活电器>吸尘器",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12394,
+        "name": "扫地机器人",
+        "path": "家用电器>生活电器>扫地机器人",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 747,
+        "name": "取暖器",
+        "path": "家用电器>生活电器>取暖器",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 748,
+        "name": "加湿器",
+        "path": "家用电器>生活电器>加湿器",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 749,
+        "name": "空气净化器",
+        "path": "家用电器>生活电器>空气净化器",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 751,
+        "name": "电风扇",
+        "path": "家用电器>生活电器>电风扇",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13236,
+        "name": "特殊商品",
+        "path": "家用电器>生活电器>特殊商品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 825,
+        "name": "潮流生活电器",
+        "path": "家用电器>生活电器>潮流生活电器",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1279,
+        "name": "挂烫机/熨斗",
+        "path": "家用电器>生活电器>挂烫机/熨斗",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12400,
+        "name": "卷/直发器",
+        "path": "家用电器>个护健康>卷/直发器",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 739,
+        "name": "剃须刀",
+        "path": "家用电器>个护健康>剃须刀",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 740,
+        "name": "电吹风",
+        "path": "家用电器>个护健康>电吹风",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 741,
+        "name": "电动牙刷",
+        "path": "家用电器>个护健康>电动牙刷",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 742,
+        "name": "剃/脱毛器",
+        "path": "家用电器>个护健康>剃/脱毛器",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1287,
+        "name": "理发器",
+        "path": "家用电器>个护健康>理发器",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 967,
+        "name": "按摩器",
+        "path": "家用电器>个护健康>按摩器",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1289,
+        "name": "电子秤",
+        "path": "家用电器>个护健康>电子秤",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 969,
+        "name": "潮流护理电器",
+        "path": "家用电器>个护健康>潮流护理电器",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 795,
+        "name": "美容器",
+        "path": "家用电器>个护健康>美容器",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9744,
+        "name": "男士内裤",
+        "path": "服饰内衣>内衣>男士内裤",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9748,
+        "name": "连裤袜/丝袜",
+        "path": "服饰内衣>内衣>连裤袜/丝袜",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12010,
+        "name": "休闲袜",
+        "path": "服饰内衣>内衣>休闲袜",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9743,
+        "name": "女士内裤",
+        "path": "服饰内衣>内衣>女士内裤",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9730,
+        "name": "男士夹克",
+        "path": "服饰内衣>男装>男士夹克",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1349,
+        "name": "男士T恤",
+        "path": "服饰内衣>男装>男士T恤",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11988,
+        "name": "吊带/背心",
+        "path": "服饰内衣>女装>吊带/背心",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9435,
+        "name": "白酒",
+        "path": "酒类>白酒>白酒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9436,
+        "name": "黄酒/养生酒",
+        "path": "酒类>白酒>黄酒/养生酒",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9437,
+        "name": "洋酒",
+        "path": "酒类>白酒>洋酒",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9438,
+        "name": "葡萄酒",
+        "path": "酒类>白酒>葡萄酒",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9439,
+        "name": "啤酒",
+        "path": "酒类>白酒>啤酒",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15601,
+        "name": "干红葡萄酒",
+        "path": "酒类>葡萄酒>干红葡萄酒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14738,
+        "name": "白兰地/干邑",
+        "path": "酒类>洋酒>白兰地/干邑",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14739,
+        "name": "威士忌",
+        "path": "酒类>洋酒>威士忌",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15604,
+        "name": "清酒/烧酒",
+        "path": "酒类>洋酒>清酒/烧酒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15605,
+        "name": "鸡尾酒/预调酒",
+        "path": "酒类>洋酒>鸡尾酒/预调酒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15606,
+        "name": "其它洋酒",
+        "path": "酒类>洋酒>其它洋酒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14742,
+        "name": "伏特加",
+        "path": "酒类>洋酒>伏特加",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14743,
+        "name": "力娇酒",
+        "path": "酒类>洋酒>力娇酒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14744,
+        "name": "朗姆酒",
+        "path": "酒类>洋酒>朗姆酒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14745,
+        "name": "龙舌兰",
+        "path": "酒类>洋酒>龙舌兰",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14746,
+        "name": "金酒",
+        "path": "酒类>洋酒>金酒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15602,
+        "name": "啤酒",
+        "path": "酒类>啤酒>啤酒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14756,
+        "name": "黄酒",
+        "path": "酒类>黄酒/养生酒>黄酒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16868,
+        "name": "美甲工具",
+        "path": "美妆护肤>美妆工具>美甲工具",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16861,
+        "name": "化妆棉/绵柔巾/一次性洗脸巾",
+        "path": "美妆护肤>美妆工具>化妆棉/绵柔巾/一次性洗脸巾",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1392,
+        "name": "面膜",
+        "path": "美妆护肤>面部护肤>面膜",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1393,
+        "name": "眼部护理",
+        "path": "美妆护肤>面部护肤>眼部护理",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1396,
+        "name": "套装/礼盒",
+        "path": "美妆护肤>面部护肤>套装/礼盒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16836,
+        "name": "润唇膏",
+        "path": "美妆护肤>面部护肤>润唇膏",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13544,
+        "name": "卸妆",
+        "path": "美妆护肤>面部护肤>卸妆",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1416,
+        "name": "剃须",
+        "path": "美妆护肤>面部护肤>剃须",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13546,
+        "name": "面部精华",
+        "path": "美妆护肤>面部护肤>面部精华",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13547,
+        "name": "眼霜/眼部精华",
+        "path": "美妆护肤>面部护肤>眼霜/眼部精华",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13548,
+        "name": "防晒",
+        "path": "美妆护肤>面部护肤>防晒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1389,
+        "name": "洁面",
+        "path": "美妆护肤>面部护肤>洁面",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1390,
+        "name": "爽肤水/化妆水",
+        "path": "美妆护肤>面部护肤>爽肤水/化妆水",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1391,
+        "name": "面霜",
+        "path": "美妆护肤>面部护肤>面霜",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1394,
+        "name": "颈部",
+        "path": "美妆护肤>身体护理>颈部",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2562,
+        "name": "手足",
+        "path": "美妆护肤>身体护理>手足",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1397,
+        "name": "洗发",
+        "path": "美妆护肤>身体护理>洗发",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1398,
+        "name": "护发",
+        "path": "美妆护肤>身体护理>护发",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1399,
+        "name": "造型",
+        "path": "美妆护肤>身体护理>造型",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1400,
+        "name": "染发",
+        "path": "美妆护肤>身体护理>染发",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1401,
+        "name": "沐浴",
+        "path": "美妆护肤>身体护理>沐浴",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11929,
+        "name": "套装",
+        "path": "美妆护肤>身体护理>套装",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 5162,
+        "name": "磨砂/浴盐",
+        "path": "美妆护肤>身体护理>磨砂/浴盐",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1402,
+        "name": "香皂",
+        "path": "美妆护肤>身体护理>香皂",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 5148,
+        "name": "洗发护发",
+        "path": "美妆护肤>身体护理>洗发护发",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 5164,
+        "name": "纤体塑形",
+        "path": "美妆护肤>身体护理>纤体塑形",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1405,
+        "name": "牙膏/牙粉",
+        "path": "美妆护肤>口腔护理>牙膏/牙粉",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1406,
+        "name": "牙刷/牙线",
+        "path": "美妆护肤>口腔护理>牙刷/牙线",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1407,
+        "name": "漱口水",
+        "path": "美妆护肤>口腔护理>漱口水",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11970,
+        "name": "一次性用品",
+        "path": "美妆护肤>清洁用品>一次性用品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1667,
+        "name": "清洁工具",
+        "path": "美妆护肤>清洁用品>清洁工具",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1669,
+        "name": "驱虫用品",
+        "path": "美妆护肤>清洁用品>驱虫用品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1670,
+        "name": "皮具护理",
+        "path": "美妆护肤>清洁用品>皮具护理",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1671,
+        "name": "纸品湿巾",
+        "path": "美妆护肤>清洁用品>纸品湿巾",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1662,
+        "name": "衣物清洁",
+        "path": "美妆护肤>清洁用品>衣物清洁",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1663,
+        "name": "家庭清洁",
+        "path": "美妆护肤>清洁用品>家庭清洁",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1408,
+        "name": "卫生巾",
+        "path": "美妆护肤>女性护理>卫生巾",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1409,
+        "name": "卫生护垫",
+        "path": "美妆护肤>女性护理>卫生护垫",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1410,
+        "name": "私密护理",
+        "path": "美妆护肤>女性护理>私密护理",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11922,
+        "name": "洗发",
+        "path": "美妆护肤>洗发护发>洗发",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6739,
+        "name": "套装",
+        "path": "美妆护肤>洗发护发>套装",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11923,
+        "name": "护发",
+        "path": "美妆护肤>洗发护发>护发",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11924,
+        "name": "染发",
+        "path": "美妆护肤>洗发护发>染发",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11925,
+        "name": "造型",
+        "path": "美妆护肤>洗发护发>造型",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1425,
+        "name": "口红",
+        "path": "美妆护肤>香水彩妆>口红",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16852,
+        "name": "气垫BB/BB霜",
+        "path": "美妆护肤>香水彩妆>气垫BB/BB霜",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1429,
+        "name": "美妆工具",
+        "path": "美妆护肤>香水彩妆>美妆工具",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11932,
+        "name": "香水",
+        "path": "美妆护肤>香水彩妆>香水",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16838,
+        "name": "剃须",
+        "path": "美妆护肤>男士面部护肤>剃须",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12116,
+        "name": "折叠车",
+        "path": "运动户外>骑行运动>折叠车",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12117,
+        "name": "山地车",
+        "path": "运动户外>骑行运动>山地车",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12118,
+        "name": "电动车",
+        "path": "运动户外>骑行运动>电动车",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12123,
+        "name": "冲锋衣裤",
+        "path": "运动户外>户外服饰>冲锋衣裤",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12146,
+        "name": "冲浪潜水",
+        "path": "运动户外>户外装备>冲浪潜水",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12143,
+        "name": "救援装备",
+        "path": "运动户外>户外装备>救援装备",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9766,
+        "name": "运动长裤",
+        "path": "运动户外>运动服饰>运动长裤",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12113,
+        "name": "其他器械",
+        "path": "运动户外>健身训练>其他器械",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1696,
+        "name": "网球拍",
+        "path": "运动户外>体育用品>网球拍",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1697,
+        "name": "足球",
+        "path": "运动户外>体育用品>足球",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1698,
+        "name": "篮球",
+        "path": "运动户外>体育用品>篮球",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1695,
+        "name": "羽毛球拍",
+        "path": "运动户外>体育用品>羽毛球拍",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12195,
+        "name": "安全座椅",
+        "path": "母婴>安全座椅>安全座椅",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 3977,
+        "name": "儿童配饰",
+        "path": "母婴>童装>儿童配饰",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14938,
+        "name": "家居服",
+        "path": "母婴>童装>家居服",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11227,
+        "name": "儿童内裤",
+        "path": "母婴>童装>儿童内裤",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14940,
+        "name": "儿童袜",
+        "path": "母婴>童装>儿童袜",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7052,
+        "name": "婴幼儿奶粉",
+        "path": "母婴>奶粉>婴幼儿奶粉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7054,
+        "name": "孕妈奶粉",
+        "path": "母婴>奶粉>孕妈奶粉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1537,
+        "name": "益生菌/初乳",
+        "path": "母婴>营养辅食>益生菌/初乳",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1538,
+        "name": "钙铁锌/维生素",
+        "path": "母婴>营养辅食>钙铁锌/维生素",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9399,
+        "name": "面粉/面条",
+        "path": "母婴>营养辅食>面粉/面条",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1533,
+        "name": "米粉/米糊/粥/谷物米",
+        "path": "母婴>营养辅食>米粉/米糊/粥/谷物米",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1534,
+        "name": "果泥/果汁",
+        "path": "母婴>营养辅食>果泥/果汁",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7055,
+        "name": "DHA",
+        "path": "母婴>营养辅食>DHA",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12191,
+        "name": "宝宝零食/儿童零食",
+        "path": "母婴>营养辅食>宝宝零食/儿童零食",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12198,
+        "name": "待产护理",
+        "path": "母婴>妈妈专区>待产护理",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 5000,
+        "name": "孕产妇洗护",
+        "path": "母婴>妈妈专区>孕产妇洗护",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13292,
+        "name": "哺乳用品",
+        "path": "母婴>妈妈专区>哺乳用品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7057,
+        "name": "婴童纸尿裤",
+        "path": "母婴>尿裤>婴童纸尿裤",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7058,
+        "name": "成人尿裤",
+        "path": "母婴>尿裤>成人尿裤",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1546,
+        "name": "婴童拉拉裤",
+        "path": "母婴>尿裤>婴童拉拉裤",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1548,
+        "name": "婴儿湿巾",
+        "path": "母婴>尿裤>婴儿湿巾",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1552,
+        "name": "儿童餐具",
+        "path": "母婴>喂养用品>儿童餐具",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1553,
+        "name": "牙胶安抚",
+        "path": "母婴>喂养用品>牙胶安抚",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7060,
+        "name": "奶瓶奶嘴",
+        "path": "母婴>喂养用品>奶瓶奶嘴",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 7061,
+        "name": "水壶/水杯",
+        "path": "母婴>喂养用品>水壶/水杯",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13287,
+        "name": "食物存储",
+        "path": "母婴>喂养用品>食物存储",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1550,
+        "name": "吸奶器",
+        "path": "母婴>喂养用品>吸奶器",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1551,
+        "name": "暖奶消毒",
+        "path": "母婴>喂养用品>暖奶消毒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1555,
+        "name": "洗发沐浴",
+        "path": "母婴>婴童洗护>洗发沐浴",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1556,
+        "name": "婴童护肤",
+        "path": "母婴>婴童洗护>婴童护肤",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1557,
+        "name": "洗衣液/皂",
+        "path": "母婴>婴童洗护>洗衣液/皂",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1558,
+        "name": "奶瓶清洗",
+        "path": "母婴>婴童洗护>奶瓶清洗",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1559,
+        "name": "日常护理",
+        "path": "母婴>婴童洗护>日常护理",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1560,
+        "name": "驱蚊用品",
+        "path": "母婴>婴童洗护>驱蚊用品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13288,
+        "name": "洗澡用具",
+        "path": "母婴>婴童洗护>洗澡用具",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13289,
+        "name": "婴童口腔护理",
+        "path": "母婴>婴童洗护>婴童口腔护理",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1562,
+        "name": "座便器/子母马桶盖",
+        "path": "母婴>婴童洗护>座便器/子母马桶盖",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1568,
+        "name": "学步车",
+        "path": "母婴>童车童床>学步车",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12192,
+        "name": "儿童滑板车",
+        "path": "母婴>童车童床>儿童滑板车",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1569,
+        "name": "三轮车",
+        "path": "母婴>童车童床>三轮车",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1563,
+        "name": "婴儿推车/遛娃车",
+        "path": "母婴>童车童床>婴儿推车/遛娃车",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1564,
+        "name": "婴儿床",
+        "path": "母婴>童车童床>婴儿床",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1565,
+        "name": "婴幼儿餐椅/学坐椅",
+        "path": "母婴>童车童床>婴幼儿餐椅/学坐椅",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1566,
+        "name": "自行车",
+        "path": "母婴>童车童床>自行车",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1567,
+        "name": "儿童电动车",
+        "path": "母婴>童车童床>儿童电动车",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13290,
+        "name": "婴童睡袋/抱被",
+        "path": "母婴>婴童寝居>婴童睡袋/抱被",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6316,
+        "name": "婴童床品套件",
+        "path": "母婴>婴童寝居>婴童床品套件",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14944,
+        "name": "儿童拖鞋",
+        "path": "母婴>童鞋>儿童拖鞋",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14950,
+        "name": "儿童皮靴/棉靴",
+        "path": "母婴>童鞋>儿童皮靴/棉靴",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13760,
+        "name": "烘焙原料",
+        "path": "食品饮料>粮油调味>烘焙原料",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2675,
+        "name": "米",
+        "path": "食品饮料>粮油调味>米",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2676,
+        "name": "食用油",
+        "path": "食品饮料>粮油调味>食用油",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2677,
+        "name": "调味品",
+        "path": "食品饮料>粮油调味>调味品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2678,
+        "name": "南北干货",
+        "path": "食品饮料>粮油调味>南北干货",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2679,
+        "name": "方便食品",
+        "path": "食品饮料>粮油调味>方便食品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2680,
+        "name": "有机食品",
+        "path": "食品饮料>粮油调味>有机食品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13789,
+        "name": "面",
+        "path": "食品饮料>粮油调味>面",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13790,
+        "name": "杂粮",
+        "path": "食品饮料>粮油调味>杂粮",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2642,
+        "name": "月饼",
+        "path": "食品饮料>节庆食品/礼券>月饼",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 4935,
+        "name": "粽子",
+        "path": "食品饮料>节庆食品/礼券>粽子",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1601,
+        "name": "冲饮谷物",
+        "path": "食品饮料>饮料冲调>冲饮谷物",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1602,
+        "name": "饮料",
+        "path": "食品饮料>饮料冲调>饮料",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 3986,
+        "name": "咖啡",
+        "path": "食品饮料>饮料冲调>咖啡",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12200,
+        "name": "蜂蜜/柚子茶",
+        "path": "食品饮料>饮料冲调>蜂蜜/柚子茶",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12201,
+        "name": "成人奶粉",
+        "path": "食品饮料>饮料冲调>成人奶粉",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9434,
+        "name": "牛奶乳品",
+        "path": "食品饮料>饮料冲调>牛奶乳品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 10975,
+        "name": "饮用水",
+        "path": "食品饮料>饮料冲调>饮用水",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12208,
+        "name": "乌龙茶",
+        "path": "食品饮料>茗茶>乌龙茶",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12209,
+        "name": "花草茶",
+        "path": "食品饮料>茗茶>花草茶",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12210,
+        "name": "花果茶",
+        "path": "食品饮料>茗茶>花果茶",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12211,
+        "name": "养生茶",
+        "path": "食品饮料>茗茶>养生茶",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12214,
+        "name": "其它茶",
+        "path": "食品饮料>茗茶>其它茶",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12204,
+        "name": "普洱",
+        "path": "食品饮料>茗茶>普洱",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12206,
+        "name": "绿茶",
+        "path": "食品饮料>茗茶>绿茶",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12207,
+        "name": "红茶",
+        "path": "食品饮料>茗茶>红茶",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 5024,
+        "name": "米面调味",
+        "path": "食品饮料>进口食品>米面调味",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12215,
+        "name": "牛奶乳品",
+        "path": "食品饮料>进口食品>牛奶乳品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15051,
+        "name": "水",
+        "path": "食品饮料>进口食品>水",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15052,
+        "name": "饮料",
+        "path": "食品饮料>进口食品>饮料",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 5020,
+        "name": "饼干蛋糕",
+        "path": "食品饮料>进口食品>饼干蛋糕",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15053,
+        "name": "咖啡",
+        "path": "食品饮料>进口食品>咖啡",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 5021,
+        "name": "巧克力",
+        "path": "食品饮料>进口食品>巧克力",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15054,
+        "name": "油",
+        "path": "食品饮料>进口食品>油",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 5022,
+        "name": "休闲零食",
+        "path": "食品饮料>进口食品>休闲零食",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15055,
+        "name": "方便食品",
+        "path": "食品饮料>进口食品>方便食品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 5023,
+        "name": "冲调品",
+        "path": "食品饮料>进口食品>冲调品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1590,
+        "name": "豆干/素食零食",
+        "path": "食品饮料>休闲食品>豆干/素食零食",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1591,
+        "name": "坚果炒货",
+        "path": "食品饮料>休闲食品>坚果炒货",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1592,
+        "name": "肉干肉脯",
+        "path": "食品饮料>休闲食品>肉干肉脯",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1593,
+        "name": "蜜饯果干",
+        "path": "食品饮料>休闲食品>蜜饯果干",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1594,
+        "name": "糖果",
+        "path": "食品饮料>休闲食品>糖果",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15050,
+        "name": "膨化食品",
+        "path": "食品饮料>休闲食品>膨化食品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1595,
+        "name": "糕点/点心",
+        "path": "食品饮料>休闲食品>糕点/点心",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13757,
+        "name": "熟食腊味",
+        "path": "食品饮料>休闲食品>熟食腊味",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9200,
+        "name": "美容养颜",
+        "path": "医疗保健>减肥塑身>美容养颜",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9201,
+        "name": "增强免疫",
+        "path": "医疗保健>减肥塑身>增强免疫",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9202,
+        "name": "骨骼健康",
+        "path": "医疗保健>减肥塑身>骨骼健康",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9203,
+        "name": "调节三高",
+        "path": "医疗保健>减肥塑身>调节三高",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9205,
+        "name": "明目益智",
+        "path": "医疗保健>减肥塑身>明目益智",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9208,
+        "name": "补肾强身",
+        "path": "医疗保健>减肥塑身>补肾强身",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12649,
+        "name": "婴儿营养",
+        "path": "医疗保健>减肥塑身>婴儿营养",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9216,
+        "name": "维生素/矿物质",
+        "path": "医疗保健>酵素>维生素/矿物质",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12625,
+        "name": "褪黑素",
+        "path": "医疗保健>酵素>褪黑素",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12177,
+        "name": "牛初乳",
+        "path": "医疗保健>酵素>牛初乳",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12626,
+        "name": "叶黄素",
+        "path": "医疗保健>酵素>叶黄素",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12178,
+        "name": "酵素",
+        "path": "医疗保健>酵素>酵素",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9221,
+        "name": "鱼油/磷脂",
+        "path": "医疗保健>酵素>鱼油/磷脂",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12629,
+        "name": "其他",
+        "path": "医疗保健>酵素>其他",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9226,
+        "name": "辅酶Q10",
+        "path": "医疗保健>酵素>辅酶Q10",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9227,
+        "name": "葡萄籽",
+        "path": "医疗保健>酵素>葡萄籽",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12172,
+        "name": "益生菌",
+        "path": "医疗保健>酵素>益生菌",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12174,
+        "name": "膳食纤维",
+        "path": "医疗保健>酵素>膳食纤维",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9215,
+        "name": "蛋白质",
+        "path": "医疗保健>酵素>蛋白质",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12179,
+        "name": "燕窝",
+        "path": "医疗保健>药食同源>燕窝",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12180,
+        "name": "阿胶",
+        "path": "医疗保健>药食同源>阿胶",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12182,
+        "name": "养生茶饮",
+        "path": "医疗保健>药食同源>养生茶饮",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12186,
+        "name": "保健蜂产品",
+        "path": "医疗保健>药食同源>保健蜂产品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12619,
+        "name": "其他",
+        "path": "医疗保健>药食同源>其他",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9230,
+        "name": "人参/西洋参",
+        "path": "医疗保健>药食同源>人参/西洋参",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12610,
+        "name": "震动棒",
+        "path": "医疗保健>计生情趣>震动棒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1502,
+        "name": "避孕套",
+        "path": "医疗保健>计生情趣>避孕套",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1508,
+        "name": "养生器械",
+        "path": "医疗保健>保健器械>养生器械",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12189,
+        "name": "血压计",
+        "path": "医疗保健>保健器械>血压计",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 1517,
+        "name": "口罩",
+        "path": "医疗保健>护理护具>口罩",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16768,
+        "name": "发胶/定型喷雾",
+        "path": "个人护理>美发造型>发胶/定型喷雾",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16763,
+        "name": "盖白染发膏",
+        "path": "个人护理>美发造型>盖白染发膏",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16764,
+        "name": "漂发/烫发水",
+        "path": "个人护理>美发造型>漂发/烫发水",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16765,
+        "name": "啫喱膏/水",
+        "path": "个人护理>美发造型>啫喱膏/水",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16767,
+        "name": "弹力素",
+        "path": "个人护理>美发造型>弹力素",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16787,
+        "name": "足贴",
+        "path": "个人护理>身体护理>足贴",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16793,
+        "name": "护理工具",
+        "path": "个人护理>身体护理>护理工具",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16778,
+        "name": "润肤",
+        "path": "个人护理>身体护理>润肤",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16779,
+        "name": "沐浴露",
+        "path": "个人护理>身体护理>沐浴露",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16795,
+        "name": "其它身体护理",
+        "path": "个人护理>身体护理>其它身体护理",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16780,
+        "name": "香皂",
+        "path": "个人护理>身体护理>香皂",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16796,
+        "name": "纤体塑形",
+        "path": "个人护理>身体护理>纤体塑形",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16782,
+        "name": "洗手液",
+        "path": "个人护理>身体护理>洗手液",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16798,
+        "name": "颈部护理",
+        "path": "个人护理>身体护理>颈部护理",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16783,
+        "name": "护手霜/手膜/手部精华",
+        "path": "个人护理>身体护理>护手霜/手膜/手部精华",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16800,
+        "name": "卫生巾",
+        "path": "个人护理>女性护理>卫生巾",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16801,
+        "name": "卫生棉条",
+        "path": "个人护理>女性护理>卫生棉条",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 21489,
+        "name": "裤型卫生巾",
+        "path": "个人护理>女性护理>裤型卫生巾",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16802,
+        "name": "卫生护垫",
+        "path": "个人护理>女性护理>卫生护垫",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16803,
+        "name": "私密护理",
+        "path": "个人护理>女性护理>私密护理",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16804,
+        "name": "女性护理套装",
+        "path": "个人护理>女性护理>女性护理套装",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16805,
+        "name": "其它女性护理产品",
+        "path": "个人护理>女性护理>其它女性护理产品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16816,
+        "name": "其它口腔护理产品",
+        "path": "个人护理>口腔护理>其它口腔护理产品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16806,
+        "name": "牙膏",
+        "path": "个人护理>口腔护理>牙膏",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16808,
+        "name": "牙贴",
+        "path": "个人护理>口腔护理>牙贴",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16809,
+        "name": "牙刷",
+        "path": "个人护理>口腔护理>牙刷",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16810,
+        "name": "牙线/牙线棒/牙签",
+        "path": "个人护理>口腔护理>牙线/牙线棒/牙签",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16812,
+        "name": "漱口水",
+        "path": "个人护理>口腔护理>漱口水",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16813,
+        "name": "口喷/电子口喷",
+        "path": "个人护理>口腔护理>口喷/电子口喷",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16815,
+        "name": "口腔护理套装",
+        "path": "个人护理>口腔护理>口腔护理套装",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16756,
+        "name": "洗发水",
+        "path": "个人护理>洗发护发>洗发水",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16757,
+        "name": "护发素",
+        "path": "个人护理>洗发护发>护发素",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16758,
+        "name": "发膜",
+        "path": "个人护理>洗发护发>发膜",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16760,
+        "name": "润发精华",
+        "path": "个人护理>洗发护发>润发精华",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 16761,
+        "name": "洗护套装",
+        "path": "个人护理>洗发护发>洗护套装",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12071,
+        "name": "男士双肩包",
+        "path": "箱包皮具>男包>男士双肩包",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 5265,
+        "name": "书包",
+        "path": "箱包皮具>功能箱包>书包",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2588,
+        "name": "旅行包",
+        "path": "箱包皮具>功能箱包>旅行包",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 2589,
+        "name": "行李箱",
+        "path": "箱包皮具>功能箱包>行李箱",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 5258,
+        "name": "女士双肩包",
+        "path": "箱包皮具>女包>女士双肩包",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 28171,
+        "name": "电动自行车",
+        "path": "摩托车/电动车>电动车>电动自行车",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6230,
+        "name": "碗",
+        "path": "厨具>餐具>碗",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6231,
+        "name": "筷子",
+        "path": "厨具>餐具>筷子",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6232,
+        "name": "一次性用品",
+        "path": "厨具>餐具>一次性用品",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6199,
+        "name": "炒锅",
+        "path": "厨具>烹饪锅具>炒锅",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6200,
+        "name": "平底锅/煎锅/烤盘",
+        "path": "厨具>烹饪锅具>平底锅/煎锅/烤盘",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6201,
+        "name": "高压锅",
+        "path": "厨具>烹饪锅具>高压锅",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6202,
+        "name": "蒸锅",
+        "path": "厨具>烹饪锅具>蒸锅",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6205,
+        "name": "锅具套装",
+        "path": "厨具>烹饪锅具>锅具套装",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6215,
+        "name": "保鲜盒",
+        "path": "厨具>厨房储物>保鲜盒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11977,
+        "name": "厨房置物架",
+        "path": "厨具>厨房储物>厨房置物架",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11978,
+        "name": "厨房DIY/小工具",
+        "path": "厨具>厨房储物>厨房DIY/小工具",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6211,
+        "name": "刀具套装",
+        "path": "厨具>刀剪菜板>刀具套装",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6212,
+        "name": "砧板",
+        "path": "厨具>刀剪菜板>砧板",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6224,
+        "name": "保温壶",
+        "path": "厨具>水具>保温壶",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6225,
+        "name": "酒杯/酒具",
+        "path": "厨具>水具>酒杯/酒具",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6220,
+        "name": "塑料杯",
+        "path": "厨具>水具>塑料杯",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6221,
+        "name": "玻璃杯",
+        "path": "厨具>水具>玻璃杯",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6222,
+        "name": "陶瓷/马克杯",
+        "path": "厨具>水具>陶瓷/马克杯",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 6223,
+        "name": "保温杯",
+        "path": "厨具>水具>保温杯",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11142,
+        "name": "凳子",
+        "path": "家具>沙发类>凳子",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9880,
+        "name": "椅子",
+        "path": "家具>椅类>椅子",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11973,
+        "name": "电脑桌",
+        "path": "家具>桌类>电脑桌",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9888,
+        "name": "层架/置物架",
+        "path": "家具>架类>层架/置物架",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9885,
+        "name": "鞋架",
+        "path": "家具>架类>鞋架",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9891,
+        "name": "家用梯",
+        "path": "家具>户外家具>家用梯",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13537,
+        "name": "儿童书桌",
+        "path": "家具>儿童家具>儿童书桌",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13573,
+        "name": "叶菜类",
+        "path": "生鲜>蔬菜>叶菜类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13574,
+        "name": "茄果瓜类",
+        "path": "生鲜>蔬菜>茄果瓜类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13575,
+        "name": "根茎类",
+        "path": "生鲜>蔬菜>根茎类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13576,
+        "name": "鲜菌菇",
+        "path": "生鲜>蔬菜>鲜菌菇",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13577,
+        "name": "葱姜蒜椒",
+        "path": "生鲜>蔬菜>葱姜蒜椒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13578,
+        "name": "半加工蔬菜",
+        "path": "生鲜>蔬菜>半加工蔬菜",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13587,
+        "name": "鸡肉",
+        "path": "生鲜>禽肉蛋品>鸡肉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13588,
+        "name": "鸭肉",
+        "path": "生鲜>禽肉蛋品>鸭肉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12250,
+        "name": "蛋类",
+        "path": "生鲜>禽肉蛋品>蛋类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15123,
+        "name": "西式烘焙",
+        "path": "生鲜>面点烘焙>西式烘焙",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13592,
+        "name": "水饺/馄饨",
+        "path": "生鲜>面点烘焙>水饺/馄饨",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13593,
+        "name": "汤圆/元宵",
+        "path": "生鲜>面点烘焙>汤圆/元宵",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13594,
+        "name": "面点",
+        "path": "生鲜>面点烘焙>面点",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13595,
+        "name": "火锅丸料",
+        "path": "生鲜>面点烘焙>火锅丸料",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13596,
+        "name": "方便菜",
+        "path": "生鲜>面点烘焙>方便菜",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12247,
+        "name": "猪肉",
+        "path": "生鲜>猪牛羊肉>猪肉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13582,
+        "name": "牛肉",
+        "path": "生鲜>猪牛羊肉>牛肉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13583,
+        "name": "羊肉",
+        "path": "生鲜>猪牛羊肉>羊肉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13568,
+        "name": "柠檬",
+        "path": "生鲜>水果>柠檬",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13570,
+        "name": "桃",
+        "path": "生鲜>水果>桃",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13571,
+        "name": "特色小众水果",
+        "path": "生鲜>水果>特色小众水果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13572,
+        "name": "水果礼盒",
+        "path": "生鲜>水果>水果礼盒",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 14053,
+        "name": "瓜",
+        "path": "生鲜>水果>瓜",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15565,
+        "name": "冷冻榴莲",
+        "path": "生鲜>水果>冷冻榴莲",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15568,
+        "name": "椰青",
+        "path": "生鲜>水果>椰青",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13554,
+        "name": "苹果",
+        "path": "生鲜>水果>苹果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13555,
+        "name": "橙子",
+        "path": "生鲜>水果>橙子",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13556,
+        "name": "奇异果/猕猴桃",
+        "path": "生鲜>水果>奇异果/猕猴桃",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13557,
+        "name": "车厘子/樱桃",
+        "path": "生鲜>水果>车厘子/樱桃",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13558,
+        "name": "芒果",
+        "path": "生鲜>水果>芒果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13559,
+        "name": "蓝莓",
+        "path": "生鲜>水果>蓝莓",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13560,
+        "name": "火龙果",
+        "path": "生鲜>水果>火龙果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13561,
+        "name": "葡萄/提子",
+        "path": "生鲜>水果>葡萄/提子",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 17305,
+        "name": "枣",
+        "path": "生鲜>水果>枣",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13562,
+        "name": "柚子",
+        "path": "生鲜>水果>柚子",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13563,
+        "name": "香蕉",
+        "path": "生鲜>水果>香蕉",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 17307,
+        "name": "木瓜",
+        "path": "生鲜>水果>木瓜",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13564,
+        "name": "牛油果",
+        "path": "生鲜>水果>牛油果",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13565,
+        "name": "梨",
+        "path": "生鲜>水果>梨",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13566,
+        "name": "菠萝/凤梨",
+        "path": "生鲜>水果>菠萝/凤梨",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13567,
+        "name": "桔/橘",
+        "path": "生鲜>水果>桔/橘",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13601,
+        "name": "冷藏饮料",
+        "path": "生鲜>乳品冷饮>冷藏饮料",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13603,
+        "name": "冰淇淋",
+        "path": "生鲜>乳品冷饮>冰淇淋",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13604,
+        "name": "低温奶",
+        "path": "生鲜>乳品冷饮>低温奶",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15247,
+        "name": "奶酪黄油",
+        "path": "生鲜>乳品冷饮>奶酪黄油",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12240,
+        "name": "海参",
+        "path": "生鲜>海鲜水产>海参",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12241,
+        "name": "鱼类",
+        "path": "生鲜>海鲜水产>鱼类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15618,
+        "name": "软足类",
+        "path": "生鲜>海鲜水产>软足类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12242,
+        "name": "虾类",
+        "path": "生鲜>海鲜水产>虾类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12243,
+        "name": "蟹类",
+        "path": "生鲜>海鲜水产>蟹类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 15620,
+        "name": "海鲜制品",
+        "path": "生鲜>海鲜水产>海鲜制品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 12244,
+        "name": "贝类",
+        "path": "生鲜>海鲜水产>贝类",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13579,
+        "name": "甲鱼/牛蛙/海胆/特色冰鲜冷冻水产",
+        "path": "生鲜>海鲜水产>甲鱼/牛蛙/海胆/特色冰鲜冷冻水产",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 17038,
+        "name": "海鲜卡券",
+        "path": "生鲜>海鲜水产>海鲜卡券",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 21456,
+        "name": "火锅食材",
+        "path": "生鲜>预制菜>火锅食材",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 21457,
+        "name": "肉禽菜肴",
+        "path": "生鲜>预制菜>肉禽菜肴",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 21458,
+        "name": "肉制品",
+        "path": "生鲜>预制菜>肉制品",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9898,
+        "name": "台灯",
+        "path": "家装建材>灯饰照明>台灯",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9900,
+        "name": "壁灯",
+        "path": "家装建材>灯饰照明>壁灯",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9903,
+        "name": "LED灯源",
+        "path": "家装建材>灯饰照明>LED灯源",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9917,
+        "name": "沐浴桶",
+        "path": "家装建材>厨房卫浴>沐浴桶",
+        "available": false,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9920,
+        "name": "家用五金",
+        "path": "家装建材>五金工具>家用五金",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 9921,
+        "name": "手动工具",
+        "path": "家装建材>五金工具>手动工具",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 13821,
+        "name": "工具配件",
+        "path": "家装建材>五金工具>工具配件",
+        "available": true,
+        "hasAuth": true
+      },
+      {
+        "categoryCode": 11958,
+        "name": "接线板/排插",
+        "path": "家装建材>电工电料>接线板/排插",
+        "available": false,
+        "hasAuth": true
+      }
+    ]
+  }
+}

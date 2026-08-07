@@ -1,0 +1,13 @@
+{
+  "name": "test_marriage",
+  "apiMode": true,
+  "labels": [
+    {
+      "labelId": 217789,
+      "label": "婚姻状况",
+      "search": "婚姻",
+      "values": ["未婚"],
+      "deselect": []
+    }
+  ]
+}

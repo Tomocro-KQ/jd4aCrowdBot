@@ -1,0 +1,76 @@
+{
+  "name": "B_浏览广告",
+  "source": "captured_2026-08-06",
+  "condition": [
+    {
+      "cardTitle": "浏览行为",
+      "cardCode": 400659,
+      "labelId": 400659,
+      "categoryPath": "我的收藏>我的收藏>浏览行为",
+      "cardType": "view",
+      "entityType": "behaviorV2",
+      "key": "view",
+      "screen": "all",
+      "quickAudienceDateRange": {
+        "startDate": "",
+        "endDate": "",
+        "range": 0,
+        "yesterday": false
+      },
+      "dimension": 1,
+      "brandName": "MEMBER'S MARK",
+      "brandCode": "958913",
+      "isRelativeTime": true,
+      "startRelativeDay": 30,
+      "endRelativeDay": 1,
+      "frequency": {
+        "operator": "nolimit"
+      },
+      "modelFlag": "all",
+      "price": {
+        "operator": "nolimit"
+      },
+      "displayDef": "近30天 不限次 浏览过 品牌整体 是 MEMBER'S MARK 且 店铺经营模式为全部 商品价格为 不限元 的人",
+      "isValid": true,
+      "type": 2,
+      "name": "浏览行为"
+    },
+    {
+      "type": 1,
+      "name": "交",
+      "calcType": "AND"
+    },
+    {
+      "cardTitle": "广告行为",
+      "cardCode": 400271,
+      "labelId": 400271,
+      "categoryPath": "我的收藏>我的收藏>广告行为",
+      "key": "impression",
+      "entityType": "behaviorV2",
+      "cardType": "advertisement",
+      "lineName": "搜索快车-普通计划",
+      "line": "80010020",
+      "behaviorType": "impression",
+      "isRelativeTime": true,
+      "startRelativeDay": 7,
+      "endRelativeDay": 1,
+      "screen": "all",
+      "quickAudienceDateRange": {
+        "startDate": "",
+        "endDate": "",
+        "range": 0,
+        "yesterday": false
+      },
+      "frequency": {
+        "operator": "nolimit"
+      },
+      "dimension": 1,
+      "brandName": "MEMBER'S MARK",
+      "brandCode": "958913",
+      "displayDef": "近7天 搜索快车-普通计划 不限次 曝光了 品牌整体 是 MEMBER'S MARK 的人",
+      "isValid": true,
+      "type": 2,
+      "name": "广告行为"
+    }
+  ]
+}

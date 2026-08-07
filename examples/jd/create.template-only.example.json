@@ -1,0 +1,6 @@
+{
+  "apiMode": true,
+  "payloadTemplate": "catalog/payloads/create-template.json",
+  "name": "test_template",
+  "labels": []
+}

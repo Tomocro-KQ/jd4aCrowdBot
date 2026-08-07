@@ -1,0 +1,29 @@
+{
+  "name": "estimate_complex",
+  "labels": [
+    {
+      "labelId": 240387,
+      "label": "年龄_new",
+      "values": ["26~30岁"],
+      "deselect": []
+    },
+    {
+      "operator": "AND"
+    },
+    {
+      "labelId": 240432,
+      "label": "职业_new",
+      "values": ["金融从业者"],
+      "deselect": []
+    },
+    {
+      "operator": "OR"
+    },
+    {
+      "labelId": 240572,
+      "label": "学历_new",
+      "values": ["博士"],
+      "deselect": []
+    }
+  ]
+}

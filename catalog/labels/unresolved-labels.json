@@ -1,0 +1,2207 @@
+[
+  {
+    "labelId": 400019,
+    "code": "customize400019",
+    "name": "空气净化器功能",
+    "groupPath": "商品偏好>3C/家电>家用电器",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400019"
+    ]
+  },
+  {
+    "labelId": 400055,
+    "code": "customize400055",
+    "name": "手机CPU核数",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400055"
+    ]
+  },
+  {
+    "labelId": 400043,
+    "code": "customize400043",
+    "name": "手机屏幕尺寸",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400043"
+    ]
+  },
+  {
+    "labelId": 400063,
+    "code": "customize400063",
+    "name": "手机屏幕分辨率",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400063"
+    ]
+  },
+  {
+    "labelId": 400075,
+    "code": "customize400075",
+    "name": "手机电池容量",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400075"
+    ]
+  },
+  {
+    "labelId": 400051,
+    "code": "customize400051",
+    "name": "手机功能热点",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400051"
+    ]
+  },
+  {
+    "labelId": 400199,
+    "code": "customize400199",
+    "name": "手机后置摄像头像素",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400199"
+    ]
+  },
+  {
+    "labelId": 400047,
+    "code": "customize400047",
+    "name": "手机机身厚度",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400047"
+    ]
+  },
+  {
+    "labelId": 400059,
+    "code": "customize400059",
+    "name": "手机机身颜色",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400059"
+    ]
+  },
+  {
+    "labelId": 400143,
+    "code": "customize400143",
+    "name": "手机壳保护方式",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400143"
+    ]
+  },
+  {
+    "labelId": 400127,
+    "code": "customize400127",
+    "name": "手机壳材质",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400127"
+    ]
+  },
+  {
+    "labelId": 400119,
+    "code": "customize400119",
+    "name": "手机壳风格",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400119"
+    ]
+  },
+  {
+    "labelId": 400123,
+    "code": "customize400123",
+    "name": "手机壳款式",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400123"
+    ]
+  },
+  {
+    "labelId": 400135,
+    "code": "customize400135",
+    "name": "手机壳适用人群",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400135"
+    ]
+  },
+  {
+    "labelId": 400131,
+    "code": "customize400131",
+    "name": "手机壳元素",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400131"
+    ]
+  },
+  {
+    "labelId": 400139,
+    "code": "customize400139",
+    "name": "手机壳主题",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400139"
+    ]
+  },
+  {
+    "labelId": 400211,
+    "code": "customize400211",
+    "name": "手机拍照特点",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400211"
+    ]
+  },
+  {
+    "labelId": 400195,
+    "code": "customize400195",
+    "name": "手机前置摄像头像素",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400195"
+    ]
+  },
+  {
+    "labelId": 400203,
+    "code": "customize400203",
+    "name": "手机是否双卡支持",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400203"
+    ]
+  },
+  {
+    "labelId": 400183,
+    "code": "customize400183",
+    "name": "手机贴膜特点",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400183"
+    ]
+  },
+  {
+    "labelId": 400067,
+    "code": "customize400067",
+    "name": "手机网络制式",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400067"
+    ]
+  },
+  {
+    "labelId": 400207,
+    "code": "customize400207",
+    "name": "手机游戏配置",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400207"
+    ]
+  },
+  {
+    "labelId": 400191,
+    "code": "customize400191",
+    "name": "数据线长度",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400191"
+    ]
+  },
+  {
+    "labelId": 400187,
+    "code": "customize400187",
+    "name": "数据线接口类型",
+    "groupPath": "商品偏好>3C/家电>手机",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400187"
+    ]
+  },
+  {
+    "labelId": 400079,
+    "code": "customize400079",
+    "name": "耳机/耳麦功能用途",
+    "groupPath": "商品偏好>3C/家电>数码",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400079"
+    ]
+  },
+  {
+    "labelId": 400087,
+    "code": "customize400087",
+    "name": "耳机/耳麦适用音乐类型",
+    "groupPath": "商品偏好>3C/家电>数码",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400087"
+    ]
+  },
+  {
+    "labelId": 400083,
+    "code": "customize400083",
+    "name": "耳机/耳麦连接类型",
+    "groupPath": "商品偏好>3C/家电>数码",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400083"
+    ]
+  },
+  {
+    "labelId": 400095,
+    "code": "customize400095",
+    "name": "耳机发声原理",
+    "groupPath": "商品偏好>3C/家电>数码",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400095"
+    ]
+  },
+  {
+    "labelId": 400091,
+    "code": "customize400091",
+    "name": "耳机配件",
+    "groupPath": "商品偏好>3C/家电>数码",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400091"
+    ]
+  },
+  {
+    "labelId": 400115,
+    "code": "customize400115",
+    "name": "音箱材质",
+    "groupPath": "商品偏好>3C/家电>数码",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400115"
+    ]
+  },
+  {
+    "labelId": 400107,
+    "code": "customize400107",
+    "name": "音箱分类",
+    "groupPath": "商品偏好>3C/家电>数码",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400107"
+    ]
+  },
+  {
+    "labelId": 400111,
+    "code": "customize400111",
+    "name": "音箱连接方式",
+    "groupPath": "商品偏好>3C/家电>数码",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400111"
+    ]
+  },
+  {
+    "labelId": 400103,
+    "code": "customize400103",
+    "name": "音箱声道",
+    "groupPath": "商品偏好>3C/家电>数码",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400103"
+    ]
+  },
+  {
+    "labelId": 400099,
+    "code": "customize400099",
+    "name": "音箱是否有显示屏",
+    "groupPath": "商品偏好>3C/家电>数码",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400099"
+    ]
+  },
+  {
+    "labelId": 400171,
+    "code": "customize400171",
+    "name": "智能手表防水等级",
+    "groupPath": "商品偏好>3C/家电>数码",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400171"
+    ]
+  },
+  {
+    "labelId": 400167,
+    "code": "customize400167",
+    "name": "智能手表适用人群",
+    "groupPath": "商品偏好>3C/家电>数码",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400167"
+    ]
+  },
+  {
+    "labelId": 400151,
+    "code": "customize400151",
+    "name": "智能手环防水等级",
+    "groupPath": "商品偏好>3C/家电>数码",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400151"
+    ]
+  },
+  {
+    "labelId": 400147,
+    "code": "customize400147",
+    "name": "智能手环功能用途",
+    "groupPath": "商品偏好>3C/家电>数码",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400147"
+    ]
+  },
+  {
+    "labelId": 400155,
+    "code": "customize400155",
+    "name": "智能手环适用人群",
+    "groupPath": "商品偏好>3C/家电>数码",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400155"
+    ]
+  },
+  {
+    "labelId": 400163,
+    "code": "customize400163",
+    "name": "智能手环运动模式识别",
+    "groupPath": "商品偏好>3C/家电>数码",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400163"
+    ]
+  },
+  {
+    "labelId": 401507,
+    "code": "customize401507",
+    "name": "成人奶粉国产/进口",
+    "groupPath": "商品偏好>食品酒水>食品饮料",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401507"
+    ]
+  },
+  {
+    "labelId": 401503,
+    "code": "customize401503",
+    "name": "成人奶粉类型",
+    "groupPath": "商品偏好>食品酒水>食品饮料",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401503"
+    ]
+  },
+  {
+    "labelId": 401519,
+    "code": "customize401519",
+    "name": "咖啡奶茶进口/国产",
+    "groupPath": "商品偏好>食品酒水>食品饮料",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401519"
+    ]
+  },
+  {
+    "labelId": 401495,
+    "code": "customize401495",
+    "name": "粮油调味国产/进口",
+    "groupPath": "商品偏好>食品酒水>食品饮料",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401495"
+    ]
+  },
+  {
+    "labelId": 401511,
+    "code": "customize401511",
+    "name": "牛奶适用人群",
+    "groupPath": "商品偏好>食品酒水>食品饮料",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401511"
+    ]
+  },
+  {
+    "labelId": 401499,
+    "code": "customize401499",
+    "name": "牛奶乳品分类",
+    "groupPath": "商品偏好>食品酒水>食品饮料",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401499"
+    ]
+  },
+  {
+    "labelId": 401515,
+    "code": "customize401515",
+    "name": "牛奶乳品国产/进口",
+    "groupPath": "商品偏好>食品酒水>食品饮料",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401515"
+    ]
+  },
+  {
+    "labelId": 401491,
+    "code": "customize401491",
+    "name": "休闲食品国产/进口",
+    "groupPath": "商品偏好>食品酒水>食品饮料",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401491"
+    ]
+  },
+  {
+    "labelId": 401527,
+    "code": "customize401527",
+    "name": "蟹类分类",
+    "groupPath": "商品偏好>食品酒水>生鲜",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401527"
+    ]
+  },
+  {
+    "labelId": 401523,
+    "code": "customize401523",
+    "name": "蟹类原产地",
+    "groupPath": "商品偏好>食品酒水>生鲜",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401523"
+    ]
+  },
+  {
+    "labelId": 401575,
+    "code": "customize401575",
+    "name": "白酒产地",
+    "groupPath": "商品偏好>食品酒水>酒类",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401575"
+    ]
+  },
+  {
+    "labelId": 401567,
+    "code": "customize401567",
+    "name": "白酒香型",
+    "groupPath": "商品偏好>食品酒水>酒类",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401567"
+    ]
+  },
+  {
+    "labelId": 401563,
+    "code": "customize401563",
+    "name": "啤酒产地",
+    "groupPath": "商品偏好>食品酒水>酒类",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401563"
+    ]
+  },
+  {
+    "labelId": 401559,
+    "code": "customize401559",
+    "name": "啤酒分类",
+    "groupPath": "商品偏好>食品酒水>酒类",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401559"
+    ]
+  },
+  {
+    "labelId": 401555,
+    "code": "customize401555",
+    "name": "啤酒国产/进口",
+    "groupPath": "商品偏好>食品酒水>酒类",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401555"
+    ]
+  },
+  {
+    "labelId": 401551,
+    "code": "customize401551",
+    "name": "葡萄酒产地",
+    "groupPath": "商品偏好>食品酒水>酒类",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401551"
+    ]
+  },
+  {
+    "labelId": 401547,
+    "code": "customize401547",
+    "name": "葡萄酒分类",
+    "groupPath": "商品偏好>食品酒水>酒类",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401547"
+    ]
+  },
+  {
+    "labelId": 401543,
+    "code": "customize401543",
+    "name": "葡萄酒国产/进口",
+    "groupPath": "商品偏好>食品酒水>酒类",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401543"
+    ]
+  },
+  {
+    "labelId": 401539,
+    "code": "customize401539",
+    "name": "葡萄酒口感",
+    "groupPath": "商品偏好>食品酒水>酒类",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401539"
+    ]
+  },
+  {
+    "labelId": 401535,
+    "code": "customize401535",
+    "name": "葡萄酒特性",
+    "groupPath": "商品偏好>食品酒水>酒类",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401535"
+    ]
+  },
+  {
+    "labelId": 401531,
+    "code": "customize401531",
+    "name": "葡萄酒甜度",
+    "groupPath": "商品偏好>食品酒水>酒类",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401531"
+    ]
+  },
+  {
+    "labelId": 401003,
+    "code": "customize401003",
+    "name": "纸尿裤适用尺码",
+    "groupPath": "商品偏好>母婴/玩具>母婴",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401003"
+    ]
+  },
+  {
+    "labelId": 401027,
+    "code": "customize401027",
+    "name": "积木材质",
+    "groupPath": "商品偏好>母婴/玩具>玩具乐器",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401027"
+    ]
+  },
+  {
+    "labelId": 401023,
+    "code": "customize401023",
+    "name": "积木颗粒数",
+    "groupPath": "商品偏好>母婴/玩具>玩具乐器",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401023"
+    ]
+  },
+  {
+    "labelId": 401015,
+    "code": "customize401015",
+    "name": "卡通动漫适用年龄",
+    "groupPath": "商品偏好>母婴/玩具>玩具乐器",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401015"
+    ]
+  },
+  {
+    "labelId": 401019,
+    "code": "customize401019",
+    "name": "卡通动漫适用性别",
+    "groupPath": "商品偏好>母婴/玩具>玩具乐器",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401019"
+    ]
+  },
+  {
+    "labelId": 401031,
+    "code": "customize401031",
+    "name": "益智玩具分类",
+    "groupPath": "商品偏好>母婴/玩具>玩具乐器",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401031"
+    ]
+  },
+  {
+    "labelId": 400491,
+    "code": "customize400491",
+    "name": "护肤品产地（进口/国产）",
+    "groupPath": "商品偏好>个护美妆>美妆护肤",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400491"
+    ]
+  },
+  {
+    "labelId": 400503,
+    "code": "customize400503",
+    "name": "美妆工具产品产地",
+    "groupPath": "商品偏好>个护美妆>美妆护肤",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400503"
+    ]
+  },
+  {
+    "labelId": 400567,
+    "code": "customize400567",
+    "name": "美妆工具分类",
+    "groupPath": "商品偏好>个护美妆>美妆护肤",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400567"
+    ]
+  },
+  {
+    "labelId": 400611,
+    "code": "customize400611",
+    "name": "面部护肤适用人群",
+    "groupPath": "商品偏好>个护美妆>美妆护肤",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400611"
+    ]
+  },
+  {
+    "labelId": 400487,
+    "code": "customize400487",
+    "name": "面部护肤适用性别",
+    "groupPath": "商品偏好>个护美妆>美妆护肤",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400487"
+    ]
+  },
+  {
+    "labelId": 400495,
+    "code": "customize400495",
+    "name": "面部护肤品产地来源",
+    "groupPath": "商品偏好>个护美妆>美妆护肤",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400495"
+    ]
+  },
+  {
+    "labelId": 400499,
+    "code": "customize400499",
+    "name": "面部护肤品净含量",
+    "groupPath": "商品偏好>个护美妆>美妆护肤",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400499"
+    ]
+  },
+  {
+    "labelId": 400511,
+    "code": "customize400511",
+    "name": "男士护肤品产地来源（进口/国产）",
+    "groupPath": "商品偏好>个护美妆>美妆护肤",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400511"
+    ]
+  },
+  {
+    "labelId": 400603,
+    "code": "customize400603",
+    "name": "男士面部护肤产地来源",
+    "groupPath": "商品偏好>个护美妆>美妆护肤",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400603"
+    ]
+  },
+  {
+    "labelId": 400515,
+    "code": "customize400515",
+    "name": "男士面部护肤品分类",
+    "groupPath": "商品偏好>个护美妆>美妆护肤",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400515"
+    ]
+  },
+  {
+    "labelId": 400599,
+    "code": "customize400599",
+    "name": "男士面部护肤品功效",
+    "groupPath": "商品偏好>个护美妆>美妆护肤",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400599"
+    ]
+  },
+  {
+    "labelId": 400523,
+    "code": "customize400523",
+    "name": "男士面部护肤品净含量",
+    "groupPath": "商品偏好>个护美妆>美妆护肤",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400523"
+    ]
+  },
+  {
+    "labelId": 400519,
+    "code": "customize400519",
+    "name": "男士面部护肤品适合肤质",
+    "groupPath": "商品偏好>个护美妆>美妆护肤",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400519"
+    ]
+  },
+  {
+    "labelId": 400607,
+    "code": "customize400607",
+    "name": "香水彩妆包装分类",
+    "groupPath": "商品偏好>个护美妆>美妆护肤",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400607"
+    ]
+  },
+  {
+    "labelId": 400575,
+    "code": "customize400575",
+    "name": "香水彩妆的妆容效果",
+    "groupPath": "商品偏好>个护美妆>美妆护肤",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400575"
+    ]
+  },
+  {
+    "labelId": 400615,
+    "code": "customize400615",
+    "name": "香水彩妆净含量",
+    "groupPath": "商品偏好>个护美妆>美妆护肤",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400615"
+    ]
+  },
+  {
+    "labelId": 400579,
+    "code": "customize400579",
+    "name": "香水彩妆适用肤质",
+    "groupPath": "商品偏好>个护美妆>美妆护肤",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400579"
+    ]
+  },
+  {
+    "labelId": 400595,
+    "code": "customize400595",
+    "name": "香水彩妆颜色",
+    "groupPath": "商品偏好>个护美妆>美妆护肤",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400595"
+    ]
+  },
+  {
+    "labelId": 400591,
+    "code": "customize400591",
+    "name": "护手霜功效",
+    "groupPath": "商品偏好>个护美妆>个人护理",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400591"
+    ]
+  },
+  {
+    "labelId": 400535,
+    "code": "customize400535",
+    "name": "染发产品颜色",
+    "groupPath": "商品偏好>个护美妆>个人护理",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400535"
+    ]
+  },
+  {
+    "labelId": 400563,
+    "code": "customize400563",
+    "name": "洗发护发适用发质",
+    "groupPath": "商品偏好>个护美妆>个人护理",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400563"
+    ]
+  },
+  {
+    "labelId": 400531,
+    "code": "customize400531",
+    "name": "牙膏产地",
+    "groupPath": "商品偏好>个护美妆>个人护理",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400531"
+    ]
+  },
+  {
+    "labelId": 400527,
+    "code": "customize400527",
+    "name": "牙膏功效",
+    "groupPath": "商品偏好>个护美妆>个人护理",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400527"
+    ]
+  },
+  {
+    "labelId": 400387,
+    "code": "customize400387",
+    "name": "女装版型",
+    "groupPath": "商品偏好>服饰箱包>服饰内衣",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400387"
+    ]
+  },
+  {
+    "labelId": 400383,
+    "code": "customize400383",
+    "name": "女装适用年龄",
+    "groupPath": "商品偏好>服饰箱包>服饰内衣",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400383"
+    ]
+  },
+  {
+    "labelId": 400391,
+    "code": "customize400391",
+    "name": "女装毛呢大衣风格",
+    "groupPath": "商品偏好>服饰箱包>服饰内衣",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400391"
+    ]
+  },
+  {
+    "labelId": 400435,
+    "code": "customize400435",
+    "name": "潮流女包材质",
+    "groupPath": "商品偏好>服饰箱包>箱包皮具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400435"
+    ]
+  },
+  {
+    "labelId": 400439,
+    "code": "customize400439",
+    "name": "潮流女包大小",
+    "groupPath": "商品偏好>服饰箱包>箱包皮具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400439"
+    ]
+  },
+  {
+    "labelId": 400447,
+    "code": "customize400447",
+    "name": "潮流女包风格",
+    "groupPath": "商品偏好>服饰箱包>箱包皮具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400447"
+    ]
+  },
+  {
+    "labelId": 400431,
+    "code": "customize400431",
+    "name": "潮流女包颜色",
+    "groupPath": "商品偏好>服饰箱包>箱包皮具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400431"
+    ]
+  },
+  {
+    "labelId": 400407,
+    "code": "customize400407",
+    "name": "功能箱包材质",
+    "groupPath": "商品偏好>服饰箱包>箱包皮具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400407"
+    ]
+  },
+  {
+    "labelId": 400399,
+    "code": "customize400399",
+    "name": "功能箱包风格",
+    "groupPath": "商品偏好>服饰箱包>箱包皮具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400399"
+    ]
+  },
+  {
+    "labelId": 400411,
+    "code": "customize400411",
+    "name": "功能箱包适用性别",
+    "groupPath": "商品偏好>服饰箱包>箱包皮具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400411"
+    ]
+  },
+  {
+    "labelId": 400403,
+    "code": "customize400403",
+    "name": "功能箱包颜色",
+    "groupPath": "商品偏好>服饰箱包>箱包皮具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400403"
+    ]
+  },
+  {
+    "labelId": 400423,
+    "code": "customize400423",
+    "name": "精品男包材质",
+    "groupPath": "商品偏好>服饰箱包>箱包皮具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400423"
+    ]
+  },
+  {
+    "labelId": 400415,
+    "code": "customize400415",
+    "name": "精品男包风格",
+    "groupPath": "商品偏好>服饰箱包>箱包皮具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400415"
+    ]
+  },
+  {
+    "labelId": 400427,
+    "code": "customize400427",
+    "name": "精品男包适用人群",
+    "groupPath": "商品偏好>服饰箱包>箱包皮具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400427"
+    ]
+  },
+  {
+    "labelId": 400419,
+    "code": "customize400419",
+    "name": "精品男包颜色",
+    "groupPath": "商品偏好>服饰箱包>箱包皮具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400419"
+    ]
+  },
+  {
+    "labelId": 400459,
+    "code": "customize400459",
+    "name": "生活用品材质",
+    "groupPath": "商品偏好>服饰箱包>箱包皮具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400459"
+    ]
+  },
+  {
+    "labelId": 400463,
+    "code": "customize400463",
+    "name": "箱包皮具配件材料特性",
+    "groupPath": "商品偏好>服饰箱包>箱包皮具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400463"
+    ]
+  },
+  {
+    "labelId": 400451,
+    "code": "customize400451",
+    "name": "箱包皮具配件风格",
+    "groupPath": "商品偏好>服饰箱包>箱包皮具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400451"
+    ]
+  },
+  {
+    "labelId": 400395,
+    "code": "customize400395",
+    "name": "箱包皮具配件适用人群",
+    "groupPath": "商品偏好>服饰箱包>箱包皮具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400395"
+    ]
+  },
+  {
+    "labelId": 400455,
+    "code": "customize400455",
+    "name": "箱包皮具配件主材料",
+    "groupPath": "商品偏好>服饰箱包>箱包皮具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400455"
+    ]
+  },
+  {
+    "labelId": 401715,
+    "code": "customize401715",
+    "name": "板鞋功能",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401715"
+    ]
+  },
+  {
+    "labelId": 401643,
+    "code": "customize401643",
+    "name": "户外服饰功能",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401643"
+    ]
+  },
+  {
+    "labelId": 401647,
+    "code": "customize401647",
+    "name": "户外服饰适用人群",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401647"
+    ]
+  },
+  {
+    "labelId": 401635,
+    "code": "customize401635",
+    "name": "户外照明电源类型",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401635"
+    ]
+  },
+  {
+    "labelId": 401631,
+    "code": "customize401631",
+    "name": "户外照明类别",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401631"
+    ]
+  },
+  {
+    "labelId": 401627,
+    "code": "customize401627",
+    "name": "户外照明使用场景",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401627"
+    ]
+  },
+  {
+    "labelId": 401711,
+    "code": "customize401711",
+    "name": "篮球鞋功能",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401711"
+    ]
+  },
+  {
+    "labelId": 401683,
+    "code": "customize401683",
+    "name": "篮球鞋适用场地",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401683"
+    ]
+  },
+  {
+    "labelId": 401719,
+    "code": "customize401719",
+    "name": "篮球鞋选购热点",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401719"
+    ]
+  },
+  {
+    "labelId": 401639,
+    "code": "customize401639",
+    "name": "跑步机适用场所",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401639"
+    ]
+  },
+  {
+    "labelId": 401691,
+    "code": "customize401691",
+    "name": "跑步鞋功能",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401691"
+    ]
+  },
+  {
+    "labelId": 401699,
+    "code": "customize401699",
+    "name": "跑步鞋适合路面",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401699"
+    ]
+  },
+  {
+    "labelId": 401687,
+    "code": "customize401687",
+    "name": "跑步鞋适用场景",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401687"
+    ]
+  },
+  {
+    "labelId": 401695,
+    "code": "customize401695",
+    "name": "跑步鞋选购热点",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401695"
+    ]
+  },
+  {
+    "labelId": 401663,
+    "code": "customize401663",
+    "name": "徒步鞋功能",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401663"
+    ]
+  },
+  {
+    "labelId": 401655,
+    "code": "customize401655",
+    "name": "羽绒服/棉服填充物",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401655"
+    ]
+  },
+  {
+    "labelId": 401823,
+    "code": "customize401823",
+    "name": "羽绒服款式",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401823"
+    ]
+  },
+  {
+    "labelId": 401739,
+    "code": "customize401739",
+    "name": "运动服饰材质",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401739"
+    ]
+  },
+  {
+    "labelId": 401731,
+    "code": "customize401731",
+    "name": "运动服饰适用季节",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401731"
+    ]
+  },
+  {
+    "labelId": 401727,
+    "code": "customize401727",
+    "name": "运动服饰适用人群",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401727"
+    ]
+  },
+  {
+    "labelId": 401723,
+    "code": "customize401723",
+    "name": "运动裤功能",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401723"
+    ]
+  },
+  {
+    "labelId": 401743,
+    "code": "customize401743",
+    "name": "运动裤款式",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401743"
+    ]
+  },
+  {
+    "labelId": 401735,
+    "code": "customize401735",
+    "name": "运动套装适用运动",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401735"
+    ]
+  },
+  {
+    "labelId": 401747,
+    "code": "customize401747",
+    "name": "运动套装袖长",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401747"
+    ]
+  },
+  {
+    "labelId": 401667,
+    "code": "customize401667",
+    "name": "运动鞋适用人群",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401667"
+    ]
+  },
+  {
+    "labelId": 401679,
+    "code": "customize401679",
+    "name": "运动鞋是否明星同款",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401679"
+    ]
+  },
+  {
+    "labelId": 401671,
+    "code": "customize401671",
+    "name": "运动鞋鞋帮高度",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401671"
+    ]
+  },
+  {
+    "labelId": 401675,
+    "code": "customize401675",
+    "name": "运动鞋鞋底材质",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401675"
+    ]
+  },
+  {
+    "labelId": 401703,
+    "code": "customize401703",
+    "name": "运动休闲鞋功能",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401703"
+    ]
+  },
+  {
+    "labelId": 401707,
+    "code": "customize401707",
+    "name": "运动休闲鞋选购热点",
+    "groupPath": "商品偏好>鞋靴/运动>运动户外",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401707"
+    ]
+  },
+  {
+    "labelId": 401771,
+    "code": "customize401771",
+    "name": "流行男鞋的流行元素",
+    "groupPath": "商品偏好>鞋靴/运动>鞋靴",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401771"
+    ]
+  },
+  {
+    "labelId": 401755,
+    "code": "customize401755",
+    "name": "流行男鞋风格",
+    "groupPath": "商品偏好>鞋靴/运动>鞋靴",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401755"
+    ]
+  },
+  {
+    "labelId": 401751,
+    "code": "customize401751",
+    "name": "流行男鞋功能",
+    "groupPath": "商品偏好>鞋靴/运动>鞋靴",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401751"
+    ]
+  },
+  {
+    "labelId": 401807,
+    "code": "customize401807",
+    "name": "流行男鞋适用场景",
+    "groupPath": "商品偏好>鞋靴/运动>鞋靴",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401807"
+    ]
+  },
+  {
+    "labelId": 401787,
+    "code": "customize401787",
+    "name": "流行男鞋鞋跟形状",
+    "groupPath": "商品偏好>鞋靴/运动>鞋靴",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401787"
+    ]
+  },
+  {
+    "labelId": 401779,
+    "code": "customize401779",
+    "name": "流行男鞋鞋头款式",
+    "groupPath": "商品偏好>鞋靴/运动>鞋靴",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401779"
+    ]
+  },
+  {
+    "labelId": 401759,
+    "code": "customize401759",
+    "name": "时尚女鞋风格",
+    "groupPath": "商品偏好>鞋靴/运动>鞋靴",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401759"
+    ]
+  },
+  {
+    "labelId": 401795,
+    "code": "customize401795",
+    "name": "时尚女鞋跟高",
+    "groupPath": "商品偏好>鞋靴/运动>鞋靴",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401795"
+    ]
+  },
+  {
+    "labelId": 401803,
+    "code": "customize401803",
+    "name": "时尚女鞋适用季节",
+    "groupPath": "商品偏好>鞋靴/运动>鞋靴",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401803"
+    ]
+  },
+  {
+    "labelId": 401775,
+    "code": "customize401775",
+    "name": "时尚女鞋流行元素",
+    "groupPath": "商品偏好>鞋靴/运动>鞋靴",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401775"
+    ]
+  },
+  {
+    "labelId": 401791,
+    "code": "customize401791",
+    "name": "时尚女鞋鞋跟形状",
+    "groupPath": "商品偏好>鞋靴/运动>鞋靴",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401791"
+    ]
+  },
+  {
+    "labelId": 401783,
+    "code": "customize401783",
+    "name": "时尚女鞋鞋头款式",
+    "groupPath": "商品偏好>鞋靴/运动>鞋靴",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401783"
+    ]
+  },
+  {
+    "labelId": 401659,
+    "code": "customize401659",
+    "name": "鞋靴闭合方式",
+    "groupPath": "商品偏好>鞋靴/运动>鞋靴",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401659"
+    ]
+  },
+  {
+    "labelId": 400727,
+    "code": "customize400727",
+    "name": "厨房用纸原料成分",
+    "groupPath": "商品偏好>家居家装>家庭清洁",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400727"
+    ]
+  },
+  {
+    "labelId": 400763,
+    "code": "customize400763",
+    "name": "洁厕剂类型",
+    "groupPath": "商品偏好>家居家装>家庭清洁",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400763"
+    ]
+  },
+  {
+    "labelId": 400755,
+    "code": "customize400755",
+    "name": "洗洁精功效",
+    "groupPath": "商品偏好>家居家装>家庭清洁",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400755"
+    ]
+  },
+  {
+    "labelId": 400739,
+    "code": "customize400739",
+    "name": "洗衣液包装单位",
+    "groupPath": "商品偏好>家居家装>家庭清洁",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400739"
+    ]
+  },
+  {
+    "labelId": 400731,
+    "code": "customize400731",
+    "name": "洗衣液功效",
+    "groupPath": "商品偏好>家居家装>家庭清洁",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400731"
+    ]
+  },
+  {
+    "labelId": 400735,
+    "code": "customize400735",
+    "name": "洗衣液适用衣物",
+    "groupPath": "商品偏好>家居家装>家庭清洁",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400735"
+    ]
+  },
+  {
+    "labelId": 400759,
+    "code": "customize400759",
+    "name": "纤维被尺寸",
+    "groupPath": "商品偏好>家居家装>家纺",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400759"
+    ]
+  },
+  {
+    "labelId": 400743,
+    "code": "customize400743",
+    "name": "四件套适用场景",
+    "groupPath": "商品偏好>家居家装>家纺",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400743"
+    ]
+  },
+  {
+    "labelId": 400751,
+    "code": "customize400751",
+    "name": "四件套面料",
+    "groupPath": "商品偏好>家居家装>家纺",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400751"
+    ]
+  },
+  {
+    "labelId": 400747,
+    "code": "customize400747",
+    "name": "羽绒被填充物",
+    "groupPath": "商品偏好>家居家装>家纺",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400747"
+    ]
+  },
+  {
+    "labelId": 400767,
+    "code": "customize400767",
+    "name": "家居软式风格",
+    "groupPath": "商品偏好>家居家装>家居日用",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400767"
+    ]
+  },
+  {
+    "labelId": 400779,
+    "code": "customize400779",
+    "name": "家装软式适用场景",
+    "groupPath": "商品偏好>家居家装>家居日用",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400779"
+    ]
+  },
+  {
+    "labelId": 400811,
+    "code": "customize400811",
+    "name": "收纳用品材质",
+    "groupPath": "商品偏好>家居家装>家居日用",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400811"
+    ]
+  },
+  {
+    "labelId": 400807,
+    "code": "customize400807",
+    "name": "收纳用品风格",
+    "groupPath": "商品偏好>家居家装>家居日用",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400807"
+    ]
+  },
+  {
+    "labelId": 400791,
+    "code": "customize400791",
+    "name": "收纳用品适用空间",
+    "groupPath": "商品偏好>家居家装>家居日用",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400791"
+    ]
+  },
+  {
+    "labelId": 400799,
+    "code": "customize400799",
+    "name": "收纳用品适用人群",
+    "groupPath": "商品偏好>家居家装>家居日用",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400799"
+    ]
+  },
+  {
+    "labelId": 400783,
+    "code": "customize400783",
+    "name": "保温杯材质",
+    "groupPath": "商品偏好>家居家装>厨具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400783"
+    ]
+  },
+  {
+    "labelId": 400803,
+    "code": "customize400803",
+    "name": "保温杯国产/进口",
+    "groupPath": "商品偏好>家居家装>厨具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400803"
+    ]
+  },
+  {
+    "labelId": 400795,
+    "code": "customize400795",
+    "name": "保温杯适用场景",
+    "groupPath": "商品偏好>家居家装>厨具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400795"
+    ]
+  },
+  {
+    "labelId": 400787,
+    "code": "customize400787",
+    "name": "保温杯适用人群",
+    "groupPath": "商品偏好>家居家装>厨具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400787"
+    ]
+  },
+  {
+    "labelId": 400775,
+    "code": "customize400775",
+    "name": "保温杯容量",
+    "groupPath": "商品偏好>家居家装>厨具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400775"
+    ]
+  },
+  {
+    "labelId": 400771,
+    "code": "customize400771",
+    "name": "保温杯样式",
+    "groupPath": "商品偏好>家居家装>厨具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400771"
+    ]
+  },
+  {
+    "labelId": 400867,
+    "code": "customize400867",
+    "name": "玻璃杯材质",
+    "groupPath": "商品偏好>家居家装>厨具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400867"
+    ]
+  },
+  {
+    "labelId": 400871,
+    "code": "customize400871",
+    "name": "玻璃杯功能",
+    "groupPath": "商品偏好>家居家装>厨具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400871"
+    ]
+  },
+  {
+    "labelId": 400879,
+    "code": "customize400879",
+    "name": "玻璃杯国产/进口",
+    "groupPath": "商品偏好>家居家装>厨具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400879"
+    ]
+  },
+  {
+    "labelId": 400875,
+    "code": "customize400875",
+    "name": "玻璃杯花色",
+    "groupPath": "商品偏好>家居家装>厨具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400875"
+    ]
+  },
+  {
+    "labelId": 400827,
+    "code": "customize400827",
+    "name": "炒锅材质",
+    "groupPath": "商品偏好>家居家装>厨具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400827"
+    ]
+  },
+  {
+    "labelId": 400815,
+    "code": "customize400815",
+    "name": "炒锅适用炉灶",
+    "groupPath": "商品偏好>家居家装>厨具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400815"
+    ]
+  },
+  {
+    "labelId": 400819,
+    "code": "customize400819",
+    "name": "炒锅是否带盖",
+    "groupPath": "商品偏好>家居家装>厨具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400819"
+    ]
+  },
+  {
+    "labelId": 400823,
+    "code": "customize400823",
+    "name": "炒锅直径",
+    "groupPath": "商品偏好>家居家装>厨具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400823"
+    ]
+  },
+  {
+    "labelId": 400839,
+    "code": "customize400839",
+    "name": "测量工具工作环境",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400839"
+    ]
+  },
+  {
+    "labelId": 400835,
+    "code": "customize400835",
+    "name": "测量工具类别",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400835"
+    ]
+  },
+  {
+    "labelId": 400911,
+    "code": "customize400911",
+    "name": "吊灯风格",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400911"
+    ]
+  },
+  {
+    "labelId": 400907,
+    "code": "customize400907",
+    "name": "吊灯控制方式",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400907"
+    ]
+  },
+  {
+    "labelId": 400903,
+    "code": "customize400903",
+    "name": "吊灯适用场景",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400903"
+    ]
+  },
+  {
+    "labelId": 400899,
+    "code": "customize400899",
+    "name": "吊灯照射面积",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400899"
+    ]
+  },
+  {
+    "labelId": 400847,
+    "code": "customize400847",
+    "name": "开关插座插座类型",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400847"
+    ]
+  },
+  {
+    "labelId": 400843,
+    "code": "customize400843",
+    "name": "开关插座开关类型",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400843"
+    ]
+  },
+  {
+    "labelId": 400979,
+    "code": "customize400979",
+    "name": "龙头材质",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400979"
+    ]
+  },
+  {
+    "labelId": 400975,
+    "code": "customize400975",
+    "name": "马桶冲水按键类型",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400975"
+    ]
+  },
+  {
+    "labelId": 400971,
+    "code": "customize400971",
+    "name": "马桶坐便器冲水方式",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400971"
+    ]
+  },
+  {
+    "labelId": 400967,
+    "code": "customize400967",
+    "name": "马桶坐便器坑距",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400967"
+    ]
+  },
+  {
+    "labelId": 400963,
+    "code": "customize400963",
+    "name": "马桶坐便器类型",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400963"
+    ]
+  },
+  {
+    "labelId": 400955,
+    "code": "customize400955",
+    "name": "水槽形状",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400955"
+    ]
+  },
+  {
+    "labelId": 400959,
+    "code": "customize400959",
+    "name": "水槽样式",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400959"
+    ]
+  },
+  {
+    "labelId": 400891,
+    "code": "customize400891",
+    "name": "台灯适用场景",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400891"
+    ]
+  },
+  {
+    "labelId": 400895,
+    "code": "customize400895",
+    "name": "台灯色温",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400895"
+    ]
+  },
+  {
+    "labelId": 400887,
+    "code": "customize400887",
+    "name": "吸顶灯灯罩形状",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400887"
+    ]
+  },
+  {
+    "labelId": 400883,
+    "code": "customize400883",
+    "name": "吸顶灯风格",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400883"
+    ]
+  },
+  {
+    "labelId": 400863,
+    "code": "customize400863",
+    "name": "吸顶灯控制方式",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400863"
+    ]
+  },
+  {
+    "labelId": 400855,
+    "code": "customize400855",
+    "name": "吸顶灯适用场景",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400855"
+    ]
+  },
+  {
+    "labelId": 400859,
+    "code": "customize400859",
+    "name": "吸顶灯色温",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400859"
+    ]
+  },
+  {
+    "labelId": 400851,
+    "code": "customize400851",
+    "name": "吸顶灯照明功率",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400851"
+    ]
+  },
+  {
+    "labelId": 400951,
+    "code": "customize400951",
+    "name": "浴室柜风格",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400951"
+    ]
+  },
+  {
+    "labelId": 400947,
+    "code": "customize400947",
+    "name": "浴室柜台面类型",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400947"
+    ]
+  },
+  {
+    "labelId": 400943,
+    "code": "customize400943",
+    "name": "智能马桶盖功能",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400943"
+    ]
+  },
+  {
+    "labelId": 400939,
+    "code": "customize400939",
+    "name": "智能马桶盖款式",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400939"
+    ]
+  },
+  {
+    "labelId": 400935,
+    "code": "customize400935",
+    "name": "智能坐便器冲水按键类型",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400935"
+    ]
+  },
+  {
+    "labelId": 400923,
+    "code": "customize400923",
+    "name": "智能坐便器冲水方式",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400923"
+    ]
+  },
+  {
+    "labelId": 400931,
+    "code": "customize400931",
+    "name": "智能坐便器功能",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400931"
+    ]
+  },
+  {
+    "labelId": 400919,
+    "code": "customize400919",
+    "name": "智能坐便器坑距",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400919"
+    ]
+  },
+  {
+    "labelId": 400915,
+    "code": "customize400915",
+    "name": "智能坐便器类型",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400915"
+    ]
+  },
+  {
+    "labelId": 400927,
+    "code": "customize400927",
+    "name": "智能坐便器水效等级",
+    "groupPath": "商品偏好>家居家装>家装建材",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400927"
+    ]
+  },
+  {
+    "labelId": 400987,
+    "code": "customize400987",
+    "name": "餐桌饰面材质",
+    "groupPath": "商品偏好>家居家装>家具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400987"
+    ]
+  },
+  {
+    "labelId": 400983,
+    "code": "customize400983",
+    "name": "沙发风格",
+    "groupPath": "商品偏好>家居家装>家具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400983"
+    ]
+  },
+  {
+    "labelId": 400991,
+    "code": "customize400991",
+    "name": "衣柜风格",
+    "groupPath": "商品偏好>家居家装>家具",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=400991"
+    ]
+  },
+  {
+    "labelId": 401215,
+    "code": "customize401215",
+    "name": "狗零食分类",
+    "groupPath": "商品偏好>其他>宠物生活",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401215"
+    ]
+  },
+  {
+    "labelId": 401087,
+    "code": "customize401087",
+    "name": "猫粮口味",
+    "groupPath": "商品偏好>其他>宠物生活",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401087"
+    ]
+  },
+  {
+    "labelId": 401095,
+    "code": "customize401095",
+    "name": "行车记录仪屏幕尺寸",
+    "groupPath": "商品偏好>其他>汽车用品",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401095"
+    ]
+  },
+  {
+    "labelId": 401099,
+    "code": "customize401099",
+    "name": "行车记录仪操作方式",
+    "groupPath": "商品偏好>其他>汽车用品",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401099"
+    ]
+  },
+  {
+    "labelId": 401103,
+    "code": "customize401103",
+    "name": "行车记录仪拍摄角度",
+    "groupPath": "商品偏好>其他>汽车用品",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401103"
+    ]
+  },
+  {
+    "labelId": 401159,
+    "code": "customize401159",
+    "name": "汽机油等级",
+    "groupPath": "商品偏好>其他>汽车用品",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401159"
+    ]
+  },
+  {
+    "labelId": 401147,
+    "code": "customize401147",
+    "name": "汽机油分类",
+    "groupPath": "商品偏好>其他>汽车用品",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401147"
+    ]
+  },
+  {
+    "labelId": 401107,
+    "code": "customize401107",
+    "name": "汽机油类别",
+    "groupPath": "商品偏好>其他>汽车用品",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401107"
+    ]
+  },
+  {
+    "labelId": 401119,
+    "code": "customize401119",
+    "name": "奢侈品箱包材质",
+    "groupPath": "商品偏好>其他>礼品",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401119"
+    ]
+  },
+  {
+    "labelId": 401123,
+    "code": "customize401123",
+    "name": "奢侈品箱包适用场景/风格",
+    "groupPath": "商品偏好>其他>礼品",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401123"
+    ]
+  },
+  {
+    "labelId": 401127,
+    "code": "customize401127",
+    "name": "口罩功能",
+    "groupPath": "商品偏好>其他>医药保健",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401127"
+    ]
+  },
+  {
+    "labelId": 401131,
+    "code": "customize401131",
+    "name": "口罩佩戴方式",
+    "groupPath": "商品偏好>其他>医药保健",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401131"
+    ]
+  },
+  {
+    "labelId": 401135,
+    "code": "customize401135",
+    "name": "营养健康适用人群",
+    "groupPath": "商品偏好>其他>医药保健",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401135"
+    ]
+  },
+  {
+    "labelId": 401203,
+    "code": "customize401203",
+    "name": "表盘形状",
+    "groupPath": "商品偏好>其他>钟表",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401203"
+    ]
+  },
+  {
+    "labelId": 401143,
+    "code": "customize401143",
+    "name": "腕表防水性能",
+    "groupPath": "商品偏好>其他>钟表",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401143"
+    ]
+  },
+  {
+    "labelId": 401155,
+    "code": "customize401155",
+    "name": "腕表风格",
+    "groupPath": "商品偏好>其他>钟表",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401155"
+    ]
+  },
+  {
+    "labelId": 401151,
+    "code": "customize401151",
+    "name": "腕表机芯",
+    "groupPath": "商品偏好>其他>钟表",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401151"
+    ]
+  },
+  {
+    "labelId": 401199,
+    "code": "customize401199",
+    "name": "黄金手镯/手链/脚链适用人群",
+    "groupPath": "商品偏好>其他>珠宝首饰",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401199"
+    ]
+  },
+  {
+    "labelId": 401163,
+    "code": "customize401163",
+    "name": "时尚饰品风格",
+    "groupPath": "商品偏好>其他>珠宝首饰",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401163"
+    ]
+  },
+  {
+    "labelId": 401207,
+    "code": "customize401207",
+    "name": "钻戒净度",
+    "groupPath": "商品偏好>其他>珠宝首饰",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401207"
+    ]
+  },
+  {
+    "labelId": 401167,
+    "code": "customize401167",
+    "name": "钻戒用途",
+    "groupPath": "商品偏好>其他>珠宝首饰",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401167"
+    ]
+  },
+  {
+    "labelId": 401223,
+    "code": "customize401223",
+    "name": "儿童图书文学类型",
+    "groupPath": "商品偏好>其他>其他",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401223"
+    ]
+  },
+  {
+    "labelId": 401227,
+    "code": "customize401227",
+    "name": "儿童文学国家及地区",
+    "groupPath": "商品偏好>其他>其他",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401227"
+    ]
+  },
+  {
+    "labelId": 401219,
+    "code": "customize401219",
+    "name": "儿童文学适用年龄",
+    "groupPath": "商品偏好>其他>其他",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401219"
+    ]
+  },
+  {
+    "labelId": 401171,
+    "code": "customize401171",
+    "name": "二手手机屏幕尺寸",
+    "groupPath": "商品偏好>其他>其他",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401171"
+    ]
+  },
+  {
+    "labelId": 401175,
+    "code": "customize401175",
+    "name": "二手手机系统",
+    "groupPath": "商品偏好>其他>其他",
+    "remoteUrls": [
+      "/api/unilabel/common/dimension/dmpLabelEnumDim?labelId=401175"
+    ]
+  }
+]

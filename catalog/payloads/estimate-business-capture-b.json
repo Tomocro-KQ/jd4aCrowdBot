@@ -1,0 +1,23 @@
+{
+  "capturedAt": "2026-08-06T10:00:18.751Z",
+  "targetId": "DB5D6218492F98874B11FA308ACE82A6",
+  "url": "https://4a.jd.com/easyqr/api/unilabel/crowd/estimateCount",
+  "method": "POST",
+  "postData": "{\"condition\":\"[{\\\"cardTitle\\\":\\\"浏览行为\\\",\\\"cardCode\\\":400659,\\\"labelId\\\":400659,\\\"categoryPath\\\":\\\"我的收藏>我的收藏>浏览行为\\\",\\\"cardType\\\":\\\"view\\\",\\\"entityType\\\":\\\"behaviorV2\\\",\\\"key\\\":\\\"view\\\",\\\"screen\\\":\\\"all\\\",\\\"quickAudienceDateRange\\\":{\\\"startDate\\\":\\\"\\\",\\\"endDate\\\":\\\"\\\",\\\"range\\\":0,\\\"yesterday\\\":false},\\\"dimension\\\":1,\\\"brandName\\\":\\\"MEMBER'S MARK\\\",\\\"brandCode\\\":\\\"958913\\\",\\\"isRelativeTime\\\":true,\\\"startRelativeDay\\\":30,\\\"endRelativeDay\\\":1,\\\"frequency\\\":{\\\"operator\\\":\\\"nolimit\\\"},\\\"modelFlag\\\":\\\"all\\\",\\\"price\\\":{\\\"operator\\\":\\\"nolimit\\\"},\\\"displayDef\\\":\\\"近30天 不限次 浏览过 品牌整体 是 MEMBER'S MARK 且 店铺经营模式为全部 商品价格为 不限元 的人\\\",\\\"isValid\\\":true,\\\"type\\\":2,\\\"name\\\":\\\"浏览行为\\\"},{\\\"type\\\":1,\\\"name\\\":\\\"交\\\",\\\"calcType\\\":\\\"AND\\\"},{\\\"cardTitle\\\":\\\"广告行为\\\",\\\"cardCode\\\":400271,\\\"labelId\\\":400271,\\\"categoryPath\\\":\\\"我的收藏>我的收藏>广告行为\\\",\\\"key\\\":\\\"impression\\\",\\\"entityType\\\":\\\"behaviorV2\\\",\\\"cardType\\\":\\\"advertisement\\\",\\\"lineName\\\":\\\"搜索快车-普通计划\\\",\\\"line\\\":\\\"80010020\\\",\\\"behaviorType\\\":\\\"impression\\\",\\\"isRelativeTime\\\":true,\\\"startRelativeDay\\\":7,\\\"endRelativeDay\\\":1,\\\"screen\\\":\\\"all\\\",\\\"quickAudienceDateRange\\\":{\\\"startDate\\\":\\\"\\\",\\\"endDate\\\":\\\"\\\",\\\"range\\\":0,\\\"yesterday\\\":false},\\\"frequency\\\":{\\\"operator\\\":\\\"nolimit\\\"},\\\"dimension\\\":1,\\\"brandName\\\":\\\"MEMBER'S MARK\\\",\\\"brandCode\\\":\\\"958913\\\",\\\"displayDef\\\":\\\"近7天 搜索快车-普通计划 不限次 曝光了 品牌整体 是 MEMBER'S MARK 的人\\\",\\\"isValid\\\":true,\\\"type\\\":2,\\\"name\\\":\\\"广告行为\\\"}]\",\"dataType\":\"\",\"sourceTag\":\"b2cc507db6a219f82e37f853cb8d61af327893777a8a3ed583e959b5df05ecd4\"}",
+  "parsed": {
+    "condition": "[{\"cardTitle\":\"浏览行为\",\"cardCode\":400659,\"labelId\":400659,\"categoryPath\":\"我的收藏>我的收藏>浏览行为\",\"cardType\":\"view\",\"entityType\":\"behaviorV2\",\"key\":\"view\",\"screen\":\"all\",\"quickAudienceDateRange\":{\"startDate\":\"\",\"endDate\":\"\",\"range\":0,\"yesterday\":false},\"dimension\":1,\"brandName\":\"MEMBER'S MARK\",\"brandCode\":\"958913\",\"isRelativeTime\":true,\"startRelativeDay\":30,\"endRelativeDay\":1,\"frequency\":{\"operator\":\"nolimit\"},\"modelFlag\":\"all\",\"price\":{\"operator\":\"nolimit\"},\"displayDef\":\"近30天 不限次 浏览过 品牌整体 是 MEMBER'S MARK 且 店铺经营模式为全部 商品价格为 不限元 的人\",\"isValid\":true,\"type\":2,\"name\":\"浏览行为\"},{\"type\":1,\"name\":\"交\",\"calcType\":\"AND\"},{\"cardTitle\":\"广告行为\",\"cardCode\":400271,\"labelId\":400271,\"categoryPath\":\"我的收藏>我的收藏>广告行为\",\"key\":\"impression\",\"entityType\":\"behaviorV2\",\"cardType\":\"advertisement\",\"lineName\":\"搜索快车-普通计划\",\"line\":\"80010020\",\"behaviorType\":\"impression\",\"isRelativeTime\":true,\"startRelativeDay\":7,\"endRelativeDay\":1,\"screen\":\"all\",\"quickAudienceDateRange\":{\"startDate\":\"\",\"endDate\":\"\",\"range\":0,\"yesterday\":false},\"frequency\":{\"operator\":\"nolimit\"},\"dimension\":1,\"brandName\":\"MEMBER'S MARK\",\"brandCode\":\"958913\",\"displayDef\":\"近7天 搜索快车-普通计划 不限次 曝光了 品牌整体 是 MEMBER'S MARK 的人\",\"isValid\":true,\"type\":2,\"name\":\"广告行为\"}]",
+    "dataType": "",
+    "sourceTag": "b2cc507db6a219f82e37f853cb8d61af327893777a8a3ed583e959b5df05ecd4"
+  },
+  "requestHeaders": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "Referer": "https://4a.jd.com/easyqr/audienceManagement/newAudienceSelectionInner/index.html",
+    "SITE": "DATA_MILL",
+    "sec-ch-ua": "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\"",
+    "sec-ch-ua-mobile": "?0",
+    "uuid": "82b6b112d2899911689c",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+    "Accept": "application/json, text/plain, */*",
+    "Content-Type": "application/json;charset=UTF-8"
+  }
+}

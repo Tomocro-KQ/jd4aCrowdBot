@@ -1,0 +1,69 @@
+{
+  "name": "test_08061056_4J8E",
+  "source": "标签组合",
+  "sourceDomain": 61,
+  "dataType": "PIN",
+  "appliedScene": "",
+  "coverage": null,
+  "condition": [
+    {
+      "cardType": "YxCard",
+      "isAddedFromMenu": true,
+      "categoryPath": "人口属性>自然属性>性别",
+      "cardCode": 240398,
+      "cardTitle": "性别_new",
+      "value": [
+        {
+          "code": "0",
+          "name": "女"
+        }
+      ],
+      "dimValue": [
+        "0"
+      ],
+      "valueDesc": "女",
+      "displayDef": "性别_new 是 女",
+      "labelCode": 240398,
+      "labelId": 240398,
+      "labelMetaType": 0,
+      "labelType": "枚举型",
+      "name": "性别_new",
+      "nameEn": "l01_sex_1104",
+      "entityType": "normal",
+      "type": 2,
+      "isValid": true
+    },
+    {
+      "type": 1,
+      "name": "交",
+      "calcType": "AND"
+    },
+    {
+      "categoryPath": "人口属性>社会属性>教育",
+      "cardCode": 240572,
+      "cardTitle": "学历_new",
+      "cardType": "YxCard",
+      "value": [
+        {
+          "code": "5",
+          "name": "博士"
+        }
+      ],
+      "dimValue": [
+        "5"
+      ],
+      "valueDesc": "博士",
+      "displayDef": "学历_new 是 博士",
+      "labelCode": 240572,
+      "labelId": 240572,
+      "labelMetaType": 0,
+      "labelType": "枚举型",
+      "name": "学历_new",
+      "nameEn": "l01_education_1288",
+      "entityType": "normal",
+      "isValid": true,
+      "type": 2
+    }
+  ],
+  "crowdGroupIds": []
+}

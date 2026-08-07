@@ -1,0 +1,21 @@
+{
+  "feishu": {
+    "appIdEnv": "FEISHU_APP_ID",
+    "appSecretEnv": "FEISHU_APP_SECRET",
+    "callbackTokenEnv": "FEISHU_CALLBACK_TOKEN",
+    "sendMode": "lark_cli"
+  },
+  "bot": {
+    "listenHost": "127.0.0.1",
+    "listenPort": 8787,
+    "publicBaseUrl": "https://your-public-callback.example.com",
+    "callbackPath": "/webhook/feishu/cards",
+    "messageEventKey": "im.message.receive_v1",
+    "messageSource": "lark_cli_event",
+    "interactionSource": "http_callback"
+  },
+  "jd": {
+    "cdpUrl": "http://127.0.0.1:9222",
+    "defaultEstimateConfig": "examples/jd/estimate.complex.example.json"
+  }
+}

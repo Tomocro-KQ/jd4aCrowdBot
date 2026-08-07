@@ -1,0 +1,19 @@
+{
+  "totalLabels": 714,
+  "labelsWithValues": 405,
+  "staticOnly": 289,
+  "remoteResolved": 135,
+  "remoteFailed": 245,
+  "noValue": 64,
+  "totalValues": 65921,
+  "labelCountByGroup": {
+    "垂直行业": 1,
+    "消费者资产": 7,
+    "人口属性": 68,
+    "用户行为": 97,
+    "用户价值": 57,
+    "用户偏好": 111,
+    "商品偏好": 270,
+    "健康领域": 103
+  }
+}

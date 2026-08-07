@@ -1,0 +1,24 @@
+# jd4a-databank
+
+JD 4A 数坊取数的精简 npm 包，基于 lark-cli 在飞书中使用，通过 Chrome CDP 复用已登录账号。
+
+当前只做“人群计算”，不创建人群包。
+
+## 已实现
+
+- CLI 计算人数：node src/cli.mjs estimate --config examples/jd/estimate.complex.example.json
+- 多标签交/并/差条件生成
+- 飞书主菜单只保留“计算人数”
+- 调用 POST /easyqr/api/unilabel/crowd/estimateCount，并在 CDP 会话拦截 create/update
+- 已验证条件返回预估人数
+
+## 已验证
+
+- 性别_new=女 交 学历_new=博士 -> 535208
+- 年龄_new(26~30岁) 交 职业_new(金融从业者) 并 学历_new(博士) -> 1741298
+
+## 命令
+
+node src/cli.mjs doctor
+node src/cli.mjs estimate --config examples/jd/estimate.complex.example.json
+node src/cli.mjs lark-bot --config examples/feishu/bot.config.sdk.example.json

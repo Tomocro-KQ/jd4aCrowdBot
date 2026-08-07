@@ -1,0 +1,17 @@
+{
+  "name": "test_search",
+  "apiMode": true,
+  "labels": [
+    {
+      "cardType": "search",
+      "cardTitle": "搜索行为",
+      "keyWord": "开市客，开市客官方旗舰店盛大开幕，开市客京东自营，costco开市客",
+      "startDate": "2026-07-24",
+      "endDate": "2026-07-30",
+      "frequency": {
+        "operator": "nolimit"
+      },
+      "displayDef": "2026年7月24日至2026年7月30日 不限次 搜索了 搜索关键词 是 开市客，开市客官方旗舰店盛大开幕，开市客京东自营，costco开市客 的人"
+    }
+  ]
+}

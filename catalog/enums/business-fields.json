@@ -1,0 +1,174 @@
+{
+  "dimension": {
+    "1": "品牌整体",
+    "2": "品牌×三级类目",
+    "3": "类目",
+    "4": "店铺内商品",
+    "5": "SKU",
+    "6": "店铺",
+    "7": "关键词×三级类目",
+    "12": "类目×商品标签",
+    "13": "店铺×三级类目"
+  },
+  "timeDays": [
+    1,
+    3,
+    5,
+    7,
+    15,
+    30,
+    60,
+    90,
+    120,
+    150,
+    180,
+    365
+  ],
+  "timeInputRange": {
+    "min": 1,
+    "max": 366
+  },
+  "frequency": [
+    {
+      "name": "不限",
+      "code": "nolimit",
+      "payload": {
+        "operator": "nolimit",
+        "value": ""
+      }
+    },
+    {
+      "name": "自定义范围",
+      "code": "between",
+      "range": {
+        "min": 1,
+        "max": 500
+      },
+      "payloadTemplate": "between:1,3 -> {operator:between, value:1,3}"
+    }
+  ],
+  "price": [
+    {
+      "name": "不限",
+      "code": "nolimit",
+      "payload": {
+        "operator": "nolimit",
+        "value": ""
+      }
+    },
+    {
+      "name": "成交价",
+      "code": "dealBetween",
+      "payloadTemplate": "dealBetween -> {operator:dealBetween, value:\"\"}"
+    },
+    {
+      "name": "京东价自定义",
+      "code": "between",
+      "range": {
+        "min": 0.01,
+        "max": 99999
+      },
+      "payloadTemplate": "between:1,100 -> {operator:between, value:1,100}"
+    }
+  ],
+  "customType": [
+    {
+      "name": "不限",
+      "code": "nolimit"
+    },
+    {
+      "name": "新客",
+      "code": "new"
+    },
+    {
+      "name": "老客",
+      "code": "old"
+    }
+  ],
+  "newCustomerDetail": [
+    {
+      "name": "历史未购新客",
+      "code": "historyNew"
+    },
+    {
+      "name": "365天未购新客",
+      "code": "365New"
+    },
+    {
+      "name": "180天未购新客",
+      "code": "180New"
+    }
+  ],
+  "modelFlag": [
+    {
+      "name": "全部",
+      "code": "all"
+    },
+    {
+      "name": "自营",
+      "code": "self"
+    },
+    {
+      "name": "POP",
+      "code": "pop"
+    }
+  ],
+  "adBehaviorType": [
+    {
+      "name": "曝光",
+      "code": "impression"
+    },
+    {
+      "name": "点击",
+      "code": "click"
+    }
+  ],
+  "adLine": [
+    {
+      "name": "搜索快车-普通计划",
+      "code": "80010020"
+    }
+  ],
+  "trialFlag": [
+    0,
+    1
+  ],
+  "4AStatus": [
+    {
+      "name": "认知",
+      "code": "aware"
+    },
+    {
+      "name": "吸引",
+      "code": "appeal"
+    },
+    {
+      "name": "行动",
+      "code": "act"
+    },
+    {
+      "name": "拥护",
+      "code": "advocate"
+    }
+  ],
+  "timeFormats": [
+    {
+      "name": "相对天数",
+      "example": "30:1",
+      "payload": {
+        "isRelativeTime": true,
+        "startRelativeDay": 30,
+        "endRelativeDay": 1
+      }
+    },
+    {
+      "name": "绝对日期",
+      "example": "2026-08-01~2026-08-06",
+      "payload": {
+        "isRelativeTime": false,
+        "startDate": "2026-08-01",
+        "endDate": "2026-08-06"
+      }
+    }
+  ]
+}

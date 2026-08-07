@@ -1,0 +1,14 @@
+node_modules/
+state/
+reports/
+exports/
+.env
+.lark-home/
+*.log
+
+
+catalog/templates/
+
+catalog/dictionaries/
+
+~$*

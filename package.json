@@ -1,0 +1,22 @@
+{
+  "name": "jd4a-databank",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "JD 4A 数坊取数：仅计算人群人数，不创建人群包。",
+  "bin": {
+    "jd4a": "./src/cli.mjs"
+  },
+  "scripts": {
+    "doctor": "node ./src/cli.mjs doctor",
+    "list": "node ./src/cli.mjs list",
+    "count": "node ./src/cli.mjs count --name test",
+    "lark-bot": "node ./src/cli.mjs lark-bot --config examples/feishu/bot.config.example.json",
+    "estimate": "node ./src/cli.mjs estimate --config examples/jd/estimate.complex.example.json"
+  },
+  "dependencies": {
+    "@larksuite/cli": "^1.0.53",
+    "@larksuiteoapi/node-sdk": "^1.66.1",
+    "xlsx": "^0.18.5"
+  }
+}

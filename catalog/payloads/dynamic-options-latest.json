@@ -1,0 +1,316 @@
+{
+  "updatedAt": "2026-08-07T02:39:04.448Z",
+  "brands": [
+    {
+      "brandCode": 129622,
+      "brandName": "Member's Mark",
+      "available": false,
+      "mainBrand": false
+    },
+    {
+      "brandCode": 958913,
+      "brandName": "MEMBER'S MARK",
+      "available": true,
+      "mainBrand": true
+    },
+    {
+      "brandCode": 1000598847,
+      "brandName": "山姆会员商店官方旗舰店",
+      "available": true,
+      "mainBrand": true
+    },
+    {
+      "brandCode": 1000141955,
+      "brandName": "山姆卖场店",
+      "available": true,
+      "mainBrand": true
+    }
+  ],
+  "adLines": [
+    {
+      "line": "80010020",
+      "lineName": "搜索快车-普通计划",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010030",
+      "lineName": "搜索快车-秒杀计划",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010040",
+      "lineName": "京东快车-其他计划",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010050",
+      "lineName": "搜索快车-京选店铺",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010061",
+      "lineName": "京东展位-图片",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010062",
+      "lineName": "互动广告-活动推广",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010063",
+      "lineName": "互动广告-店铺推广",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010064",
+      "lineName": "互动广告-单品推广",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010070",
+      "lineName": "站外广告-百度资源（原直投）",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010080",
+      "lineName": "站外广告-头条资源（原直投）",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010090",
+      "lineName": "站外广告-京X资源（原直投）",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010100",
+      "lineName": "付佣-京挑客",
+      "behaviorType": "click"
+    },
+    {
+      "line": "80010101",
+      "lineName": "付佣-京挑客-抖音西瓜资源",
+      "behaviorType": "click"
+    },
+    {
+      "line": "80010102",
+      "lineName": "付佣-京挑客-快手资源",
+      "behaviorType": "click"
+    },
+    {
+      "line": "80010103",
+      "lineName": "付佣-京挑客-其他资源",
+      "behaviorType": "click"
+    },
+    {
+      "line": "80010110",
+      "lineName": "站外广告-腾讯资源（原直投）",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010120",
+      "lineName": "品牌广告-合约展位",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010121",
+      "lineName": "品牌广告-线下资源",
+      "behaviorType": "impression"
+    },
+    {
+      "line": "80010122",
+      "lineName": "合约广告-站内CPD(原合约展位)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010123",
+      "lineName": "合约广告-首焦GD保量CPM(原合约展位)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010124",
+      "lineName": "合约广告-京条GD（原合约展位）",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010125",
+      "lineName": "合约广告-京腾合约（原合约展位）",
+      "behaviorType": "impression"
+    },
+    {
+      "line": "80010126",
+      "lineName": "合约广告-大促会场(原合约展位)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010127",
+      "lineName": "合约广告-首焦GD保量CPC(原合约展位)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010128",
+      "lineName": "合约广告-首焦GD优选通投(原合约展位)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010129",
+      "lineName": "合约广告-开屏GD(原合约展位)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010130",
+      "lineName": "合约广告-搜索品专(原合约展位)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010140",
+      "lineName": "推荐广告-商品推广",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010150",
+      "lineName": "推荐广告-店铺推广",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010160",
+      "lineName": "推荐广告-活动推广",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010170",
+      "lineName": "推荐广告-视频推广",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010180",
+      "lineName": "小黑珑-BCM",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010190",
+      "lineName": "智能投放-全店推广场景-经典海投(原京东海投)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010200",
+      "lineName": "智能投放-全店推广场景-首焦海投(原京东海投)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010210",
+      "lineName": "智能投放-活动促销场景-自定义活动推广(原京东海投)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010220",
+      "lineName": "智能投放-全店推广场景-PUSH海投(原京东海投)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010290",
+      "lineName": "互动广告-直播推广",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010300",
+      "lineName": "推荐广告-直播推广",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010310",
+      "lineName": "黑珑监测",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010320",
+      "lineName": "站外广告-京搜客",
+      "behaviorType": "click"
+    },
+    {
+      "line": "80010330",
+      "lineName": "站外广告-头条资源（原京易投）",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010331",
+      "lineName": "全域内容种草",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010332",
+      "lineName": "站外内容营销（小红书、抖音等）",
+      "behaviorType": "impression"
+    },
+    {
+      "line": "80010340",
+      "lineName": "智能投放-商品成长场景-新品推广(原京速推)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010350",
+      "lineName": "智能投放-商品成长场景-打爆推广(原京速推)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010360",
+      "lineName": "智能投放-商品成长场景-爆款推广(原京速推)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010370",
+      "lineName": "智能投放-商品推广(原京速推)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010380",
+      "lineName": "智能投放-直播推广(原京速推)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010390",
+      "lineName": "站外广告-腾讯资源（原京易投）",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010391",
+      "lineName": "合约广告-科技合约(原合约展位)",
+      "behaviorType": "impression"
+    },
+    {
+      "line": "80010392",
+      "lineName": "智能投放-新客推广(原京速推)",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010393",
+      "lineName": "RTA",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010394",
+      "lineName": "品牌合约",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010395",
+      "lineName": "站外广告—B站资源",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80010396",
+      "lineName": "站外内容—小红书（红京计划）",
+      "behaviorType": "click"
+    },
+    {
+      "line": "80010397",
+      "lineName": "合约广告-全域通",
+      "behaviorType": "impression,click"
+    },
+    {
+      "line": "80210050",
+      "lineName": "霸屏计划",
+      "behaviorType": "impression,click"
+    }
+  ]
+}
