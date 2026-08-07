@@ -129,6 +129,9 @@ export function createChannelTransport({ config, service }) {
       sendInteractiveCard({ chatId, card }) {
         return channel.send(chatId, { card });
       },
+      updateCard(messageId, card) {
+        return channel.updateCard(messageId, card);
+      },
       sendTextMessage({ chatId, text }) {
         return channel.send(chatId, { text });
       },

@@ -1,0 +1,10 @@
+{
+  "capturedAt": "2026-08-07T07:08:29.344Z",
+  "sku": "10100882784800",
+  "postData": "{\"condition\":\"[{\\\"categoryPath\\\":\\\"用户行为>核心行为>好评行为\\\",\\\"cardTitle\\\":\\\"好评行为\\\",\\\"cardCode\\\":400679,\\\"labelId\\\":400679,\\\"cardType\\\":\\\"praise\\\",\\\"entityType\\\":\\\"behaviorV2\\\",\\\"key\\\":\\\"praise\\\",\\\"screen\\\":\\\"all\\\",\\\"quickAudienceDateRange\\\":{\\\"startDate\\\":\\\"\\\",\\\"endDate\\\":\\\"\\\",\\\"range\\\":0,\\\"yesterday\\\":false},\\\"dimension\\\":5,\\\"skuCode\\\":\\\"10100882784800\\\",\\\"isRelativeTime\\\":false,\\\"startDate\\\":\\\"2026-08-06\\\",\\\"endDate\\\":\\\"2026-08-06\\\",\\\"frequency\\\":{\\\"operator\\\":\\\"nolimit\\\"},\\\"price\\\":{\\\"operator\\\":\\\"nolimit\\\"},\\\"displayDef\\\":\\\"2026年08月06日 不限次 好评过 SKU 是 10100882784800 且 商品价格为 不限元 的人\\\",\\\"isValid\\\":true,\\\"type\\\":2,\\\"name\\\":\\\"好评行为\\\"}]\",\"dataType\":\"\",\"sourceTag\":\"66155a31f4a62b45e75107d4b0d10e63f04d0f2184f10c0421ec6e4876e9ad51\"}",
+  "parsed": {
+    "condition": "[{\"categoryPath\":\"用户行为>核心行为>好评行为\",\"cardTitle\":\"好评行为\",\"cardCode\":400679,\"labelId\":400679,\"cardType\":\"praise\",\"entityType\":\"behaviorV2\",\"key\":\"praise\",\"screen\":\"all\",\"quickAudienceDateRange\":{\"startDate\":\"\",\"endDate\":\"\",\"range\":0,\"yesterday\":false},\"dimension\":5,\"skuCode\":\"10100882784800\",\"isRelativeTime\":false,\"startDate\":\"2026-08-06\",\"endDate\":\"2026-08-06\",\"frequency\":{\"operator\":\"nolimit\"},\"price\":{\"operator\":\"nolimit\"},\"displayDef\":\"2026年08月06日 不限次 好评过 SKU 是 10100882784800 且 商品价格为 不限元 的人\",\"isValid\":true,\"type\":2,\"name\":\"好评行为\"}]",
+    "dataType": "",
+    "sourceTag": "66155a31f4a62b45e75107d4b0d10e63f04d0f2184f10c0421ec6e4876e9ad51"
+  }
+}

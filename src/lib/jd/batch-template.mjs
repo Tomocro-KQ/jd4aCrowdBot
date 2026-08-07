@@ -2,6 +2,7 @@ import { mkdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import * as XLSX from "xlsx";
 import { loadDynamicOptions, loadFullDynamicOptions, resolveAdLineCode, resolveBrandCode, resolveCategoryCode } from "./dynamic-options.mjs";
+import { buildSingleBehaviorConfig, resolveBehaviorKey } from "./c-behaviors.mjs";
 
 const A_HEADERS = [
   ["\u6761\u4ef6\u540d", "name"],
@@ -77,6 +78,13 @@ const B_DEFAULTS = {
   adBehaviorType: "impression"
 };
 
+const C_HEADERS = [
+  ["\u6761\u4ef6\u540d", "name"],
+  ["\u884c\u4e3a", "behavior"],
+  ["SKU", "sku"],
+  ["\u7edd\u5bf9\u65f6\u95f4", "absoluteTime"]
+];
+const C_SHEET = "C\u6279\u91cf";
 const A_SHEET = "A\u6279\u91cf";
 const B_SHEET = "B\u6279\u91cf";
 const GUIDE_SHEET = "\u586b\u5199\u8bf4\u660e";
@@ -170,6 +178,15 @@ async function applyRow(scenario, row) {
   if (row.brandName && !row.brandCode) row.brandCode = resolveBrandCode(dynamic, row.brandName);
   if (row.aBrandName && !row.aBrandCode) row.aBrandCode = resolveBrandCode(dynamic, row.aBrandName);
   if (row.adLineName && !row.adLine) row.adLine = resolveAdLineCode(dynamic, row.adLineName);
+  if (row.brandCode && !(dynamic?.brands || []).some((item) => String(item.brandCode) === String(row.brandCode))) {
+    throw new Error("品牌编码不在当前账号权限内：" + row.brandCode);
+  }
+  if (row.aBrandCode && !(dynamic?.brands || []).some((item) => String(item.brandCode) === String(row.aBrandCode))) {
+    throw new Error("4A品牌编码不在当前账号权限内：" + row.aBrandCode);
+  }
+  if (row.adLine && !(dynamic?.adLines || []).some((item) => String(item.line) === String(row.adLine))) {
+    throw new Error("广告线编码不在当前账号权限内：" + row.adLine);
+  }
   const config = await loadBaseConfig(scenario);
   const cards = collectCards(config.condition);
   for (const card of cards) {
@@ -224,9 +241,23 @@ async function applyRow(scenario, row) {
   return config;
 }
 
+function normalizeCellValue(value) {
+  if (value instanceof Date && !Number.isNaN(value.getTime())) {
+    const year = value.getFullYear();
+    if (year < 1900) return "";
+    const pad = (n) => String(n).padStart(2, "0");
+    return year + "-" + pad(value.getMonth() + 1) + "-" + pad(value.getDate());
+  }
+  if (typeof value === "number" && Number.isFinite(value)) {
+    if (value < 0) return "";
+    return String(value);
+  }
+  return value ?? "";
+}
+
 function recordFromRow(row, headers) {
   const record = {};
-  for (const [header, key] of headers) record[key] = row[header] ?? "";
+  for (const [header, key] of headers) record[key] = normalizeCellValue(row[header]);
   return record;
 }
 
@@ -274,6 +305,27 @@ export async function generateBatchResultFile({ results, filePath }) {
   return resolved;
 }
 
+export async function generateCTemplateFile({ behavior, filePath }) {
+  const key = resolveBehaviorKey(behavior);
+  if (!key) throw new Error("\u884c\u4e3a\u4e0d\u652f\u6301\uff1a" + behavior);
+  const resolved = path.resolve(filePath);
+  await mkdir(path.dirname(resolved), { recursive: true });
+  const headers = C_HEADERS.map((item) => item[0]);
+  const defaultRow = ["C_\u793a\u4f8b", key, "", "2026-08-01~2026-08-06"];
+  const workbook = XLSX.utils.book_new();
+  XLSX.utils.book_append_sheet(workbook, XLSX.utils.aoa_to_sheet([headers, defaultRow]), C_SHEET);
+  const guide = [
+    ["C \u573a\u666f\u586b\u5199\u8bf4\u660e"],
+    ["\u884c\u4e3a\u5df2\u9009\u62e9\uff1a" + key],
+    ["SKU\uff1a\u586b\u5e73\u53f0 SKU"],
+    ["\u7edd\u5bf9\u65f6\u95f4\uff1a2026-08-01~2026-08-06"],
+    ["\u7b2c\u4e8c\u884c\u4e3a\u793a\u4f8b\uff0c\u4e0d\u4f1a\u8ba1\u7b97\uff1b\u4ece\u7b2c\u4e09\u884c\u5f00\u59cb\u586b"]
+  ];
+  XLSX.utils.book_append_sheet(workbook, XLSX.utils.aoa_to_sheet(guide), "\u586b\u5199\u8bf4\u660e");
+  XLSX.writeFile(workbook, resolved);
+  return resolved;
+}
+
 export async function parseBatchTemplateBuffer(buffer) {
   const workbook = XLSX.read(buffer, { type: "buffer", cellDates: true });
   const calculations = [];
@@ -285,7 +337,10 @@ export async function parseBatchTemplateBuffer(buffer) {
     const keys = Object.keys(rows[0] || {});
     let scenario = null;
     let headers = null;
-    if (keys.includes("4A\u54c1\u724c\u540d") || keys.includes("4A\u72b6\u6001")) {
+    if (keys.includes("\u884c\u4e3a")) {
+      scenario = "C";
+      headers = C_HEADERS;
+    } else if (keys.includes("4A\u54c1\u724c\u540d") || keys.includes("4A\u72b6\u6001")) {
       scenario = "A";
       headers = A_HEADERS;
     } else if (keys.includes("\u6d4f\u89c8\u884c\u4e3a\u65f6\u95f4")) {
@@ -297,7 +352,19 @@ export async function parseBatchTemplateBuffer(buffer) {
       const record = recordFromRow(row, headers);
       if (String(record.name || "").includes("示例") || /^example/i.test(String(record.name || ""))) continue;
       if (Object.values(record).every((value) => String(value ?? "").trim() === "")) continue;
-      calculations.push(await applyRow(scenario, record));
+      if (scenario === "C") {
+        const timeMatch = String(record.absoluteTime || "").trim().match(/^(\d{4}-\d{2}-\d{2})\s*~\s*(\d{4}-\d{2}-\d{2})$/);
+        if (!timeMatch) throw new Error("C 绝对时间格式错误：" + record.absoluteTime);
+        calculations.push(buildSingleBehaviorConfig({
+          behavior: record.behavior,
+          name: record.name,
+          sku: record.sku,
+          startDate: timeMatch[1],
+          endDate: timeMatch[2]
+        }));
+      } else {
+        calculations.push(await applyRow(scenario, record));
+      }
     }
   }
   return { calculations };

@@ -1,10 +1,11 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { estimateBatch, estimateCrowdCount } from "../jd/audience-api.mjs";
-import { generateBatchResultFile, generateBatchTemplateFile, parseBatchTemplateBuffer } from "../jd/batch-template.mjs";
+import { generateBatchResultFile, generateBatchTemplateFile, generateCTemplateFile, parseBatchTemplateBuffer } from "../jd/batch-template.mjs";
 import { fetchDynamicOptions, refreshFullDynamicOptions } from "../jd/dynamic-options.mjs";
+import { C_BEHAVIORS } from "../jd/c-behaviors.mjs";
 import { generateDictionaryFile } from "../jd/dictionary-template.mjs";
-import { batchParseCard, batchResultCard, estimateResultCard, estimateScenarioCard, instructionsCard, menuCard, scenarioFieldCard } from "./cards.mjs";
+import { batchParseCard, batchResultCard, behaviorSelectCard, cBehaviorFieldCard, estimateResultCard, estimateScenarioCard, instructionsCard, menuCard, scenarioFieldCard } from "./cards.mjs";
 
 const BUSINESS_SCENARIOS = [
   {
@@ -20,6 +21,13 @@ const BUSINESS_SCENARIOS = [
     action: "scenario_b",
     estimateAction: "estimate_b",
     configPath: "examples/jd/estimate.business.b.json",
+  },
+  {
+    key: "C",
+    label: "C\uff1a\u5355\u884c\u4e3a",
+    action: "scenario_c",
+    estimateAction: "",
+    configPath: "",
   },
 ];
 
@@ -279,14 +287,28 @@ export class FeishuService {
         return { code: 0 };
       }
       try {
-        await this.messenger?.sendInteractiveCard({
+        const progressRef = { messageId: "" };
+        const progressState = { ok: 0, fail: 0 };
+        const sent = await this.messenger?.sendInteractiveCard({
           chatId,
-          card: instructionsCard({ text: "开始计算，共 " + pending.calculations.length + " 条，请稍候..." }),
+          card: instructionsCard({ text: "正在计算：0/" + pending.calculations.length }),
         });
+        progressRef.messageId = sent?.messageId || "";
         console.error("[batch] start calculations=" + pending.calculations.length);
         const results = await estimateBatch({
           cdpUrl: this.config.jd?.cdpUrl,
           calculations: pending.calculations,
+          onProgress: async ({ done, total, result }) => {
+            if (result?.ok) progressState.ok += 1; else progressState.fail += 1;
+            const detail = result?.ok ? ("预估人数：" + (result.count ?? "-")) : ("失败原因：" + String(result.error || "").slice(0, 80));
+            const card = instructionsCard({ text: "正在计算：" + done + "/" + total + "\\n当前：" + (result?.name || "-") + "\\n成功：" + progressState.ok + "，失败：" + progressState.fail + "\\n" + detail });
+            if (progressRef.messageId && this.messenger?.updateCard) {
+              await this.messenger.updateCard(progressRef.messageId, card);
+            } else {
+              const nextSent = await this.messenger?.sendInteractiveCard({ chatId, card });
+              if (nextSent?.messageId) progressRef.messageId = nextSent.messageId;
+            }
+          },
         });
         const summary = buildBatchSummary(results);
         this.lastBatch.set(chatId, { results, calculations: pending.calculations });
@@ -334,9 +356,27 @@ export class FeishuService {
         return { code: 0 };
       }
       try {
+        const progressRef = { messageId: "" };
+        const progressState = { ok: 0, fail: 0 };
+        const sent = await this.messenger?.sendInteractiveCard({
+          chatId,
+          card: instructionsCard({ text: "正在计算：0/" + last.calculations.length }),
+        });
+        progressRef.messageId = sent?.messageId || "";
         const results = await estimateBatch({
           cdpUrl: this.config.jd?.cdpUrl,
           calculations: last.calculations,
+          onProgress: async ({ done, total, result }) => {
+            if (result?.ok) progressState.ok += 1; else progressState.fail += 1;
+            const detail = result?.ok ? ("预估人数：" + (result.count ?? "-")) : ("失败原因：" + String(result.error || "").slice(0, 80));
+            const card = instructionsCard({ text: "正在计算：" + done + "/" + total + "\\n当前：" + (result?.name || "-") + "\\n成功：" + progressState.ok + "，失败：" + progressState.fail + "\\n" + detail });
+            if (progressRef.messageId && this.messenger?.updateCard) {
+              await this.messenger.updateCard(progressRef.messageId, card);
+            } else {
+              const nextSent = await this.messenger?.sendInteractiveCard({ chatId, card });
+              if (nextSent?.messageId) progressRef.messageId = nextSent.messageId;
+            }
+          },
         });
         const summary = buildBatchSummary(results);
         this.lastBatch.set(chatId, { results, calculations: last.calculations });
@@ -366,6 +406,13 @@ export class FeishuService {
     }
     const scenario = BUSINESS_SCENARIOS.find((item) => item.action === value.action);
     if (scenario) {
+      if (scenario.key === "C") {
+        await this.messenger?.sendInteractiveCard({
+          chatId,
+          card: behaviorSelectCard({ behaviors: C_BEHAVIORS }),
+        });
+        return { code: 0 };
+      }
       try {
         await fetchDynamicOptions({ cdpUrl: this.config.jd?.cdpUrl });
       } catch (error) {
@@ -375,6 +422,34 @@ export class FeishuService {
         chatId,
         card: scenarioFieldCard({ scenario: scenario.key }),
       });
+      return { code: 0 };
+    }
+    if (value.action?.startsWith("c_behavior_")) {
+      const behaviorKey = value.action.slice("c_behavior_".length);
+      const behavior = C_BEHAVIORS.find((item) => item.key === behaviorKey);
+      if (behavior) {
+        await this.messenger?.sendInteractiveCard({
+          chatId,
+          card: cBehaviorFieldCard({ behavior }),
+        });
+      }
+      return { code: 0 };
+    }
+    if (value.action === "download_template_c") {
+      try {
+        const filePath = path.resolve("catalog/templates", "jd4a-batch-C-" + value.behavior + ".xlsx");
+        await generateCTemplateFile({ behavior: value.behavior, filePath });
+        await this.messenger?.sendFileMessage({ chatId, filePath, fileName: path.basename(filePath) });
+        await this.messenger?.sendInteractiveCard({
+          chatId,
+          card: instructionsCard({ text: "模板已发送，请填写后回传 Excel" }),
+        });
+      } catch (error) {
+        await this.messenger?.sendInteractiveCard({
+          chatId,
+          card: instructionsCard({ text: "C模板生成失败：" + error.message }),
+        });
+      }
       return { code: 0 };
     }
     const estimateScenario = BUSINESS_SCENARIOS.find((item) => item.estimateAction === value.action);

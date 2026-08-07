@@ -1,0 +1,10 @@
+{
+  "capturedAt": "2026-08-07T07:07:42.459Z",
+  "sku": "10127054621223",
+  "postData": "{\"condition\":\"[{\\\"cardTitle\\\":\\\"关注行为\\\",\\\"cardCode\\\":400671,\\\"labelId\\\":400671,\\\"displayDef\\\":\\\"2026年8月6日 不限次 关注了 SKU 是 10127054621223 且 商品价格为 不限元 的人\\\",\\\"cardType\\\":\\\"follow\\\",\\\"entityType\\\":\\\"behaviorV2\\\",\\\"key\\\":\\\"follow\\\",\\\"categoryPath\\\":\\\"用户行为>核心行为>关注行为\\\",\\\"dimension\\\":5,\\\"skuCode\\\":\\\"10127054621223\\\",\\\"isRelativeTime\\\":false,\\\"startDate\\\":\\\"2026-08-06\\\",\\\"endDate\\\":\\\"2026-08-06\\\",\\\"frequency\\\":{\\\"operator\\\":\\\"nolimit\\\"},\\\"price\\\":{\\\"operator\\\":\\\"nolimit\\\"},\\\"screen\\\":\\\"all\\\",\\\"quickAudienceDateRange\\\":{\\\"startDate\\\":\\\"\\\",\\\"endDate\\\":\\\"\\\",\\\"range\\\":0,\\\"yesterday\\\":false},\\\"isValid\\\":true,\\\"type\\\":2,\\\"name\\\":\\\"关注行为\\\"}]\",\"dataType\":\"\",\"sourceTag\":\"c7b2898faae68ef66f8819912d4a17ef4f2eb43b4c6d7d1255868dfad942d677\"}",
+  "parsed": {
+    "condition": "[{\"cardTitle\":\"关注行为\",\"cardCode\":400671,\"labelId\":400671,\"displayDef\":\"2026年8月6日 不限次 关注了 SKU 是 10127054621223 且 商品价格为 不限元 的人\",\"cardType\":\"follow\",\"entityType\":\"behaviorV2\",\"key\":\"follow\",\"categoryPath\":\"用户行为>核心行为>关注行为\",\"dimension\":5,\"skuCode\":\"10127054621223\",\"isRelativeTime\":false,\"startDate\":\"2026-08-06\",\"endDate\":\"2026-08-06\",\"frequency\":{\"operator\":\"nolimit\"},\"price\":{\"operator\":\"nolimit\"},\"screen\":\"all\",\"quickAudienceDateRange\":{\"startDate\":\"\",\"endDate\":\"\",\"range\":0,\"yesterday\":false},\"isValid\":true,\"type\":2,\"name\":\"关注行为\"}]",
+    "dataType": "",
+    "sourceTag": "c7b2898faae68ef66f8819912d4a17ef4f2eb43b4c6d7d1255868dfad942d677"
+  }
+}

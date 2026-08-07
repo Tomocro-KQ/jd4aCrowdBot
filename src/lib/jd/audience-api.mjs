@@ -404,7 +404,7 @@ function isRateLimitMessage(message) {
   return text.includes("操作频繁") || text.includes("频繁") || text.includes("限流") || text.includes("retry");
 }
 
-export async function estimateBatch({ cdpUrl, calculations = [], intervalMs = 0, retryDelayMs = 5000, maxRetries = 3 }) {
+export async function estimateBatch({ cdpUrl, calculations = [], intervalMs = 0, retryDelayMs = 5000, maxRetries = 3, onProgress }) {
   const results = [];
   for (const item of calculations) {
     const startedAt = Date.now();
@@ -431,10 +431,12 @@ export async function estimateBatch({ cdpUrl, calculations = [], intervalMs = 0,
           pushed = true;
           break;
         }
-        if (!ok && isRateLimitMessage(message) && attempt < maxRetries) {
+        if (!ok && isRateLimitMessage(message)) {
           rateLimitCooldownUntil = Date.now() + RATE_LIMIT_COOLDOWN_MS;
-          await sleep(retryDelayMs * (attempt + 1));
-          continue;
+          if (attempt < maxRetries) {
+            await sleep(retryDelayMs * (attempt + 1));
+            continue;
+          }
         }
         results.push({
           name: item.name || result.name,
@@ -447,9 +449,12 @@ export async function estimateBatch({ cdpUrl, calculations = [], intervalMs = 0,
         pushed = true;
         break;
       } catch (error) {
-        if (isRateLimitMessage(error.message) && attempt < maxRetries) {
-          await sleep(retryDelayMs * (attempt + 1));
-          continue;
+        if (isRateLimitMessage(error.message)) {
+          rateLimitCooldownUntil = Date.now() + RATE_LIMIT_COOLDOWN_MS;
+          if (attempt < maxRetries) {
+            await sleep(retryDelayMs * (attempt + 1));
+            continue;
+          }
         }
         results.push({
           name: item.name || "unnamed",
@@ -468,6 +473,9 @@ export async function estimateBatch({ cdpUrl, calculations = [], intervalMs = 0,
         error: "平台限流，请稍后重试",
         elapsedMs: Date.now() - startedAt,
       });
+    }
+    if (onProgress) {
+      await onProgress({ done: results.length, total: calculations.length, result: results[results.length - 1] });
     }
     if (intervalMs > 0) await sleep(intervalMs);
   }

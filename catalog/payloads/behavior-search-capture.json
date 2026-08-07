@@ -1,0 +1,10 @@
+{
+  "capturedAt": "2026-08-07T07:05:12.980Z",
+  "sku": "10128652143975",
+  "postData": "{\"condition\":\"[{\\\"key\\\":\\\"search\\\",\\\"entityType\\\":\\\"behaviorV2\\\",\\\"cardTitle\\\":\\\"搜索行为\\\",\\\"cardCode\\\":400675,\\\"labelId\\\":400675,\\\"categoryPath\\\":\\\"我的收藏>我的收藏>搜索行为\\\",\\\"price\\\":{\\\"operator\\\":\\\"nolimit\\\"},\\\"cardType\\\":\\\"search\\\",\\\"frequency\\\":{\\\"operator\\\":\\\"nolimit\\\"},\\\"displayDef\\\":\\\"2026年8月6日 不限次 搜索了 SKU(搜索点击) 是 10128652143975 且 商品价格为 不限元 的人\\\",\\\"isRelativeTime\\\":false,\\\"screen\\\":\\\"all\\\",\\\"quickAudienceDateRange\\\":{\\\"startDate\\\":\\\"\\\",\\\"endDate\\\":\\\"\\\",\\\"range\\\":0,\\\"yesterday\\\":false},\\\"startDate\\\":\\\"2026-08-06\\\",\\\"endDate\\\":\\\"2026-08-06\\\",\\\"dimension\\\":5,\\\"skuCode\\\":\\\"10128652143975\\\",\\\"isValid\\\":true,\\\"type\\\":2,\\\"name\\\":\\\"搜索行为\\\"}]\",\"dataType\":\"\",\"sourceTag\":\"7b3026ce569c20ccd85dce0c04b52bd74e730e245bdaa2a6557be45b1bd6dfbb\"}",
+  "parsed": {
+    "condition": "[{\"key\":\"search\",\"entityType\":\"behaviorV2\",\"cardTitle\":\"搜索行为\",\"cardCode\":400675,\"labelId\":400675,\"categoryPath\":\"我的收藏>我的收藏>搜索行为\",\"price\":{\"operator\":\"nolimit\"},\"cardType\":\"search\",\"frequency\":{\"operator\":\"nolimit\"},\"displayDef\":\"2026年8月6日 不限次 搜索了 SKU(搜索点击) 是 10128652143975 且 商品价格为 不限元 的人\",\"isRelativeTime\":false,\"screen\":\"all\",\"quickAudienceDateRange\":{\"startDate\":\"\",\"endDate\":\"\",\"range\":0,\"yesterday\":false},\"startDate\":\"2026-08-06\",\"endDate\":\"2026-08-06\",\"dimension\":5,\"skuCode\":\"10128652143975\",\"isValid\":true,\"type\":2,\"name\":\"搜索行为\"}]",
+    "dataType": "",
+    "sourceTag": "7b3026ce569c20ccd85dce0c04b52bd74e730e245bdaa2a6557be45b1bd6dfbb"
+  }
+}

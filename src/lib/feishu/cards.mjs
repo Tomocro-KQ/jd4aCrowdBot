@@ -253,6 +253,63 @@ export function batchResultCard({ results, summary }) {
   };
 }
 
+export function behaviorSelectCard({ behaviors }) {
+  const actions = (behaviors || []).map((behavior) => ({
+    tag: "button",
+    text: { tag: "plain_text", content: behavior.label },
+    type: "default",
+    value: { action: "c_behavior_" + behavior.key }
+  }));
+  return {
+    config: { wide_screen_mode: true },
+    header: {
+      template: "blue",
+      title: { tag: "plain_text", content: "\u9009\u62e9C\u884c\u4e3a" },
+    },
+    elements: [
+      { tag: "div", text: { tag: "lark_md", content: "\u9009\u62e9\u8981\u8ba1\u7b97\u7684\u5355\u4e2a\u884c\u4e3a" } },
+      { tag: "action", actions }
+    ],
+  };
+}
+
+export function cBehaviorFieldCard({ behavior }) {
+  const rows = [
+    { field: "\u884c\u4e3a", options: behavior.label || "-", explanation: "\u5df2\u56fa\u5b9a\uff0c\u4e0d\u9700\u8981\u586b" },
+    { field: "SKU", options: "\u5fc5\u586b", explanation: "\u586b\u5e73\u53f0 SKU" },
+    { field: "\u7edd\u5bf9\u65f6\u95f4", options: "2026-08-01~2026-08-06", explanation: "\u53ea\u652f\u6301\u7edd\u5bf9\u65e5\u671f\uff0c\u683c\u5f0f\u4e3a\u5f00\u59cb~\u7ed3\u675f" },
+    { field: "\u5176\u4ed6\u5b57\u6bb5", options: "\u9ed8\u8ba4\u503c", explanation: "\u9891\u6b21\u3001\u4ef7\u683c\u3001\u7ef4\u5ea6\u7b49\u4f7f\u7528\u9ed8\u8ba4\u503c" }
+  ];
+  return {
+    schema: "2.0",
+    config: { wide_screen_mode: true },
+    header: { template: "blue", title: { tag: "plain_text", content: "C\u573a\u666f\u89c4\u5219" } },
+    body: {
+      elements: [
+        {
+          tag: "table",
+          page_size: 10,
+          row_height: "auto",
+          freeze_first_column: true,
+          header_style: { text_align: "left", text_size: "normal", background_style: "none", text_color: "grey", bold: true, lines: 1 },
+          columns: [
+            { name: "field", display_name: "\u5b57\u6bb5", data_type: "text", width: "auto" },
+            { name: "options", display_name: "\u53ef\u9009\u503c", data_type: "text", width: "auto" },
+            { name: "explanation", display_name: "\u53ef\u9009\u503c\u8bf4\u660e", data_type: "text", width: "auto" }
+          ],
+          rows
+        },
+        {
+          tag: "button",
+          text: { tag: "plain_text", content: "\u4e0b\u8f7dC\u6a21\u677f" },
+          type: "primary",
+          behaviors: [{ type: "callback", value: { action: "download_template_c", behavior: behavior.key } }]
+        }
+      ]
+    }
+  };
+}
+
 export function instructionsCard({ text }) {
   return {
     config: { wide_screen_mode: true },

@@ -1,0 +1,6 @@
+{
+  "capturedAt": "2026-08-07T07:17:31.871Z",
+  "parsed": {
+    "condition": "[{\"cardTitle\":\"广告行为\",\"cardCode\":400271,\"labelId\":400271,\"categoryPath\":\"我的收藏>我的收藏>广告行为\",\"key\":\"impression\",\"entityType\":\"behaviorV2\",\"cardType\":\"advertisement\",\"lineName\":\"搜索快车-普通计划\",\"line\":\"80010020\",\"behaviorType\":\"impression\",\"isRelativeTime\":true,\"startRelativeDay\":7,\"endRelativeDay\":1,\"screen\":\"all\",\"quickAudienceDateRange\":{\"startDate\":\"\",\"endDate\":\"\",\"range\":0,\"yesterday\":false},\"frequency\":{\"operator\":\"nolimit\"},\"dimension\":1,\"brandName\":\"MEMBER'S MARK\",\"brandCode\":\"958913\",\"displayDef\":\"近7天 搜索快车-普通计划 不限次 曝光了 品牌整体 是 MEMBER'S MARK 的人\",\"isValid\":true,\"type\":2,\"name\":\"广告行为\"}]"
+  }
+}

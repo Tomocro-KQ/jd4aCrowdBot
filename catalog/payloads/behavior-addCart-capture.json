@@ -1,0 +1,10 @@
+{
+  "capturedAt": "2026-08-07T07:03:24.123Z",
+  "sku": "10125081041914",
+  "postData": "{\"condition\":\"[{\\\"cardTitle\\\":\\\"加购行为\\\",\\\"cardCode\\\":400667,\\\"labelId\\\":400667,\\\"categoryPath\\\":\\\"我的收藏>我的收藏>加购行为\\\",\\\"displayDef\\\":\\\"2026年8月6日 不限次 加购了 SKU 是 10125081041914 且 店铺经营模式为全部 商品价格为 不限元 的人\\\",\\\"cardType\\\":\\\"addCart\\\",\\\"entityType\\\":\\\"behaviorV2\\\",\\\"key\\\":\\\"addCart\\\",\\\"dimension\\\":5,\\\"skuCode\\\":\\\"10125081041914\\\",\\\"isRelativeTime\\\":false,\\\"startDate\\\":\\\"2026-08-06\\\",\\\"endDate\\\":\\\"2026-08-06\\\",\\\"frequency\\\":{\\\"operator\\\":\\\"nolimit\\\"},\\\"price\\\":{\\\"operator\\\":\\\"nolimit\\\"},\\\"screen\\\":\\\"all\\\",\\\"quickAudienceDateRange\\\":{\\\"startDate\\\":\\\"\\\",\\\"endDate\\\":\\\"\\\",\\\"range\\\":0,\\\"yesterday\\\":false},\\\"modelFlag\\\":\\\"all\\\",\\\"isValid\\\":true,\\\"type\\\":2,\\\"name\\\":\\\"加购行为\\\"}]\",\"dataType\":\"\",\"sourceTag\":\"5020cb4aa66beae67b67346e2e7c05e3ef744059a62f5f9b68dca6818061ee8c\"}",
+  "parsed": {
+    "condition": "[{\"cardTitle\":\"加购行为\",\"cardCode\":400667,\"labelId\":400667,\"categoryPath\":\"我的收藏>我的收藏>加购行为\",\"displayDef\":\"2026年8月6日 不限次 加购了 SKU 是 10125081041914 且 店铺经营模式为全部 商品价格为 不限元 的人\",\"cardType\":\"addCart\",\"entityType\":\"behaviorV2\",\"key\":\"addCart\",\"dimension\":5,\"skuCode\":\"10125081041914\",\"isRelativeTime\":false,\"startDate\":\"2026-08-06\",\"endDate\":\"2026-08-06\",\"frequency\":{\"operator\":\"nolimit\"},\"price\":{\"operator\":\"nolimit\"},\"screen\":\"all\",\"quickAudienceDateRange\":{\"startDate\":\"\",\"endDate\":\"\",\"range\":0,\"yesterday\":false},\"modelFlag\":\"all\",\"isValid\":true,\"type\":2,\"name\":\"加购行为\"}]",
+    "dataType": "",
+    "sourceTag": "5020cb4aa66beae67b67346e2e7c05e3ef744059a62f5f9b68dca6818061ee8c"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "capturedAt": "2026-08-07T09:03:15.172Z",
+  "postData": "{\"condition\":\"[{\\\"categoryPath\\\":\\\"我的收藏>我的收藏>购买行为\\\",\\\"cardTitle\\\":\\\"购买行为\\\",\\\"cardCode\\\":400663,\\\"labelId\\\":400663,\\\"cardType\\\":\\\"order\\\",\\\"entityType\\\":\\\"behaviorV2\\\",\\\"key\\\":\\\"order\\\",\\\"screen\\\":\\\"all\\\",\\\"quickAudienceDateRange\\\":{\\\"startDate\\\":\\\"\\\",\\\"endDate\\\":\\\"\\\",\\\"range\\\":0,\\\"yesterday\\\":false},\\\"dimension\\\":5,\\\"skuCode\\\":\\\"10125081041914\\\",\\\"isRelativeTime\\\":false,\\\"startDate\\\":\\\"2026-08-06\\\",\\\"endDate\\\":\\\"2026-08-06\\\",\\\"frequency\\\":{\\\"operator\\\":\\\"nolimit\\\"},\\\"price\\\":{\\\"operator\\\":\\\"nolimit\\\"},\\\"customType\\\":{\\\"operator\\\":\\\"nolimit\\\"},\\\"trialFlag\\\":1,\\\"modelFlag\\\":\\\"all\\\",\\\"displayDef\\\":\\\"2026年08月06日 不限次 购买过 SKU 是 10125081041914 且 店铺经营模式为全部 商品价格为 不限元  新/老客为 不限 的人\\\",\\\"isValid\\\":true,\\\"type\\\":2,\\\"name\\\":\\\"购买行为\\\"}]\",\"dataType\":\"\",\"sourceTag\":\"eb25fc5339194e63129075f2e76aefcf3cb161dc08d8b10238ca339fb5d22711\"}",
+  "parsed": {
+    "condition": "[{\"categoryPath\":\"我的收藏>我的收藏>购买行为\",\"cardTitle\":\"购买行为\",\"cardCode\":400663,\"labelId\":400663,\"cardType\":\"order\",\"entityType\":\"behaviorV2\",\"key\":\"order\",\"screen\":\"all\",\"quickAudienceDateRange\":{\"startDate\":\"\",\"endDate\":\"\",\"range\":0,\"yesterday\":false},\"dimension\":5,\"skuCode\":\"10125081041914\",\"isRelativeTime\":false,\"startDate\":\"2026-08-06\",\"endDate\":\"2026-08-06\",\"frequency\":{\"operator\":\"nolimit\"},\"price\":{\"operator\":\"nolimit\"},\"customType\":{\"operator\":\"nolimit\"},\"trialFlag\":1,\"modelFlag\":\"all\",\"displayDef\":\"2026年08月06日 不限次 购买过 SKU 是 10125081041914 且 店铺经营模式为全部 商品价格为 不限元  新/老客为 不限 的人\",\"isValid\":true,\"type\":2,\"name\":\"购买行为\"}]",
+    "dataType": "",
+    "sourceTag": "eb25fc5339194e63129075f2e76aefcf3cb161dc08d8b10238ca339fb5d22711"
+  }
+}

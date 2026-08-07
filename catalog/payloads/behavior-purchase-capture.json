@@ -1,0 +1,6 @@
+{
+  "capturedAt": "2026-08-07T07:17:31.870Z",
+  "parsed": {
+    "condition": "[{\"categoryPath\":\"我的收藏>我的收藏>购买行为\",\"cardTitle\":\"购买行为\",\"cardCode\":400663,\"labelId\":400663,\"cardType\":\"order\",\"entityType\":\"behaviorV2\",\"key\":\"order\",\"screen\":\"all\",\"quickAudienceDateRange\":{\"startDate\":\"\",\"endDate\":\"\",\"range\":0,\"yesterday\":false},\"dimension\":1,\"brandName\":\"MEMBER'S MARK\",\"brandCode\":\"958913\",\"isRelativeTime\":true,\"startRelativeDay\":30,\"endRelativeDay\":1,\"frequency\":{\"operator\":\"nolimit\"},\"price\":{\"operator\":\"nolimit\"},\"customType\":{\"operator\":\"nolimit\"},\"trialFlag\":1,\"modelFlag\":\"all\",\"displayDef\":\"近30天 不限次 购买过 品牌整体 是 MEMBER'S MARK 且 店铺经营模式为全部 商品价格为 不限元  新/老客为 不限 的人\",\"isValid\":true,\"type\":2,\"name\":\"购买行为\"}]"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "capturedAt": "2026-08-07T07:09:16.417Z",
+  "sku": "10075487175672",
+  "postData": "{\"condition\":\"[{\\\"categoryPath\\\":\\\"用户行为>核心行为>分享行为\\\",\\\"cardTitle\\\":\\\"分享行为\\\",\\\"cardCode\\\":400683,\\\"labelId\\\":400683,\\\"cardType\\\":\\\"share\\\",\\\"entityType\\\":\\\"behaviorV2\\\",\\\"key\\\":\\\"share\\\",\\\"screen\\\":\\\"all\\\",\\\"quickAudienceDateRange\\\":{\\\"startDate\\\":\\\"\\\",\\\"endDate\\\":\\\"\\\",\\\"range\\\":0,\\\"yesterday\\\":false},\\\"dimension\\\":5,\\\"skuCode\\\":\\\"10075487175672\\\",\\\"isRelativeTime\\\":false,\\\"startDate\\\":\\\"2026-08-06\\\",\\\"endDate\\\":\\\"2026-08-06\\\",\\\"frequency\\\":{\\\"operator\\\":\\\"nolimit\\\"},\\\"price\\\":{\\\"operator\\\":\\\"nolimit\\\"},\\\"displayDef\\\":\\\"2026年08月06日 不限次 分享过 SKU 是 10075487175672 且 商品价格为 不限元 的人\\\",\\\"isValid\\\":true,\\\"type\\\":2,\\\"name\\\":\\\"分享行为\\\"}]\",\"dataType\":\"\",\"sourceTag\":\"69991d64a974e0558dfb3031e537e38dcf483f658d2c0fb814a160c9d9ff2d08\"}",
+  "parsed": {
+    "condition": "[{\"categoryPath\":\"用户行为>核心行为>分享行为\",\"cardTitle\":\"分享行为\",\"cardCode\":400683,\"labelId\":400683,\"cardType\":\"share\",\"entityType\":\"behaviorV2\",\"key\":\"share\",\"screen\":\"all\",\"quickAudienceDateRange\":{\"startDate\":\"\",\"endDate\":\"\",\"range\":0,\"yesterday\":false},\"dimension\":5,\"skuCode\":\"10075487175672\",\"isRelativeTime\":false,\"startDate\":\"2026-08-06\",\"endDate\":\"2026-08-06\",\"frequency\":{\"operator\":\"nolimit\"},\"price\":{\"operator\":\"nolimit\"},\"displayDef\":\"2026年08月06日 不限次 分享过 SKU 是 10075487175672 且 商品价格为 不限元 的人\",\"isValid\":true,\"type\":2,\"name\":\"分享行为\"}]",
+    "dataType": "",
+    "sourceTag": "69991d64a974e0558dfb3031e537e38dcf483f658d2c0fb814a160c9d9ff2d08"
+  }
+}

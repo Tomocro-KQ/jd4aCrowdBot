@@ -1,0 +1,44 @@
+import fs from "node:fs";
+import { openNewPage, pageTargetUrl, CdpPage, sleep } from "../src/lib/jd/cdp-client.mjs";
+const cdpUrl = "http://127.0.0.1:9222";
+const CREATE_URL = "https://4a.jd.com/easyqr/audienceManagement/newAudienceSelectionInner/index.html";
+const behaviorLabel = "\u52a0\u8d2d\u884c\u4e3a";
+const sku = "10125081041914";
+const output = "catalog/payloads/behavior-addCart-capture.json";
+let targetId = null;
+let page = null;
+let captured = null;
+try {
+  targetId = await openNewPage(cdpUrl, CREATE_URL);
+  page = new CdpPage(pageTargetUrl(cdpUrl, targetId));
+  await page.connect();
+  await page.send("Runtime.enable"); await page.send("Page.enable"); await page.send("Network.enable"); await page.enableDom();
+  await page.send("Network.setBlockedURLs", { urls: ["*unilabel/crowd/create*", "*unilabel/crowd/update*"] });
+  page.addEventListener((msg) => {
+    if (msg.method === "Network.requestWillBeSent") {
+      const req = msg.params?.request || {};
+      if (req.url?.includes("/easyqr/api/unilabel/crowd/estimateCount") && req.postData) captured = req.postData;
+    }
+  });
+  await sleep(8000);
+  await page.clickText("\u6211\u7684\u6536\u85cf", 0);
+  await sleep(2000);
+  await page.clickText(behaviorLabel, 0);
+  await sleep(4000);
+  const setResult = await page.evaluate(`(() => { const input=[...document.querySelectorAll('input')].find(el=>(el.placeholder||'').includes('SKU')); if(!input) return JSON.stringify({ok:false}); const s=Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype,'value').set; s.call(input, ${JSON.stringify(sku)}); input.dispatchEvent(new Event('input',{bubbles:true})); input.dispatchEvent(new Event('change',{bubbles:true})); return JSON.stringify({ok:true,value:input.value}); })()`);
+  console.log("SET_SKU=" + setResult);
+  await sleep(2000);
+  await page.clickText("\u4eba\u7fa4\u8ba1\u7b97", 0);
+  await sleep(6000);
+  if (!captured) {
+    const body = await page.getBodyText().catch(() => "");
+    const idx = body.indexOf("\u52a0\u8d2d");
+    console.log("NO_CAPTURE body_snippet=" + (idx >= 0 ? body.slice(idx, idx + 800) : body.slice(0, 800)));
+    throw new Error("NO_ESTIMATE_CAPTURED");
+  }
+  fs.writeFileSync(output, JSON.stringify({ capturedAt: new Date().toISOString(), sku, postData: captured, parsed: JSON.parse(captured) }, null, 2), "utf8");
+  console.log("CAPTURED " + output);
+} finally {
+  try { page?.close(); } catch {}
+  if (targetId) await fetch(new URL("/json/close/" + targetId, cdpUrl)).catch(() => {});
+}

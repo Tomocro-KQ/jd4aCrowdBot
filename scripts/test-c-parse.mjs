@@ -1,0 +1,11 @@
+import fs from "node:fs";
+import * as XLSX from "xlsx";
+import { generateCTemplateFile, parseBatchTemplateBuffer } from "../src/lib/jd/batch-template.mjs";
+const f = await generateCTemplateFile({ behavior: "addCart", filePath: "catalog/templates/C-addCart-test.xlsx" });
+const wb = XLSX.read(fs.readFileSync(f), { type: "buffer" });
+const ws = wb.Sheets["C\u6279\u91cf"];
+XLSX.utils.sheet_add_aoa(ws, [["C_test", "addCart", "SKU123", "2026-08-01~2026-08-06"]], { origin: "A3" });
+ws["!ref"] = "A1:D3";
+XLSX.writeFile(wb, f);
+const { calculations } = await parseBatchTemplateBuffer(fs.readFileSync(f));
+console.log("C_PARSE=" + calculations.length + " behavior=" + calculations[0]?.behavior + " sku=" + calculations[0]?.condition[0].skuCode + " start=" + calculations[0]?.condition[0].startDate);

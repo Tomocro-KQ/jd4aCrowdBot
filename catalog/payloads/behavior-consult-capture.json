@@ -1,0 +1,10 @@
+{
+  "capturedAt": "2026-08-07T07:10:03.278Z",
+  "sku": "10128650212419",
+  "postData": "{\"condition\":\"[{\\\"isInputDays\\\":false,\\\"categoryPath\\\":\\\"用户行为>核心行为>咨询行为\\\",\\\"cardTitle\\\":\\\"咨询行为\\\",\\\"cardCode\\\":402260,\\\"labelId\\\":402260,\\\"cardType\\\":\\\"consult\\\",\\\"entityType\\\":\\\"behaviorV2\\\",\\\"key\\\":\\\"consult\\\",\\\"screen\\\":\\\"all\\\",\\\"quickAudienceDateRange\\\":{\\\"startDate\\\":\\\"\\\",\\\"endDate\\\":\\\"\\\",\\\"range\\\":0,\\\"yesterday\\\":false},\\\"dimension\\\":5,\\\"skuCode\\\":\\\"10128650212419\\\",\\\"isRelativeTime\\\":false,\\\"startDate\\\":\\\"2026-08-06\\\",\\\"endDate\\\":\\\"2026-08-06\\\",\\\"frequency\\\":{\\\"operator\\\":\\\"nolimit\\\"},\\\"price\\\":{\\\"operator\\\":\\\"nolimit\\\"},\\\"displayDef\\\":\\\"2026年08月06日 不限次 咨询过 SKU 是 10128650212419 且 商品价格为 不限元 的人\\\",\\\"isValid\\\":true,\\\"type\\\":2,\\\"name\\\":\\\"咨询行为\\\"}]\",\"dataType\":\"\",\"sourceTag\":\"14656daf1a570bbf8b5af2a6f26063039da33992d446eeb2d08d64530a359e40\"}",
+  "parsed": {
+    "condition": "[{\"isInputDays\":false,\"categoryPath\":\"用户行为>核心行为>咨询行为\",\"cardTitle\":\"咨询行为\",\"cardCode\":402260,\"labelId\":402260,\"cardType\":\"consult\",\"entityType\":\"behaviorV2\",\"key\":\"consult\",\"screen\":\"all\",\"quickAudienceDateRange\":{\"startDate\":\"\",\"endDate\":\"\",\"range\":0,\"yesterday\":false},\"dimension\":5,\"skuCode\":\"10128650212419\",\"isRelativeTime\":false,\"startDate\":\"2026-08-06\",\"endDate\":\"2026-08-06\",\"frequency\":{\"operator\":\"nolimit\"},\"price\":{\"operator\":\"nolimit\"},\"displayDef\":\"2026年08月06日 不限次 咨询过 SKU 是 10128650212419 且 商品价格为 不限元 的人\",\"isValid\":true,\"type\":2,\"name\":\"咨询行为\"}]",
+    "dataType": "",
+    "sourceTag": "14656daf1a570bbf8b5af2a6f26063039da33992d446eeb2d08d64530a359e40"
+  }
+}
