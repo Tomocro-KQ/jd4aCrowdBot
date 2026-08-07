@@ -13,3 +13,8 @@
 - 只用 estimateCount，并在 CDP 会话中拦截 create/update。
 - 飞书主菜单进入场景卡：A=购买+广告+4A分布，B=浏览+广告。
 - 规则卡使用飞书卡片 2.0 table，rows 直接用列名做 key；按钮直接放 elements，用 behaviors callback。
+
+## 紧急规则
+
+- 发现自己停下来时，先判断是否有必须向用户确认的事；如果没有，必须立即继续执行，不能等“继续”。
+- 如果又停下来了，必须在 AGENTS.md 里记录：“又违背了用户指令”。

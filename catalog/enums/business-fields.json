@@ -59,7 +59,9 @@
     {
       "name": "成交价",
       "code": "dealBetween",
-      "payloadTemplate": "dealBetween -> {operator:dealBetween, value:\"\"}"
+      "estimateSupported": true,
+      "requiresValue": true,
+      "payloadTemplate": "dealBetween:1,100 -> {operator:dealBetween, value:1,100}"
     },
     {
       "name": "京东价自定义",
@@ -71,20 +73,25 @@
       "payloadTemplate": "between:1,100 -> {operator:between, value:1,100}"
     }
   ],
-  "customType": [
-    {
-      "name": "不限",
-      "code": "nolimit"
-    },
-    {
-      "name": "新客",
-      "code": "new"
-    },
-    {
-      "name": "老客",
-      "code": "old"
-    }
-  ],
+  "customType": {
+    "estimateNote": "new/old 当前平台人数预估不支持，请使用 nolimit",
+    "values": [
+      {
+        "name": "不限",
+        "code": "nolimit"
+      },
+      {
+        "name": "新客",
+        "code": "new",
+        "estimateSupported": false
+      },
+      {
+        "name": "老客",
+        "code": "old",
+        "estimateSupported": false
+      }
+    ]
+  },
   "newCustomerDetail": [
     {
       "name": "历史未购新客",
@@ -170,5 +177,10 @@
         "endDate": "2026-08-06"
       }
     }
+  ],
+  "estimateNotes": [
+    "A 场景默认条件当前可能返回预估人数 0，需换品牌/时间/4A状态验证",
+    "新/老客 new/old 不支持人数预估，使用 nolimit",
+    "dealBetween 已验证支持，但必须带范围，如 dealBetween:1,100"
   ]
 }

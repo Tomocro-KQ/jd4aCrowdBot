@@ -163,7 +163,19 @@ export class FeishuService {
   async handleMessageEvent(event) {
     const chatId = chatIdFromEvent(event);
     if (!chatId) return;
-    const resources = Array.isArray(event?.resources) ? event.resources : [];
+    const rawContent = event?.content || event?.raw?.event?.message?.content || "";
+    let parsedContent = null;
+    try {
+      parsedContent = typeof rawContent === "string" ? JSON.parse(rawContent) : rawContent;
+    } catch {}
+    const contentResources = Array.isArray(parsedContent?.resources)
+      ? parsedContent.resources
+      : parsedContent?.file_key
+        ? [{ fileKey: parsedContent.file_key, type: "file", fileName: parsedContent.file_name || "" }]
+        : [];
+    const resources = Array.isArray(event?.resources) && event.resources.length
+      ? event.resources
+      : contentResources;
     if (resources.length) {
       try {
         const resource = resources[0] || {};
@@ -267,6 +279,11 @@ export class FeishuService {
         return { code: 0 };
       }
       try {
+        await this.messenger?.sendInteractiveCard({
+          chatId,
+          card: instructionsCard({ text: "开始计算，共 " + pending.calculations.length + " 条，请稍候..." }),
+        });
+        console.error("[batch] start calculations=" + pending.calculations.length);
         const results = await estimateBatch({
           cdpUrl: this.config.jd?.cdpUrl,
           calculations: pending.calculations,

@@ -64,11 +64,25 @@ export function createChannelTransport({ config, service }) {
 
   channel.on({
     message: async (message) => {
+      let contentPayload = message.content;
+      try {
+        contentPayload = typeof message.content === "string" ? JSON.parse(message.content) : message.content;
+      } catch {}
+      const contentResources = Array.isArray(contentPayload?.resources)
+        ? contentPayload.resources
+        : contentPayload?.file_key
+          ? [{ fileKey: contentPayload.file_key, type: "file", fileName: contentPayload.file_name || "" }]
+          : [];
+      const resources = Array.isArray(message.resources) ? message.resources : contentResources;
+      if (resources.length) {
+        console.error("[lark-message] file resources=" + JSON.stringify(resources));
+      }
       await service.handleMessageEvent({
         chat_id: message.chatId,
         message_id: message.messageId,
         message_type: message.rawContentType,
         content: message.content,
+        resources,
         mentioned_bot: Boolean(message.mentionedBot),
         mention_all: Boolean(message.mentionAll),
         mentions: Array.isArray(message.mentions) ? message.mentions : [],
@@ -124,7 +138,14 @@ export function createChannelTransport({ config, service }) {
         });
       },
       async downloadResource({ messageId, fileKey, type }) {
-        return channel.downloadResource(fileKey, type);
+        const result = await channel.rawClient.im.v1.messageResource.get({
+          params: { type: type === "image" ? "image" : "file" },
+          path: { message_id: messageId, file_key: fileKey },
+        });
+        const stream = result.getReadableStream();
+        const chunks = [];
+        for await (const chunk of stream) chunks.push(Buffer.from(chunk));
+        return Buffer.concat(chunks);
       },
     },
     async start() {

@@ -12,3 +12,5 @@ catalog/templates/
 catalog/dictionaries/
 
 ~$*
+
+catalog/results/

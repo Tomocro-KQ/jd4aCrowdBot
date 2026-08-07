@@ -15,6 +15,16 @@ const CREATE_PAGE_URL =
   "https://4a.jd.com/easyqr/audienceManagement/newAudienceSelectionInner/index.html";
 const SOURCE_TAG_KEY = "VGhhbmsgeW91LCBJIGtub3cgdGhpcyBpcyBub3Qgc2FmZQ==";
 
+let lastEstimateAt = 0;
+let rateLimitCooldownUntil = 0;
+const RATE_LIMIT_COOLDOWN_MS = 30000;
+
+async function waitForEstimateSlot() {
+  const now = Date.now();
+  if (now < rateLimitCooldownUntil) await sleep(rateLimitCooldownUntil - now);
+  lastEstimateAt = Date.now();
+}
+
 function formatDate(date) {
   const year = date.getFullYear();
   const month = String(date.getMonth() + 1).padStart(2, "0");
@@ -352,6 +362,7 @@ async function buildApiCreateBody(config) {
   return { finalName, body };
 }
 export async function estimateCrowdCount({ cdpUrl, config }) {
+  await waitForEstimateSlot();
   const { finalName, body } = await buildApiCreateBody(config);
   const page = await connectToJdPage(cdpUrl);
   try {
@@ -406,7 +417,22 @@ export async function estimateBatch({ cdpUrl, calculations = [], intervalMs = 0,
         const count = Number.isFinite(rawCount) ? rawCount : null;
         const ok = count !== null && (parsed.code === 200 || parsed.code === 0 || Number(parsed.code) === 200);
         const message = parsed?.msg || (result.raw || "").slice(0, 300);
+        const countFromMessageMatch = String(message).match(/预估人群数[：:]\s*(\d+)/);
+        if (!ok && countFromMessageMatch) {
+          results.push({
+            name: item.name || result.name,
+            ok: true,
+            count: Number(countFromMessageMatch[1]),
+            raw: result.raw,
+            error: undefined,
+            note: "平台提示预估人数低于1000",
+            elapsedMs: Date.now() - startedAt,
+          });
+          pushed = true;
+          break;
+        }
         if (!ok && isRateLimitMessage(message) && attempt < maxRetries) {
+          rateLimitCooldownUntil = Date.now() + RATE_LIMIT_COOLDOWN_MS;
           await sleep(retryDelayMs * (attempt + 1));
           continue;
         }

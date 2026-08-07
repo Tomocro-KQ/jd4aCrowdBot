@@ -121,9 +121,13 @@ function parsePrice(card, value) {
     card.price = { operator: "nolimit", value: "" };
     return;
   }
-  if (text === "dealBetween") {
-    card.price = { operator: "dealBetween", value: "" };
+  const dealMatch = text.match(/^dealBetween:([\d.]+),([\d.]+)$/);
+  if (dealMatch) {
+    card.price = { operator: "dealBetween", value: dealMatch[1] + "," + dealMatch[2] };
     return;
+  }
+  if (text === "dealBetween") {
+    throw new Error("\u4ef7\u683c dealBetween \u9700\u8981\u586b\u8303\u56f4\uff0c\u5982 dealBetween:1,100");
   }
   const match = text.match(/^between:([\d.]+),([\d.]+)$/);
   if (!match) throw new Error("\u4ef7\u683c\u683c\u5f0f\u9519\u8bef\uff1a" + text);
@@ -240,7 +244,7 @@ export function createBatchTemplateWorkbook() {
     ["\u65f6\u95f4", "A/B", "30:1 \u6216 2026-08-01~2026-08-06", "30:1=\u6700\u8fd130\u5929\uff1b2026-08-01~2026-08-06=\u8fd9\u6bb5\u65e5\u671f"],
     ["\u7ef4\u5ea6", "A/B", "1", "1=\u54c1\u724c\uff1b2=\u54c1\u724c+\u7c7b\u76ee\uff1b3=\u7c7b\u76ee\uff1b4=\u5e97\u94fa\u5546\u54c1\uff1b5=SKU\uff1b6=\u5e97\u94fa\uff1b7=\u5173\u952e\u8bcd+\u7c7b\u76ee\uff1b12=\u7c7b\u76ee+\u5546\u54c1\u6807\u7b7e\uff1b13=\u5e97\u94fa+\u7c7b\u76ee"],
     ["\u9891\u6b21", "A/B", "nolimit", "nolimit=\u4e0d\u9650\u6b21\u6570\uff1bbetween:1,3=\u53d1\u751f1\u52303\u6b21"],
-    ["\u4ef7\u683c", "A/B", "nolimit", "nolimit=\u4e0d\u9650\u4ef7\u683c\uff1bbetween:1,100=1\u5230100\u5143"],
+    ["\u4ef7\u683c", "A/B", "nolimit", "nolimit=\u4e0d\u9650\u4ef7\u683c\uff1bbetween:1,100=1\u5230100\u5143\uff1bdealBetween:1,100=\u6210\u4ea4\u4ef7\u8303\u56f4"],
     ["\u6a21\u578b", "A/B", "all", "all=\u5168\u90e8\uff1bself=\u81ea\u8425\uff1bpop=POP"],
     ["\u5e7f\u544a\u7c7b\u578b", "A/B", "impression", "impression=\u66dd\u5149\uff0cclick=\u70b9\u51fb"],
     ["4A\u72b6\u6001", "A", "aware", "aware=\u8ba4\u77e5\uff0cappeal=\u5438\u5f15\uff0cact=\u884c\u52a8\uff0cadvocate=\u62e5\u62a4"]
@@ -291,6 +295,7 @@ export async function parseBatchTemplateBuffer(buffer) {
     if (!scenario || !headers) continue;
     for (const row of rows) {
       const record = recordFromRow(row, headers);
+      if (String(record.name || "").includes("示例") || /^example/i.test(String(record.name || ""))) continue;
       if (Object.values(record).every((value) => String(value ?? "").trim() === "")) continue;
       calculations.push(await applyRow(scenario, record));
     }
