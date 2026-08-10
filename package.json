@@ -52,6 +52,7 @@
     "examples/jd/estimate.complex.example.json",
     "README.md",
     ".env.example",
-    "scripts/start-chrome.mjs"
+    "scripts/start-chrome.mjs",
+    "启动JD4A.bat"
   ]
 }
