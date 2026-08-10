@@ -32,6 +32,12 @@ const content = `<title>JD4A京东数坊人群自动计算工具安装与使用<
 
 <h1>安装步骤</h1>
 <h2>1. 安装 Node.js</h2>
+<p>拿到 <code>jd4a-0.2.0.tgz</code> 后，先放到要运行项目的目录，例如 <code>C:&#92;Users&#92;&lt;用户名&gt;&#92;Desktop&#92;jd4a</code>，实际路径以你的电脑为准。</p>
+<pre lang="bash" caption="解压安装包"><code>cd /d C:&#92;Users&#92;&lt;用户名&gt;&#92;Desktop&#92;jd4a
+tar -xzf jd4a-0.2.0.tgz
+cd package
+dir</code></pre>
+<p>确认能看到 <code>package.json</code> 后，再进行下面的 Node.js 安装。</p>
 <p>从 https://nodejs.org 下载 LTS 版本并安装。</p>
 <p>验证：cmd 里执行 node -v，能看到版本号即成功。</p>
 
@@ -54,8 +60,8 @@ CDP_URL=http://127.0.0.1:9222</code></pre>
 <hr/>
 
 <h1>启动 Chrome</h1>
-<p>先关闭所有 Chrome 窗口，再以调试端口启动：</p>
-<pre lang="bash" caption="启动 Chrome"><code>"C:&#92;Program Files&#92;Google&#92;Chrome&#92;Application&#92;chrome.exe" --remote-debugging-port=9222 --user-data-dir="D:&#92;jd4a-chrome-profile"</code></pre>
+<p>先关闭所有 Chrome 窗口，再以调试端口启动。Chrome 默认路径一般是 <code>C:&#92;Program Files&#92;Google&#92;Chrome&#92;Application&#92;chrome.exe</code>；如果找不到，右键 Chrome 快捷方式，选择“打开文件所在位置”，用实际的 <code>chrome.exe</code> 路径替换。</p>
+<pre lang="bash" caption="启动 Chrome（路径按实际电脑修改）"><code>"C:&#92;Program Files&#92;Google&#92;Chrome&#92;Application&#92;chrome.exe" --remote-debugging-port=9222 --user-data-dir="D:&#92;jd4a-chrome-profile"</code></pre><p>如果默认路径不可用，也可以使用 <code>C:&#92;Users&#92;&lt;用户名&gt;&#92;AppData&#92;Local&#92;Google&#92;Chrome&#92;Application&#92;chrome.exe</code>。</p><p><code>--user-data-dir</code> 是 Chrome 专用数据目录，可以改成任意可写路径；换目录后需要重新登录一次 JD 4A。</p>
 <p>然后打开 https://4a.jd.com/datamill/common/noticeOuter.html 并登录 JD 4A，保持浏览器窗口打开。</p>
 
 <hr/>
