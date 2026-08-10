@@ -399,6 +399,11 @@ export class FeishuService {
       await this.sendBatchTemplate({ chatId, scenario, mode });
       return { code: 0 };
     }
+    if (value.action === "download_template_a" || value.action === "download_template_b") {
+      const scenario = value.action.endsWith("_a") ? "A" : "B";
+      await this.sendBatchTemplate({ chatId, scenario, mode: "brand" });
+      return { code: 0 };
+    }
     if (value.action === "estimate_scenarios" || value.action === "estimate_count") {
       await this.messenger?.sendInteractiveCard({
         chatId,

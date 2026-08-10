@@ -96,6 +96,31 @@ const SCENARIO_FIELDS = {
   ]
 };
 
+export function estimateScenarioCard({ scenarios }) {
+  const actions = (scenarios || []).map((scenario) => ({
+    tag: "button",
+    text: { tag: "plain_text", content: scenario.label },
+    type: "primary",
+    value: { action: scenario.action },
+  }));
+  return {
+    config: { wide_screen_mode: true },
+    header: {
+      template: "blue",
+      title: { tag: "plain_text", content: "\u9009\u62e9\u573a\u666f" },
+    },
+    elements: [
+      {
+        tag: "div",
+        text: { tag: "lark_md", content: "\u9009\u62e9\u8981\u67e5\u770b\u548c\u8ba1\u7b97\u7684\u4eba\u7fa4\u573a\u666f" },
+      },
+      {
+        tag: "action",
+        actions,
+      },
+    ],
+  };
+}
 export function scenarioModeCard({ scenario }) {
   const lower = String(scenario).toLowerCase();
   return {

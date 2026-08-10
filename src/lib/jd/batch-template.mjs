@@ -238,6 +238,9 @@ function collectCards(condition) {
 }
 
 async function applyRow(scenario, row, { skuMode = false } = {}) {
+  if (skuMode && !String(row.sku || "").trim()) {
+    throw new Error("SKU模式必须填写SKU");
+  }
   const dynamic = await loadDynamicOptions();
   const full = await loadFullDynamicOptions();
   if (row.brandName && !row.brandCode) row.brandCode = resolveBrandCode(dynamic, row.brandName);
