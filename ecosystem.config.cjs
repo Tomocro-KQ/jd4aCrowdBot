@@ -4,7 +4,6 @@ module.exports = {
       name: "jd4a-bot",
       script: "./src/cli.mjs",
       cwd: __dirname,
-      interpreter: "C:\\Program Files\\nodejs\\node.exe",
       args: [
         "lark-bot",
         "--config",

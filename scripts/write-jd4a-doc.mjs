@@ -38,6 +38,7 @@ tar -xzf jd4a-0.2.1.tgz
 cd package
 dir</code></pre>
 <p>确认能看到 <code>package.json</code> 后，再进行下面的 Node.js 安装。</p>
+<callout emoji="&#x26A0;&#xFE0F;" background-color="light-yellow"><p>不要直接在 <code>D:&#92;</code> 根目录或 tgz 所在目录执行 <code>npm install</code>；必须先进入解压后的 <code>package</code> 目录，并确认里面有 <code>package.json</code>。</p></callout>
 <p>从 https://nodejs.org 下载 LTS 版本并安装。</p>
 <p>验证：cmd 里执行 node -v，能看到版本号即成功。</p>
 
