@@ -60,8 +60,9 @@ CDP_URL=http://127.0.0.1:9222</code></pre>
 <hr/>
 
 <h1>启动 Chrome</h1>
-<p>先关闭所有 Chrome 窗口，再以调试端口启动。Chrome 默认路径一般是 <code>C:&#92;Program Files&#92;Google&#92;Chrome&#92;Application&#92;chrome.exe</code>；如果找不到，右键 Chrome 快捷方式，选择“打开文件所在位置”，用实际的 <code>chrome.exe</code> 路径替换。</p>
-<pre lang="bash" caption="启动 Chrome（路径按实际电脑修改）"><code>"C:&#92;Program Files&#92;Google&#92;Chrome&#92;Application&#92;chrome.exe" --remote-debugging-port=9222 --user-data-dir="D:&#92;jd4a-chrome-profile"</code></pre><p>如果默认路径不可用，也可以使用 <code>C:&#92;Users&#92;&lt;用户名&gt;&#92;AppData&#92;Local&#92;Google&#92;Chrome&#92;Application&#92;chrome.exe</code>。</p><p><code>--user-data-dir</code> 是 Chrome 专用数据目录，可以改成任意可写路径；换目录后需要重新登录一次 JD 4A。</p>
+<p>在项目目录执行下面的命令，脚本会自动查找 chrome.exe 并启动调试端口，不需要手动改路径：</p>
+<pre lang="bash" caption="自动启动 Chrome"><code>npm run start-chrome</code></pre>
+<p>如果脚本找不到 Chrome，可以设置环境变量 <code>CHROME_PATH</code> 指向 chrome.exe，再重新执行。默认用户数据目录是 <code>C:&#92;Users&#92;&lt;用户名&gt;&#92;jd4a-chrome-profile</code>，也可以通过 <code>JD4A_CHROME_PROFILE</code> 改成其他目录。</p>
 <p>然后打开 https://4a.jd.com/datamill/common/noticeOuter.html 并登录 JD 4A，保持浏览器窗口打开。</p>
 
 <hr/>

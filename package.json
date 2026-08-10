@@ -16,7 +16,8 @@
     "start": "pm2 start ecosystem.config.cjs",
     "stop": "pm2 stop jd4a-bot",
     "restart": "pm2 restart jd4a-bot",
-    "logs": "pm2 logs jd4a-bot"
+    "logs": "pm2 logs jd4a-bot",
+    "start-chrome": "node scripts/start-chrome.mjs"
   },
   "dependencies": {
     "@larksuite/cli": "^1.0.53",
@@ -50,6 +51,7 @@
     "examples/jd/estimate.business.example.json",
     "examples/jd/estimate.complex.example.json",
     "README.md",
-    ".env.example"
+    ".env.example",
+    "scripts/start-chrome.mjs"
   ]
 }
