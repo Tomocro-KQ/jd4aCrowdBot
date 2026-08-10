@@ -32,10 +32,11 @@ const content = `<title>JD4A京东数坊人群自动计算工具安装与使用<
 
 <h1>安装步骤</h1>
 <h2>1. 安装 Node.js</h2>
-<p>把 <code>jd4a-0.2.1.tgz</code> 解压；解压后会得到 <code>package</code> 文件夹。直接打开这个 <code>package</code> 文件夹，不需要记盘符路径。</p>
-<pre lang="bash" caption="在 package 文件夹里打开终端"><code>dir</code></pre>
-<p>在 <code>package</code> 文件夹的地址栏输入 <code>cmd</code> 后按回车，会打开终端；确认当前显示的是 <code>package</code> 文件夹，并能看到 <code>package.json</code>。从这一步开始，后面所有命令都在当前 <code>package</code> 文件夹里执行。</p>
-<callout emoji="&#x2705;" background-color="light-green"><p>不需要执行 <code>cd /d C:&#92;...</code>；你已经在 <code>package</code> 文件夹里了。</p></callout>
+<p>把 <code>jd4a-0.2.1.tgz</code> 放到任意一个文件夹里，例如桌面新建的文件夹。打开这个放 tgz 的文件夹。</p>
+<pre lang="bash" caption="在放 tgz 的文件夹地址栏输入 cmd 回车"><code>tar -xzf jd4a-0.2.1.tgz</code></pre>
+<p>解压后会出现 <code>package</code> 文件夹。打开它，在 <code>package</code> 文件夹地址栏输入 <code>cmd</code> 回车，然后确认当前目录里有 <code>package.json</code>。</p>
+<pre lang="bash" caption="确认在 package 文件夹"><code>dir</code></pre>
+<callout emoji="&#x2705;" background-color="light-green"><p>如果装了 7-Zip，也可以右键 tgz 解压；之后同样打开 <code>package</code> 文件夹。后续所有命令都在 <code>package</code> 文件夹里执行。</p></callout>
 <p>从 https://nodejs.org 下载 LTS 版本并安装。</p>
 <p>验证：cmd 里执行 node -v，能看到版本号即成功。</p>
 
