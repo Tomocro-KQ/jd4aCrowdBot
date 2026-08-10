@@ -12,11 +12,44 @@
     "list": "node ./src/cli.mjs list",
     "count": "node ./src/cli.mjs count --name test",
     "lark-bot": "node ./src/cli.mjs lark-bot --config examples/feishu/bot.config.example.json",
-    "estimate": "node ./src/cli.mjs estimate --config examples/jd/estimate.complex.example.json"
+    "estimate": "node ./src/cli.mjs estimate --config examples/jd/estimate.complex.example.json",
+    "start": "pm2 start ecosystem.config.cjs",
+    "stop": "pm2 stop jd4a-bot",
+    "restart": "pm2 restart jd4a-bot",
+    "logs": "pm2 logs jd4a-bot"
   },
   "dependencies": {
     "@larksuite/cli": "^1.0.53",
     "@larksuiteoapi/node-sdk": "^1.66.1",
+    "pm2": "^7.0.3",
     "xlsx": "^0.18.5"
-  }
+  },
+  "files": [
+    "src/",
+    "catalog/enums/",
+    "catalog/labels/all-labels.json",
+    "catalog/labels/normalized-labels.json",
+    "catalog/payloads/behavior-addCart-capture.json",
+    "catalog/payloads/behavior-advertisement-capture.json",
+    "catalog/payloads/behavior-browse-capture.json",
+    "catalog/payloads/behavior-consult-capture.json",
+    "catalog/payloads/behavior-follow-capture.json",
+    "catalog/payloads/behavior-praise-capture.json",
+    "catalog/payloads/behavior-purchase-capture.json",
+    "catalog/payloads/behavior-purchase-sku-capture.json",
+    "catalog/payloads/behavior-search-capture.json",
+    "catalog/payloads/behavior-share-capture.json",
+    "catalog/payloads/dynamic-options-latest.json",
+    "catalog/payloads/estimate-template.json",
+    "docs/feishu-configuration.md",
+    "ecosystem.config.cjs",
+    "examples/feishu/bot.config.example.json",
+    "examples/feishu/bot.config.sdk.example.json",
+    "examples/jd/estimate.business.a.json",
+    "examples/jd/estimate.business.b.json",
+    "examples/jd/estimate.business.example.json",
+    "examples/jd/estimate.complex.example.json",
+    "README.md",
+    ".env.example"
+  ]
 }
