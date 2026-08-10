@@ -32,8 +32,8 @@ const content = `<title>JD4A京东数坊人群自动计算工具安装与使用<
 
 <h1>安装步骤</h1>
 <h2>1. 安装 Node.js</h2>
-<p>把 <code>jd4a-0.2.1.tgz</code> 放到任意一个文件夹里，例如桌面新建的文件夹。打开这个放 tgz 的文件夹。</p>
-<pre lang="bash" caption="在放 tgz 的文件夹地址栏输入 cmd 回车"><code>tar -xzf jd4a-0.2.1.tgz</code></pre>
+<p>拿到 <code>jd4a-0.2.1.zip</code> 后，直接右键解压；如果拿到的是 <code>jd4a-0.2.1.tgz</code>，也可以用下方命令解压。</p>
+<pre lang="bash" caption="tgz 备用解压命令"><code>tar -xzf jd4a-0.2.1.tgz</code></pre>
 <p>解压后会出现 <code>package</code> 文件夹。打开它，在 <code>package</code> 文件夹地址栏输入 <code>cmd</code> 回车，然后确认当前目录里有 <code>package.json</code>。</p>
 <pre lang="bash" caption="确认在 package 文件夹"><code>dir</code></pre>
 <callout emoji="&#x2705;" background-color="light-green"><p>如果装了 7-Zip，也可以右键 tgz 解压；之后同样打开 <code>package</code> 文件夹。后续所有命令都在 <code>package</code> 文件夹里执行。</p></callout>
@@ -41,7 +41,7 @@ const content = `<title>JD4A京东数坊人群自动计算工具安装与使用<
 <p>验证：cmd 里执行 node -v，能看到版本号即成功。</p>
 
 <h2>2. 安装项目依赖</h2>
-<p>在 <code>package</code> 文件夹里执行：</p>
+<p>在 <code>package</code> 文件夹里执行；如果这台电脑以前运行过旧版，先执行 <code>pm2 delete jd4a-bot</code>。</p>
 <pre lang="bash" caption="安装依赖"><code>npm install</code></pre>
 
 <h2>3. 配置飞书应用</h2>
@@ -60,15 +60,15 @@ CDP_URL=http://127.0.0.1:9222</code></pre>
 <hr/>
 
 <h1>启动 Chrome</h1>
-<p>在 <code>package</code> 文件夹里执行下面的命令，脚本会自动查找 chrome.exe 并启动调试端口，不需要手动改路径：</p>
-<pre lang="bash" caption="自动启动 Chrome"><code>npm run start-chrome</code></pre>
+<p>双击 package 文件夹里的 <code>启动JD4A.bat</code>，脚本会自动扫描 Chrome，启动调试端口，并打开 JD 4A 登录页。不需要手动找 chrome.exe。</p>
+<p>如果双击后没有自动打开网页，请手动打开 <code>https://4a.jd.com/datamill/common/noticeOuter.html</code> 并登录 JD 4A。</p>
 <p>如果脚本找不到 Chrome，可以设置环境变量 <code>CHROME_PATH</code> 指向 chrome.exe，再重新执行。默认用户数据目录是 <code>C:&#92;Users&#92;&lt;用户名&gt;&#92;jd4a-chrome-profile</code>，也可以通过 <code>JD4A_CHROME_PROFILE</code> 改成其他目录。</p>
 <p>然后打开 https://4a.jd.com/datamill/common/noticeOuter.html 并登录 JD 4A，保持浏览器窗口打开。</p>
 
 <hr/>
 
 <h1>启动服务</h1>
-<p>在 <code>package</code> 文件夹里执行：</p>
+<p>在 <code>package</code> 文件夹里执行；如果这台电脑以前运行过旧版，先执行 <code>pm2 delete jd4a-bot</code>。</p>
 <pre lang="bash" caption="启动"><code>npm start</code></pre>
 <p>查看状态和日志：</p>
 <pre lang="bash" caption="常用命令"><code>npm run logs
@@ -149,7 +149,7 @@ npm run restart</code></pre>
 <hr/>
 
 <h1>打包发布</h1>
-<p>可以使用 npm pack 生成 tgz 包。包内不包含真实 .env、node_modules、调试脚本和临时文件。</p>
+<p>可以打包为 tgz 或 zip；zip 用户右键即可解压。也可以提供包含 node_modules 的可运行文件夹。正式分发包内不应包含真实 .env 和临时文件。</p>
 <pre lang="bash" caption="打包"><code>npm pack</code></pre>
 `;
 fs.writeFileSync("_jd4a-doc.xml", content, "utf8");
