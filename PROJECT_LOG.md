@@ -776,3 +776,13 @@
 - 修复后 10127054621223 返回 133，与之前的 95 不再相同。
 - 进度卡已补充：显示当前 X/Y、当前条件名、成功/失败数、当前人数或失败原因。
 - 使用单张卡片通过 updateCard 每完成一条刷新。
+
+---
+
+## 2026-08-10 10:25:32 +08:00
+
+### 项目改名
+
+- npm 包名从 jd4a-databank 改为 jd4a。
+- 已同步更新 package.json、package-lock.json、README.md、channel-client 的 source 标识。
+- 重新打包生成 jd4a-0.2.0.tgz，旧的 jd4a-databank-0.2.0.tgz 已删除。

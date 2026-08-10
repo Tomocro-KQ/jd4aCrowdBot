@@ -51,7 +51,7 @@ export function createChannelTransport({ config, service }) {
     transport: "websocket",
     includeRawEvent: true,
     loggerLevel: LoggerLevel.info,
-    source: "jd4a-databank",
+    source: "jd4a",
     policy: {
       groupAllowlist: config.bot?.allowedChatIds?.length
         ? config.bot.allowedChatIds

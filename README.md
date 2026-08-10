@@ -1,4 +1,4 @@
-# jd4a-databank
+# jd4a
 
 JD 4A 数坊取数的精简 npm 包，基于 lark-cli 在飞书中使用，通过 Chrome CDP 复用已登录账号。
 
