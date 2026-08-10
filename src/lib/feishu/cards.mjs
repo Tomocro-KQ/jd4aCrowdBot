@@ -32,7 +32,7 @@ export function menuCard() {
 }
 
 const SCENARIO_FIELDS = {
-  A: [
+  A_brand: [
     ["\u54c1\u724c\u540d", "MEMBER'S MARK", "\u54c1\u724c\u540d/\u7f16\u7801\u5fc5\u987b\u6210\u5bf9\uff1b\u52a8\u6001\u54c1\u724c\u4ece\u5e73\u53f0\u9009\u62e9"],
     ["\u54c1\u724c\u7f16\u7801", "958913", "\u54c1\u724c\u540d/\u7f16\u7801\u5fc5\u987b\u6210\u5bf9\uff1b\u52a8\u6001\u54c1\u724c\u4ece\u5e73\u53f0\u9009\u62e9"],
     ["\u8d2d\u4e70\u884c\u4e3a\u65f6\u95f4", "1,3,5,7,15,30,60,90,120,150,180,365", "\u76f8\u5bf9 30:1\uff1b\u7edd\u5bf9 2026-08-01~2026-08-06"],
@@ -52,7 +52,25 @@ const SCENARIO_FIELDS = {
     ["4A\u7c7b\u76ee", "all", "all=\u5168\u90e8\uff1b\u7c7b\u76ee\u52a8\u6001\u4ece\u5e73\u53f0\u83b7\u53d6"],
     ["4A\u72b6\u6001", "aware;appeal;act;advocate", "aware=\u8ba4\u77e5\uff0cappeal=\u5438\u5f15\uff0cact=\u884c\u52a8\uff0cadvocate=\u62e5\u62a4"]
   ],
-  B: [
+  A_sku: [
+    ["SKU", "\u5fc5\u586b", "\u586b\u5e73\u53f0 SKU\uff1b\u884c\u4e3a\u6761\u4ef6\u6309 SKU \u8ba1\u7b97"],
+    ["\u8d2d\u4e70\u884c\u4e3a\u65f6\u95f4", "1,3,5,7,15,30,60,90,120,150,180,365", "\u76f8\u5bf9 30:1\uff1b\u7edd\u5bf9 2026-08-01~2026-08-06"],
+    ["\u5e7f\u544a\u884c\u4e3a\u65f6\u95f4", "1,3,5,7,15,30,60,90,120,150,180,365", "\u76f8\u5bf9 30:1\uff1b\u7edd\u5bf9 2026-08-01~2026-08-06"],
+    ["4A\u65f6\u95f4", "1,3,5,7,15,30,60,90,120,150,180,365", "\u76f8\u5bf9 30:1\uff1b\u7edd\u5bf9 2026-08-01~2026-08-06"],
+    ["\u9891\u6b21", "nolimit;between", "nolimit=\u4e0d\u9650\uff1bbetween \u8303\u56f41-500"],
+    ["\u5546\u54c1\u4ef7\u683c", "nolimit;dealBetween;between", "nolimit=\u4e0d\u9650\uff1bdealBetween=\u6210\u4ea4\u4ef7\uff1bbetween=\u4eac\u4e1c\u4ef7 0.01-99999"],
+    ["\u65b0/\u8001\u5ba2", "nolimit;new;old", "\u65b0\u5ba2\u7ec6\u5206 historyNew/365New/180New"],
+    ["\u8bd5\u7528", "0;1", "0=\u6392\u9664\uff0c1=\u5305\u542b"],
+    ["\u6a21\u578b", "all;self;pop", "all=\u5168\u90e8\uff0cself=\u81ea\u8425\uff0cpop=POP"],
+    ["\u5e7f\u544a\u7ebf\u540d", "\u641c\u7d22\u5feb\u8f66-\u666e\u901a\u8ba1\u5212", "\u540d\u79f0/\u7f16\u7801\u5fc5\u987b\u6210\u5bf9\uff1b\u5e7f\u544a\u7ebf\u4ece\u5e73\u53f0\u52a8\u6001\u83b7\u53d6"],
+    ["\u5e7f\u544a\u7ebf\u7f16\u7801", "80010020", "\u540d\u79f0/\u7f16\u7801\u5fc5\u987b\u6210\u5bf9\uff1b\u5e7f\u544a\u7ebf\u4ece\u5e73\u53f0\u52a8\u6001\u83b7\u53d6"],
+    ["\u5e7f\u544a\u7c7b\u578b", "impression;click", "impression=\u66dd\u5149\uff0cclick=\u70b9\u51fb"],
+    ["4A\u54c1\u724c\u540d", "Member's Mark", "4A\u54c1\u724c\u540d/\u7f16\u7801\u5fc5\u987b\u6210\u5bf9"],
+    ["4A\u54c1\u724c\u7f16\u7801", "129622", "4A\u54c1\u724c\u540d/\u7f16\u7801\u5fc5\u987b\u6210\u5bf9"],
+    ["4A\u7c7b\u76ee", "all", "all=\u5168\u90e8\uff1b\u7c7b\u76ee\u52a8\u6001\u4ece\u5e73\u53f0\u83b7\u53d6"],
+    ["4A\u72b6\u6001", "aware;appeal;act;advocate", "aware=\u8ba4\u77e5\uff0cappeal=\u5438\u5f15\uff0cact=\u884c\u52a8\uff0cadvocate=\u62e5\u62a4"]
+  ],
+  B_brand: [
     ["\u54c1\u724c\u540d", "MEMBER'S MARK", "\u54c1\u724c\u540d/\u7f16\u7801\u5fc5\u987b\u6210\u5bf9\uff1b\u52a8\u6001\u54c1\u724c\u4ece\u5e73\u53f0\u9009\u62e9"],
     ["\u54c1\u724c\u7f16\u7801", "958913", "\u54c1\u724c\u540d/\u7f16\u7801\u5fc5\u987b\u6210\u5bf9\uff1b\u52a8\u6001\u54c1\u724c\u4ece\u5e73\u53f0\u9009\u62e9"],
     ["\u6d4f\u89c8\u884c\u4e3a\u65f6\u95f4", "1,3,5,7,15,30,60,90,120,150,180,365", "\u76f8\u5bf9 30:1\uff1b\u7edd\u5bf9 2026-08-01~2026-08-06"],
@@ -64,38 +82,48 @@ const SCENARIO_FIELDS = {
     ["\u5e7f\u544a\u7ebf\u540d", "\u641c\u7d22\u5feb\u8f66-\u666e\u901a\u8ba1\u5212", "\u540d\u79f0/\u7f16\u7801\u5fc5\u987b\u6210\u5bf9\uff1b\u5e7f\u544a\u7ebf\u4ece\u5e73\u53f0\u52a8\u6001\u83b7\u53d6"],
     ["\u5e7f\u544a\u7ebf\u7f16\u7801", "80010020", "\u540d\u79f0/\u7f16\u7801\u5fc5\u987b\u6210\u5bf9\uff1b\u5e7f\u544a\u7ebf\u4ece\u5e73\u53f0\u52a8\u6001\u83b7\u53d6"],
     ["\u5e7f\u544a\u7c7b\u578b", "impression;click", "impression=\u66dd\u5149\uff0cclick=\u70b9\u51fb"]
+  ],
+  B_sku: [
+    ["SKU", "\u5fc5\u586b", "\u586b\u5e73\u53f0 SKU\uff1b\u884c\u4e3a\u6761\u4ef6\u6309 SKU \u8ba1\u7b97"],
+    ["\u6d4f\u89c8\u884c\u4e3a\u65f6\u95f4", "1,3,5,7,15,30,60,90,120,150,180,365", "\u76f8\u5bf9 30:1\uff1b\u7edd\u5bf9 2026-08-01~2026-08-06"],
+    ["\u5e7f\u544a\u884c\u4e3a\u65f6\u95f4", "1,3,5,7,15,30,60,90,120,150,180,365", "\u76f8\u5bf9 30:1\uff1b\u7edd\u5bf9 2026-08-01~2026-08-06"],
+    ["\u9891\u6b21", "nolimit;between", "nolimit=\u4e0d\u9650\uff1bbetween \u8303\u56f41-500"],
+    ["\u5546\u54c1\u4ef7\u683c", "nolimit;between", "nolimit=\u4e0d\u9650\uff1bbetween=\u4eac\u4e1c\u4ef7 0.01-99999"],
+    ["\u6a21\u578b", "all;self;pop", "all=\u5168\u90e8\uff0cself=\u81ea\u8425\uff0cpop=POP"],
+    ["\u5e7f\u544a\u7ebf\u540d", "\u641c\u7d22\u5feb\u8f66-\u666e\u901a\u8ba1\u5212", "\u540d\u79f0/\u7f16\u7801\u5fc5\u987b\u6210\u5bf9\uff1b\u5e7f\u544a\u7ebf\u4ece\u5e73\u53f0\u52a8\u6001\u83b7\u53d6"],
+    ["\u5e7f\u544a\u7ebf\u7f16\u7801", "80010020", "\u540d\u79f0/\u7f16\u7801\u5fc5\u987b\u6210\u5bf9\uff1b\u5e7f\u544a\u7ebf\u4ece\u5e73\u53f0\u52a8\u6001\u83b7\u53d6"],
+    ["\u5e7f\u544a\u7c7b\u578b", "impression;click", "impression=\u66dd\u5149\uff0cclick=\u70b9\u51fb"]
   ]
 };
 
-export function estimateScenarioCard({ scenarios }) {
-  const actions = (scenarios || []).map((scenario) => ({
-    tag: "button",
-    text: { tag: "plain_text", content: scenario.label },
-    type: "primary",
-    value: { action: scenario.action },
-  }));
+export function scenarioModeCard({ scenario }) {
+  const lower = String(scenario).toLowerCase();
   return {
     config: { wide_screen_mode: true },
     header: {
       template: "blue",
-      title: { tag: "plain_text", content: "\u9009\u62e9\u573a\u666f" },
+      title: { tag: "plain_text", content: scenario + "\u573a\u666f\u6a21\u5f0f" },
     },
     elements: [
       {
         tag: "div",
-        text: { tag: "lark_md", content: "\u9009\u62e9\u8981\u67e5\u770b\u548c\u8ba1\u7b97\u7684\u4eba\u7fa4\u573a\u666f" },
+        text: { tag: "lark_md", content: "\u9009\u62e9\u54c1\u724c\u6a21\u5f0f\u6216 SKU \u6a21\u5f0f\uff0c\u4e24\u79cd\u6a21\u5f0f\u4e92\u65a5" },
       },
       {
         tag: "action",
-        actions,
+        actions: [
+          { tag: "button", text: { tag: "plain_text", content: "\u54c1\u724c\u6a21\u5f0f" }, type: "default", value: { action: "scenario_" + lower + "_brand" } },
+          { tag: "button", text: { tag: "plain_text", content: "SKU \u6a21\u5f0f" }, type: "primary", value: { action: "scenario_" + lower + "_sku" } }
+        ],
       },
     ],
   };
 }
 
-export function scenarioFieldCard({ scenario }) {
-  const rows = SCENARIO_FIELDS[scenario] || [];
-  const isA = scenario === "A";
+export function scenarioFieldCard({ scenario, mode = "brand" }) {
+  const key = scenario + "_" + mode;
+  const rows = SCENARIO_FIELDS[key] || [];
+  const modeLabel = mode === "sku" ? "SKU\u6a21\u5f0f" : "\u54c1\u724c\u6a21\u5f0f";
   const tableRows = rows.map((row) => ({
     field: row[0],
     options: row[1],
@@ -106,7 +134,7 @@ export function scenarioFieldCard({ scenario }) {
     config: { wide_screen_mode: true },
     header: {
       template: "blue",
-      title: { tag: "plain_text", content: isA ? "A\u573a\u666f\u89c4\u5219" : "B\u573a\u666f\u89c4\u5219" },
+      title: { tag: "plain_text", content: scenario + "\u573a\u666f " + modeLabel + "\u89c4\u5219" },
     },
     body: {
       elements: [
@@ -132,10 +160,10 @@ export function scenarioFieldCard({ scenario }) {
         },
         {
           tag: "button",
-          text: { tag: "plain_text", content: isA ? "\u4e0b\u8f7dA\u6a21\u677f" : "\u4e0b\u8f7dB\u6a21\u677f" },
+          text: { tag: "plain_text", content: "\u4e0b\u8f7d" + scenario + modeLabel + "\u6a21\u677f" },
           type: "primary",
           behaviors: [
-            { type: "callback", value: { action: isA ? "download_template_a" : "download_template_b" } }
+            { type: "callback", value: { action: "download_template_" + String(scenario).toLowerCase() + "_" + mode } }
           ]
         },
         {
@@ -150,11 +178,10 @@ export function scenarioFieldCard({ scenario }) {
     }
   };
 }
-
 export function batchParseCard({ calculations }) {
   const rows = (calculations || []).map((item, index) => ({
     name: item.name || "\u7b2c" + (index + 1) + "\u884c",
-    scenario: item.scenario || "-",
+    scenario: (item.scenario || "-") + (item.mode ? "/" + (item.mode === "sku" ? "SKU" : "\u54c1\u724c") : ""),
     status: "\u5f85\u8ba1\u7b97"
   }));
   return {

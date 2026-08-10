@@ -9,6 +9,7 @@ JD 4A 数坊取数的精简 npm 包，基于 lark-cli 在飞书中使用，通�
 - CLI 计算人数：node src/cli.mjs estimate --config examples/jd/estimate.complex.example.json
 - 多标签交/并/差条件生成
 - 飞书主菜单只保留“计算人数”
+- A/B 场景支持品牌模式和 SKU 模式；SKU 模式下购买/浏览行为按 SKU 计算，广告行为保持原维度
 - 调用 POST /easyqr/api/unilabel/crowd/estimateCount，并在 CDP 会话拦截 create/update
 - 已验证条件返回预估人数
 
@@ -19,6 +20,9 @@ JD 4A 数坊取数的精简 npm 包，基于 lark-cli 在飞书中使用，通�
 
 ## 命令
 
+npm run start-chrome
+npm start
+npm run logs
 node src/cli.mjs doctor
 node src/cli.mjs estimate --config examples/jd/estimate.complex.example.json
 node src/cli.mjs lark-bot --config examples/feishu/bot.config.sdk.example.json

@@ -4,7 +4,7 @@ import * as XLSX from "xlsx";
 import { loadDynamicOptions, loadFullDynamicOptions, resolveAdLineCode, resolveBrandCode, resolveCategoryCode } from "./dynamic-options.mjs";
 import { buildSingleBehaviorConfig, resolveBehaviorKey } from "./c-behaviors.mjs";
 
-const A_HEADERS = [
+const A_BRAND_HEADERS = [
   ["\u6761\u4ef6\u540d", "name"],
   ["\u54c1\u724c\u540d", "brandName"],
   ["\u54c1\u724c\u7f16\u7801", "brandCode"],
@@ -26,7 +26,27 @@ const A_HEADERS = [
   ["4A\u72b6\u6001", "aStatus"]
 ];
 
-const B_HEADERS = [
+const A_SKU_HEADERS = [
+  ["\u6761\u4ef6\u540d", "name"],
+  ["SKU", "sku"],
+  ["\u8d2d\u4e70\u884c\u4e3a\u65f6\u95f4", "orderTime"],
+  ["\u5e7f\u544a\u884c\u4e3a\u65f6\u95f4", "adTime"],
+  ["4A\u65f6\u95f4", "aTime"],
+  ["\u9891\u6b21", "frequency"],
+  ["\u5546\u54c1\u4ef7\u683c", "price"],
+  ["\u65b0/\u8001\u5ba2", "customType"],
+  ["\u8bd5\u7528", "trialFlag"],
+  ["\u6a21\u578b", "modelFlag"],
+  ["\u5e7f\u544a\u7ebf\u540d", "adLineName"],
+  ["\u5e7f\u544a\u7ebf\u7f16\u7801", "adLine"],
+  ["\u5e7f\u544a\u7c7b\u578b", "adBehaviorType"],
+  ["4A\u54c1\u724c\u540d", "aBrandName"],
+  ["4A\u54c1\u724c\u7f16\u7801", "aBrandCode"],
+  ["4A\u7c7b\u76ee", "aCategory"],
+  ["4A\u72b6\u6001", "aStatus"]
+];
+
+const B_BRAND_HEADERS = [
   ["\u6761\u4ef6\u540d", "name"],
   ["\u54c1\u724c\u540d", "brandName"],
   ["\u54c1\u724c\u7f16\u7801", "brandCode"],
@@ -41,7 +61,20 @@ const B_HEADERS = [
   ["\u5e7f\u544a\u7c7b\u578b", "adBehaviorType"]
 ];
 
-const A_DEFAULTS = {
+const B_SKU_HEADERS = [
+  ["\u6761\u4ef6\u540d", "name"],
+  ["SKU", "sku"],
+  ["\u6d4f\u89c8\u884c\u4e3a\u65f6\u95f4", "viewTime"],
+  ["\u5e7f\u544a\u884c\u4e3a\u65f6\u95f4", "adTime"],
+  ["\u9891\u6b21", "frequency"],
+  ["\u5546\u54c1\u4ef7\u683c", "price"],
+  ["\u6a21\u578b", "modelFlag"],
+  ["\u5e7f\u544a\u7ebf\u540d", "adLineName"],
+  ["\u5e7f\u544a\u7ebf\u7f16\u7801", "adLine"],
+  ["\u5e7f\u544a\u7c7b\u578b", "adBehaviorType"]
+];
+
+const A_BRAND_DEFAULTS = {
   name: "A_\u793a\u4f8b",
   brandName: "MEMBER'S MARK",
   brandCode: "958913",
@@ -63,7 +96,27 @@ const A_DEFAULTS = {
   aStatus: "aware"
 };
 
-const B_DEFAULTS = {
+const A_SKU_DEFAULTS = {
+  name: "A_SKU_\u793a\u4f8b",
+  sku: "10125081041914",
+  orderTime: "30:1",
+  adTime: "7:1",
+  aTime: "7:1",
+  frequency: "nolimit",
+  price: "nolimit",
+  customType: "nolimit",
+  trialFlag: "1",
+  modelFlag: "all",
+  adLineName: "\u641c\u7d22\u5feb\u8f66-\u666e\u901a\u8ba1\u5212",
+  adLine: "80010020",
+  adBehaviorType: "impression",
+  aBrandName: "Member's Mark",
+  aBrandCode: "129622",
+  aCategory: "all / Member's Mark\u7efc\u5408",
+  aStatus: "aware"
+};
+
+const B_BRAND_DEFAULTS = {
   name: "B_\u793a\u4f8b",
   brandName: "MEMBER'S MARK",
   brandCode: "958913",
@@ -78,6 +131,18 @@ const B_DEFAULTS = {
   adBehaviorType: "impression"
 };
 
+const B_SKU_DEFAULTS = {
+  name: "B_SKU_\u793a\u4f8b",
+  sku: "10125081041914",
+  viewTime: "30:1",
+  adTime: "7:1",
+  frequency: "nolimit",
+  price: "nolimit",
+  modelFlag: "all",
+  adLineName: "\u641c\u7d22\u5feb\u8f66-\u666e\u901a\u8ba1\u5212",
+  adLine: "80010020",
+  adBehaviorType: "impression"
+};
 const C_HEADERS = [
   ["\u6761\u4ef6\u540d", "name"],
   ["\u884c\u4e3a", "behavior"],
@@ -172,7 +237,7 @@ function collectCards(condition) {
   return cards;
 }
 
-async function applyRow(scenario, row) {
+async function applyRow(scenario, row, { skuMode = false } = {}) {
   const dynamic = await loadDynamicOptions();
   const full = await loadFullDynamicOptions();
   if (row.brandName && !row.brandCode) row.brandCode = resolveBrandCode(dynamic, row.brandName);
@@ -230,14 +295,32 @@ async function applyRow(scenario, row) {
       }
     }
   }
-  const stamp = new Date();
+  if (skuMode && String(row.sku || "").trim()) {
+    for (const card of cards) {
+      if (card.cardType === "layout" || card.cardType === "advertisement") continue;
+      card.dimension = 5;
+      card.skuCode = String(row.sku).trim();
+      card.displayDef = card.cardTitle + " 是 SKU " + row.sku + " 的人";
+      delete card.brandName;
+      delete card.brandCode;
+      delete card.cateList;
+      delete card.categoryName;
+      delete card.keyWord;
+      delete card.shopCode;
+      delete card.shopName;
+      delete card.productLabelList;
+      delete card.productLabelName;
+    }
+  }  const stamp = new Date();
   const suffix = stamp.getFullYear().toString().slice(2) +
     String(stamp.getMonth() + 1).padStart(2, "0") +
     String(stamp.getDate()).padStart(2, "0") +
     String(stamp.getHours()).padStart(2, "0") +
     String(stamp.getMinutes()).padStart(2, "0");
-  config.name = String(row.name || "").trim() || (scenario + "_" + suffix + "_" + Math.random().toString(36).slice(2, 6).toUpperCase());
+  const prefix = scenario + (skuMode ? "_SKU" : "");
+  config.name = String(row.name || "").trim() || (prefix + "_" + suffix + "_" + Math.random().toString(36).slice(2, 6).toUpperCase());
   config.scenario = scenario;
+  config.mode = skuMode ? "sku" : "brand";
   return config;
 }
 
@@ -261,36 +344,48 @@ function recordFromRow(row, headers) {
   return record;
 }
 
-export function createBatchTemplateWorkbook() {
+function templateParts({ scenario, mode }) {
+  const isSku = mode === "sku";
+  if (scenario === "A") {
+    return {
+      headers: isSku ? A_SKU_HEADERS : A_BRAND_HEADERS,
+      defaults: isSku ? A_SKU_DEFAULTS : A_BRAND_DEFAULTS,
+      sheetName: "A" + (isSku ? "SKU" : "品牌") + "批量"
+    };
+  }
+  return {
+    headers: isSku ? B_SKU_HEADERS : B_BRAND_HEADERS,
+    defaults: isSku ? B_SKU_DEFAULTS : B_BRAND_DEFAULTS,
+    sheetName: "B" + (isSku ? "SKU" : "品牌") + "批量"
+  };
+}
+
+export function createBatchTemplateWorkbook({ scenario = "A", mode = "brand" } = {}) {
+  const parts = templateParts({ scenario, mode });
   const workbook = XLSX.utils.book_new();
-  const aRows = [A_HEADERS.map((item) => item[0]), A_HEADERS.map((item) => A_DEFAULTS[item[1]])];
-  const bRows = [B_HEADERS.map((item) => item[0]), B_HEADERS.map((item) => B_DEFAULTS[item[1]])];
-  XLSX.utils.book_append_sheet(workbook, XLSX.utils.aoa_to_sheet(aRows), A_SHEET);
-  XLSX.utils.book_append_sheet(workbook, XLSX.utils.aoa_to_sheet(bRows), B_SHEET);
+  const rows = [
+    parts.headers.map((item) => item[0]),
+    parts.headers.map((item) => parts.defaults[item[1]])
+  ];
+  XLSX.utils.book_append_sheet(workbook, XLSX.utils.aoa_to_sheet(rows), parts.sheetName);
+  const isSku = mode === "sku";
   const guideRows = [
-    ["\u5b57\u6bb5", "\u573a\u666f", "\u9ed8\u8ba4\u503c", "\u586b\u5199\u89c4\u5219"],
-    ["\u6761\u4ef6\u540d", "A/B", "\u7559\u7a7a", "\u7559\u7a7a\u81ea\u52a8\u751f\u6210"],
-    ["\u54c1\u724c\u540d", "A/B", "MEMBER'S MARK", "\u586b\u5199\u5e73\u53f0\u54c1\u724c\u540d"],
-    ["\u54c1\u724c\u7f16\u7801", "A/B", "958913", "\u5fc5\u987b\u548c\u54c1\u724c\u540d\u5339\u914d"],
-    ["\u65f6\u95f4", "A/B", "30:1 \u6216 2026-08-01~2026-08-06", "30:1=\u6700\u8fd130\u5929\uff1b2026-08-01~2026-08-06=\u8fd9\u6bb5\u65e5\u671f"],
-    ["\u7ef4\u5ea6", "A/B", "1", "1=\u54c1\u724c\uff1b2=\u54c1\u724c+\u7c7b\u76ee\uff1b3=\u7c7b\u76ee\uff1b4=\u5e97\u94fa\u5546\u54c1\uff1b5=SKU\uff1b6=\u5e97\u94fa\uff1b7=\u5173\u952e\u8bcd+\u7c7b\u76ee\uff1b12=\u7c7b\u76ee+\u5546\u54c1\u6807\u7b7e\uff1b13=\u5e97\u94fa+\u7c7b\u76ee"],
-    ["\u9891\u6b21", "A/B", "nolimit", "nolimit=\u4e0d\u9650\u6b21\u6570\uff1bbetween:1,3=\u53d1\u751f1\u52303\u6b21"],
-    ["\u4ef7\u683c", "A/B", "nolimit", "nolimit=\u4e0d\u9650\u4ef7\u683c\uff1bbetween:1,100=1\u5230100\u5143\uff1bdealBetween:1,100=\u6210\u4ea4\u4ef7\u8303\u56f4"],
-    ["\u6a21\u578b", "A/B", "all", "all=\u5168\u90e8\uff1bself=\u81ea\u8425\uff1bpop=POP"],
-    ["\u5e7f\u544a\u7c7b\u578b", "A/B", "impression", "impression=\u66dd\u5149\uff0cclick=\u70b9\u51fb"],
-    ["4A\u72b6\u6001", "A", "aware", "aware=\u8ba4\u77e5\uff0cappeal=\u5438\u5f15\uff0cact=\u884c\u52a8\uff0cadvocate=\u62e5\u62a4"]
+    ["\u5b57\u6bb5", "\u586b\u5199\u89c4\u5219"],
+    ["\u6761\u4ef6\u540d", "\u7559\u7a7a\u81ea\u52a8\u751f\u6210"],
+    ["SKU", isSku ? "\u586b\u5e73\u53f0 SKU\uff1b\u884c\u4e3a\u6761\u4ef6\u6309 SKU \u8ba1\u7b97" : "SKU \u6a21\u5f0f\u624d\u586b\u5199"],
+    ["\u65f6\u95f4", "30:1 \u6216 2026-08-01~2026-08-06"],
+    ["\u5176\u4ed6\u5b57\u6bb5", "\u6309\u5217\u5934\u586b\u5199\uff0c\u7559\u7a7a\u4f7f\u7528\u9ed8\u8ba4\u503c"]
   ];
   XLSX.utils.book_append_sheet(workbook, XLSX.utils.aoa_to_sheet(guideRows), GUIDE_SHEET);
   return workbook;
 }
 
-export async function generateBatchTemplateFile({ filePath }) {
+export async function generateBatchTemplateFile({ filePath, scenario = "A", mode = "brand" }) {
   const resolved = path.resolve(filePath);
   await mkdir(path.dirname(resolved), { recursive: true });
-  XLSX.writeFile(createBatchTemplateWorkbook(), resolved);
+  XLSX.writeFile(createBatchTemplateWorkbook({ scenario, mode }), resolved);
   return resolved;
 }
-
 export async function generateBatchResultFile({ results, filePath }) {
   const resolved = path.resolve(filePath);
   await mkdir(path.dirname(resolved), { recursive: true });
@@ -336,18 +431,29 @@ export async function parseBatchTemplateBuffer(buffer) {
     if (!rows.length) continue;
     const keys = Object.keys(rows[0] || {});
     let scenario = null;
+    let mode = null;
     let headers = null;
     if (keys.includes("\u884c\u4e3a")) {
       scenario = "C";
       headers = C_HEADERS;
-    } else if (keys.includes("4A\u54c1\u724c\u540d") || keys.includes("4A\u72b6\u6001")) {
+    } else if (keys.includes("\u54c1\u724c\u540d") && (keys.includes("4A\u54c1\u724c\u540d") || keys.includes("4A\u72b6\u6001"))) {
       scenario = "A";
-      headers = A_HEADERS;
-    } else if (keys.includes("\u6d4f\u89c8\u884c\u4e3a\u65f6\u95f4")) {
+      mode = "brand";
+      headers = A_BRAND_HEADERS;
+    } else if (keys.includes("SKU") && (keys.includes("4A\u54c1\u724c\u540d") || keys.includes("4A\u72b6\u6001"))) {
+      scenario = "A";
+      mode = "sku";
+      headers = A_SKU_HEADERS;
+    } else if (keys.includes("\u54c1\u724c\u540d") && keys.includes("\u6d4f\u89c8\u884c\u4e3a\u65f6\u95f4")) {
       scenario = "B";
-      headers = B_HEADERS;
+      mode = "brand";
+      headers = B_BRAND_HEADERS;
+    } else if (keys.includes("SKU") && keys.includes("\u6d4f\u89c8\u884c\u4e3a\u65f6\u95f4")) {
+      scenario = "B";
+      mode = "sku";
+      headers = B_SKU_HEADERS;
     }
-    if (!scenario || !headers) continue;
+    if (!scenario || !headers || (scenario !== "C" && !mode)) continue;
     for (const row of rows) {
       const record = recordFromRow(row, headers);
       if (String(record.name || "").includes("示例") || /^example/i.test(String(record.name || ""))) continue;
@@ -363,7 +469,7 @@ export async function parseBatchTemplateBuffer(buffer) {
           endDate: timeMatch[2]
         }));
       } else {
-        calculations.push(await applyRow(scenario, record));
+        calculations.push(await applyRow(scenario, record, { skuMode: mode === "sku" }));
       }
     }
   }

@@ -2,10 +2,10 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { estimateBatch, estimateCrowdCount } from "../jd/audience-api.mjs";
 import { generateBatchResultFile, generateBatchTemplateFile, generateCTemplateFile, parseBatchTemplateBuffer } from "../jd/batch-template.mjs";
-import { fetchDynamicOptions, refreshFullDynamicOptions } from "../jd/dynamic-options.mjs";
+import { refreshFullDynamicOptions } from "../jd/dynamic-options.mjs";
 import { C_BEHAVIORS } from "../jd/c-behaviors.mjs";
 import { generateDictionaryFile } from "../jd/dictionary-template.mjs";
-import { batchParseCard, batchResultCard, behaviorSelectCard, cBehaviorFieldCard, estimateResultCard, estimateScenarioCard, instructionsCard, menuCard, scenarioFieldCard } from "./cards.mjs";
+import { batchParseCard, batchResultCard, behaviorSelectCard, cBehaviorFieldCard, estimateResultCard, estimateScenarioCard, instructionsCard, menuCard, scenarioFieldCard, scenarioModeCard } from "./cards.mjs";
 
 const BUSINESS_SCENARIOS = [
   {
@@ -109,10 +109,10 @@ export class FeishuService {
     this.messenger = messenger;
   }
 
-  async sendBatchTemplate({ chatId, scenario }) {
+  async sendBatchTemplate({ chatId, scenario, mode = "brand" }) {
     try {
-      const filePath = path.resolve("catalog/templates", "jd4a-batch-" + scenario + ".xlsx");
-      await generateBatchTemplateFile({ filePath });
+      const filePath = path.resolve("catalog/templates", "jd4a-batch-" + scenario + "-" + mode + ".xlsx");
+      await generateBatchTemplateFile({ filePath, scenario, mode });
       await this.messenger?.sendFileMessage({
         chatId,
         filePath,
@@ -392,15 +392,27 @@ export class FeishuService {
       }
       return { code: 0 };
     }
-    if (value.action === "download_template_a" || value.action === "download_template_b") {
-      const scenario = value.action.endsWith("_a") ? "A" : "B";
-      await this.sendBatchTemplate({ chatId, scenario });
+    const downloadMatch = value.action?.match(/^download_template_([ab])_(brand|sku)$/);
+    if (downloadMatch) {
+      const scenario = downloadMatch[1].toUpperCase();
+      const mode = downloadMatch[2];
+      await this.sendBatchTemplate({ chatId, scenario, mode });
       return { code: 0 };
     }
     if (value.action === "estimate_scenarios" || value.action === "estimate_count") {
       await this.messenger?.sendInteractiveCard({
         chatId,
         card: estimateScenarioCard({ scenarios: BUSINESS_SCENARIOS }),
+      });
+      return { code: 0 };
+    }
+    const modeMatch = value.action?.match(/^scenario_([ab])_(brand|sku)$/);
+    if (modeMatch) {
+      const scenario = modeMatch[1].toUpperCase();
+      const mode = modeMatch[2];
+      await this.messenger?.sendInteractiveCard({
+        chatId,
+        card: scenarioFieldCard({ scenario, mode }),
       });
       return { code: 0 };
     }
@@ -413,14 +425,9 @@ export class FeishuService {
         });
         return { code: 0 };
       }
-      try {
-        await fetchDynamicOptions({ cdpUrl: this.config.jd?.cdpUrl });
-      } catch (error) {
-        console.error("[dynamic-options] refresh failed: " + error.message);
-      }
       await this.messenger?.sendInteractiveCard({
         chatId,
-        card: scenarioFieldCard({ scenario: scenario.key }),
+        card: scenarioModeCard({ scenario: scenario.key }),
       });
       return { code: 0 };
     }
