@@ -32,17 +32,15 @@ const content = `<title>JD4A京东数坊人群自动计算工具安装与使用<
 
 <h1>安装步骤</h1>
 <h2>1. 安装 Node.js</h2>
-<p>拿到 <code>jd4a-0.2.1.tgz</code> 后，先放到要运行项目的目录，例如 <code>C:&#92;Users&#92;&lt;用户名&gt;&#92;Desktop&#92;jd4a</code>，实际路径以你的电脑为准。</p>
-<pre lang="bash" caption="解压安装包"><code>cd /d C:&#92;Users&#92;&lt;用户名&gt;&#92;Desktop&#92;jd4a
-tar -xzf jd4a-0.2.1.tgz
-cd package
-dir</code></pre>
-<p>确认能看到 <code>package.json</code> 后，再进行下面的 Node.js 安装。</p>
-<callout emoji="&#x26A0;&#xFE0F;" background-color="light-yellow"><p>不要直接在 <code>D:&#92;</code> 根目录或 tgz 所在目录执行 <code>npm install</code>；必须先进入解压后的 <code>package</code> 目录，并确认里面有 <code>package.json</code>。</p></callout>
+<p>把 <code>jd4a-0.2.1.tgz</code> 解压；解压后会得到 <code>package</code> 文件夹。直接打开这个 <code>package</code> 文件夹，不需要记盘符路径。</p>
+<pre lang="bash" caption="在 package 文件夹里打开终端"><code>dir</code></pre>
+<p>在 <code>package</code> 文件夹的地址栏输入 <code>cmd</code> 后按回车，会打开终端；确认当前显示的是 <code>package</code> 文件夹，并能看到 <code>package.json</code>。从这一步开始，后面所有命令都在当前 <code>package</code> 文件夹里执行。</p>
+<callout emoji="&#x2705;" background-color="light-green"><p>不需要执行 <code>cd /d C:&#92;...</code>；你已经在 <code>package</code> 文件夹里了。</p></callout>
 <p>从 https://nodejs.org 下载 LTS 版本并安装。</p>
 <p>验证：cmd 里执行 node -v，能看到版本号即成功。</p>
 
 <h2>2. 安装项目依赖</h2>
+<p>在 <code>package</code> 文件夹里执行：</p>
 <pre lang="bash" caption="安装依赖"><code>npm install</code></pre>
 
 <h2>3. 配置飞书应用</h2>
@@ -61,7 +59,7 @@ CDP_URL=http://127.0.0.1:9222</code></pre>
 <hr/>
 
 <h1>启动 Chrome</h1>
-<p>在项目目录执行下面的命令，脚本会自动查找 chrome.exe 并启动调试端口，不需要手动改路径：</p>
+<p>在 <code>package</code> 文件夹里执行下面的命令，脚本会自动查找 chrome.exe 并启动调试端口，不需要手动改路径：</p>
 <pre lang="bash" caption="自动启动 Chrome"><code>npm run start-chrome</code></pre>
 <p>如果脚本找不到 Chrome，可以设置环境变量 <code>CHROME_PATH</code> 指向 chrome.exe，再重新执行。默认用户数据目录是 <code>C:&#92;Users&#92;&lt;用户名&gt;&#92;jd4a-chrome-profile</code>，也可以通过 <code>JD4A_CHROME_PROFILE</code> 改成其他目录。</p>
 <p>然后打开 https://4a.jd.com/datamill/common/noticeOuter.html 并登录 JD 4A，保持浏览器窗口打开。</p>
@@ -69,6 +67,7 @@ CDP_URL=http://127.0.0.1:9222</code></pre>
 <hr/>
 
 <h1>启动服务</h1>
+<p>在 <code>package</code> 文件夹里执行：</p>
 <pre lang="bash" caption="启动"><code>npm start</code></pre>
 <p>查看状态和日志：</p>
 <pre lang="bash" caption="常用命令"><code>npm run logs

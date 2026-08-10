@@ -20,6 +20,8 @@ JD 4A 数坊取数的精简 npm 包，基于 lark-cli 在飞书中使用，通�
 
 ## 命令
 
+所有命令都在解压后的 package 文件夹里执行。
+
 npm run start-chrome
 npm start
 npm run logs
