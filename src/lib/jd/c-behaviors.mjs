@@ -104,10 +104,24 @@ export function resolveBehaviorKey(value) {
   return found ? found.key : "";
 }
 
+// 规范化 SKU 列表：把用户输入的各种分隔符（英文逗号/中文逗号/空格/顿号/换行等）
+// 统一成平台要求的格式 —— 单个字符串、中文逗号“，”分隔、去除空项。
+// 平台提交样例：skuCode = "10125081041914，10127054621223"
+export function normalizeSkuCodes(sku) {
+  const text = String(sku || "").trim();
+  if (!text) return "";
+  const parts = text
+    .split(/[,，、\s]+/)
+    .map((item) => item.trim())
+    .filter(Boolean);
+  return [...new Set(parts)].join("，");
+}
+
 export function buildSingleBehaviorConfig({ behavior, name, sku, startDate, endDate }) {
   const key = resolveBehaviorKey(behavior);
   const def = BEHAVIOR_DEFS[key];
   if (!def) throw new Error("行为不支持：" + behavior);
+  const skuStr = normalizeSkuCodes(sku);
   let condition = null;
   const capturePath = CAPTURE_FILES[key];
   if (capturePath && existsSync(capturePath)) {
@@ -126,7 +140,7 @@ export function buildSingleBehaviorConfig({ behavior, name, sku, startDate, endD
         screen: "all",
         quickAudienceDateRange: { startDate: "", endDate: "", range: 0, yesterday: false },
         dimension: 5,
-        skuCode: String(sku || "").trim(),
+        skuCode: skuStr,
         isRelativeTime: false,
         startDate,
         endDate,
@@ -135,7 +149,7 @@ export function buildSingleBehaviorConfig({ behavior, name, sku, startDate, endD
         isValid: true,
         type: 2,
         name: def.label,
-        displayDef: def.label + " 是 SKU " + sku + " 的人",
+        displayDef: def.label + " 是 SKU " + skuStr + " 的人",
         ...def.extra
       }
     ];
@@ -150,11 +164,11 @@ export function buildSingleBehaviorConfig({ behavior, name, sku, startDate, endD
   walk(condition);
   for (const card of cards) {
     card.dimension = 5;
-    card.skuCode = String(sku || "").trim();
+    card.skuCode = skuStr;
     card.isRelativeTime = false;
     card.startDate = startDate;
     card.endDate = endDate;
-    card.displayDef = card.cardTitle + " 是 SKU " + sku + " 的人";
+    card.displayDef = card.cardTitle + " 是 SKU " + skuStr + " 的人";
     delete card.brandName;
     delete card.brandCode;
     delete card.cateList;

@@ -370,6 +370,7 @@ export async function estimateCrowdCount({ cdpUrl, config }) {
     await page.send("Network.setBlockedURLs", {
       urls: ["*unilabel/crowd/create*", "*unilabel/crowd/update*"],
     });
+    const uuidHeader = randomBytes(11).toString("hex");
     const estimateBody = {
       condition: body.condition,
       dataType: "",
@@ -379,7 +380,13 @@ export async function estimateCrowdCount({ cdpUrl, config }) {
       const response = await fetch("https://4a.jd.com/easyqr/api/unilabel/crowd/estimateCount", {
         method: "POST",
         credentials: "include",
-        headers: { "SITE": "DATA_MILL", "Content-Type": "application/json", "accept": "application/json" },
+        headers: {
+          "SITE": "DATA_MILL",
+          "Referer": "https://4a.jd.com/easyqr/audienceManagement/newAudienceSelectionInner/index.html",
+          "uuid": ${JSON.stringify(uuidHeader)},
+          "Content-Type": "application/json;charset=UTF-8",
+          "Accept": "application/json, text/plain, */*"
+        },
         body: JSON.stringify(${JSON.stringify(estimateBody)})
       });
       const text = await response.text();

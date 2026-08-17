@@ -2,7 +2,7 @@ import { mkdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import * as XLSX from "xlsx";
 import { loadDynamicOptions, loadFullDynamicOptions, resolveAdLineCode, resolveBrandCode, resolveCategoryCode } from "./dynamic-options.mjs";
-import { buildSingleBehaviorConfig, resolveBehaviorKey } from "./c-behaviors.mjs";
+import { buildSingleBehaviorConfig, resolveBehaviorKey, normalizeSkuCodes } from "./c-behaviors.mjs";
 
 const A_BRAND_HEADERS = [
   ["\u6761\u4ef6\u540d", "name"],
@@ -299,11 +299,12 @@ async function applyRow(scenario, row, { skuMode = false } = {}) {
     }
   }
   if (skuMode && String(row.sku || "").trim()) {
+    const skuStr = normalizeSkuCodes(row.sku);
     for (const card of cards) {
       if (card.cardType === "layout" || card.cardType === "advertisement") continue;
       card.dimension = 5;
-      card.skuCode = String(row.sku).trim();
-      card.displayDef = card.cardTitle + " 是 SKU " + row.sku + " 的人";
+      card.skuCode = skuStr;
+      card.displayDef = card.cardTitle + " 是 SKU " + skuStr + " 的人";
       delete card.brandName;
       delete card.brandCode;
       delete card.cateList;
