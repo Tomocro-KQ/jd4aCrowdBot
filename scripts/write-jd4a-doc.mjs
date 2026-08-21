@@ -32,8 +32,8 @@ const content = `<title>JD4A京东数坊人群自动计算工具安装与使用<
 
 <h1>安装步骤</h1>
 <h2>1. 安装 Node.js</h2>
-<p>拿到 <code>jd4a-0.2.1.zip</code> 后，直接右键解压；如果拿到的是 <code>jd4a-0.2.1.tgz</code>，也可以用下方命令解压。</p>
-<pre lang="bash" caption="tgz 备用解压命令"><code>tar -xzf jd4a-0.2.1.tgz</code></pre>
+<p>拿到 <code>jd4a-0.3.0.zip</code> 后，直接右键解压；如果拿到的是 <code>jd4a-0.3.0.tgz</code>，也可以用下方命令解压。</p>
+<pre lang="bash" caption="tgz 备用解压命令"><code>tar -xzf jd4a-0.3.0.tgz</code></pre>
 <p>解压后会出现 <code>package</code> 文件夹。打开它，在 <code>package</code> 文件夹地址栏输入 <code>cmd</code> 回车，然后确认当前目录里有 <code>package.json</code>。</p>
 <pre lang="bash" caption="确认在 package 文件夹"><code>dir</code></pre>
 <callout emoji="&#x2705;" background-color="light-green"><p>如果装了 7-Zip，也可以右键 tgz 解压；之后同样打开 <code>package</code> 文件夹。后续所有命令都在 <code>package</code> 文件夹里执行。</p></callout>
