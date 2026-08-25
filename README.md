@@ -20,7 +20,7 @@ JD 4A 数坊取数的精简 npm 包，基于 lark-cli 在飞书中使用，通�
 
 ## 命令
 
-所有命令都在解压后的 package 文件夹里执行。Windows 用户也可以直接双击 启动JD4A.bat 启动 Chrome 并打开 JD 4A。
+可运行文件夹解压后直接在本文件夹执行；如果是源码包，进入解压后的 package 文件夹执行。Windows 用户也可以直接双击 启动JD4A.bat 启动 Chrome 并打开 JD 4A。
 如果从旧版本升级，先执行 `pm2 delete jd4a-bot` 再 `npm start`，避免启动到旧项目路径。
 不要在多台电脑同时使用同一份 `.env` 启动，可能互相抢占飞书长连接。
 
