@@ -1,6 +1,6 @@
 {
   "name": "jd4a",
-  "version": "0.3.0",
+  "version": "0.3.0-example",
   "private": true,
   "type": "module",
   "description": "JD 4A 数坊取数：仅计算人群人数，不创建人群包。",
